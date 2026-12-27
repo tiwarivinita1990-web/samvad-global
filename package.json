@@ -1,0 +1,18 @@
+{
+  "name": "samvad-global",
+  "version": "1.0.0",
+  "description": "Samvad Global — Automated Bilingual (Hindi & English) National, International & Community News and Deep-Explainer Platform",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "dev": "node scripts/dev-server.mjs",
+    "publish:dry": "node scripts/auto-publish.mjs --dry-run",
+    "publish:rss": "node scripts/auto-publish.mjs --fetch-rss",
+    "publish:queue": "node scripts/auto-publish.mjs",
+    "check": "node --check scripts/build-site.mjs && node --check scripts/auto-publish.mjs && node --check scripts/dev-server.mjs && node --check scripts/lib/xml-utils.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

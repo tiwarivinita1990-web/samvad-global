@@ -1,0 +1,29 @@
+{
+  "lastRunAt": "2026-12-27T07:00:00+05:30",
+  "totalPublished": 12,
+  "runs": [
+    {
+      "runId": "seed-2026-12-27",
+      "timestamp": "2026-12-27T07:00:00+05:30",
+      "mode": "editorial-seed",
+      "publishedCount": 12,
+      "publishedSlugs": [
+        "upi-cross-border-corridors-2026-explainer",
+        "india-ai-compute-sovereign-gpu-clusters-explainer",
+        "national-logistics-corridor-rail-freight-2026",
+        "eu-cbam-carbon-border-impact-indian-exports",
+        "nri-remittance-lrs-oci-compliance-guide-2026",
+        "rbi-digital-lending-transparency-framework-2026",
+        "semiconductor-fab-dholera-assam-supply-chain",
+        "global-critical-minerals-partnership-india-strategy",
+        "pm-surya-ghar-rooftop-solar-grid-economics",
+        "dpdp-rules-citizen-consent-data-fiduciaries",
+        "diaspora-dual-track-skill-mobility-agreements",
+        "urban-heat-resilience-municipal-bond-financing"
+      ],
+      "rssFeedsChecked": 0,
+      "rssCandidatesIngested": 0,
+      "notes": "Initial 12-story bilingual deep-explainer catalog seeded across National, World, Economy, Tech & AI, and Community & NRI desks."
+    }
+  ]
+}

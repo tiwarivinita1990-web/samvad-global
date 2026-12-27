@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="National Policy &amp; Infrastructure Editorial Illustration">
+  <rect width="800" height="420" fill="#F3EFE6"/>
+  <rect x="18" y="18" width="764" height="384" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="24" y="24" width="752" height="372" fill="none" stroke="#D6D0C4" stroke-width="1"/>
+  <g stroke="#D6D0C4" stroke-width="0.75">
+    <line x1="24" y1="110" x2="776" y2="110"/>
+    <line x1="24" y1="210" x2="776" y2="210"/>
+    <line x1="24" y1="310" x2="776" y2="310"/>
+    <line x1="200" y1="24" x2="200" y2="396"/>
+    <line x1="400" y1="24" x2="400" y2="396"/>
+    <line x1="600" y1="24" x2="600" y2="396"/>
+  </g>
+  <!-- Civic Colonnade & Dome Silhouette -->
+  <g fill="none" stroke="#111827" stroke-width="2">
+    <path d="M170 330 L630 330"/>
+    <path d="M190 315 L610 315"/>
+    <rect x="215" y="195" width="370" height="120" fill="#FAF9F6" stroke="#111827" stroke-width="2"/>
+    <path d="M270 195 C270 110, 530 110, 530 195" fill="#FFFFFF" stroke="#111827" stroke-width="2"/>
+    <line x1="400" y1="88" x2="400" y2="128" stroke="#991B1B" stroke-width="2.5"/>
+    <circle cx="400" cy="84" r="6" fill="#991B1B" stroke="none"/>
+  </g>
+  <!-- Classical Pillars -->
+  <g stroke="#1E3A5F" stroke-width="2" fill="#FAF9F6">
+    <rect x="242" y="210" width="22" height="105"/>
+    <rect x="294" y="210" width="22" height="105"/>
+    <rect x="346" y="210" width="22" height="105"/>
+    <rect x="432" y="210" width="22" height="105"/>
+    <rect x="484" y="210" width="22" height="105"/>
+    <rect x="536" y="210" width="22" height="105"/>
+  </g>
+  <!-- Rail & Corridor Track Lines -->
+  <g stroke="#991B1B" stroke-width="2" fill="none">
+    <path d="M60 362 L740 362"/>
+    <path d="M90 348 L710 348" stroke="#1E3A5F" stroke-dasharray="10 6"/>
+    <circle cx="135" cy="145" r="32" stroke="#991B1B" stroke-width="1.5"/>
+    <circle cx="135" cy="145" r="18" stroke="#111827" stroke-width="1"/>
+    <circle cx="665" cy="145" r="24" stroke="#1E3A5F" stroke-width="1.5"/>
+    <path d="M665 108 L665 182 M628 145 L702 145" stroke="#1E3A5F" stroke-width="1"/>
+  </g>
+  <text x="44" y="56" font-family="Georgia, serif" font-size="13" letter-spacing="2.5" fill="#991B1B" font-weight="700">NATIONAL DESK • राष्ट्रीय डेस्क</text>
+  <text x="756" y="56" text-anchor="end" font-family="monospace" font-size="11" fill="#57534E">PLATE I — CIVIC INFRASTRUCTURE</text>
+</svg>

@@ -1,0 +1,89 @@
+{
+  "updatedAt": "2026-12-27T07:00:00+05:30",
+  "dripPolicy": {
+    "maxPostsPerRun": 2,
+    "hardSafetyCapPerRun": 3,
+    "scheduleUtc": "30 1,13 * * *",
+    "scheduleIst": "07:00 IST & 19:00 IST daily",
+    "rationale": "Strict 2-3 post cadence per run guarantees original multi-perspective bilingual synthesis, source attribution, and prevents Google Scaled Content Abuse flags."
+  },
+  "feeds": [
+    {
+      "id": "pib-india",
+      "name": "PIB Press Releases (Govt of India)",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "category": "national",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Primary official Government of India cabinet decisions, ministry policies, and public infrastructure notices."
+    },
+    {
+      "id": "rbi-bulletins",
+      "name": "Reserve Bank of India (RBI) Press Releases",
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "category": "economy",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Monetary policy committee statements, UPI/payments regulations, banking and FX directives."
+    },
+    {
+      "id": "bbc-world",
+      "name": "BBC News — World Edition",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "world",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Global geopolitical shifts, trade developments, and multilateral diplomacy briefs."
+    },
+    {
+      "id": "mint-economy",
+      "name": "Mint — Economy & Macro",
+      "url": "https://www.livemint.com/rss/economy",
+      "category": "economy",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Indian macro indicators, fiscal deficit, manufacturing PMI, and capital flows."
+    },
+    {
+      "id": "bs-top",
+      "name": "Business Standard — Top Policy & Markets",
+      "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+      "category": "economy",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 3,
+      "enabled": true,
+      "notes": "Corporate governance, SEBI market reforms, and domestic enterprise briefings."
+    },
+    {
+      "id": "gnews-india-en",
+      "name": "Google News — India Edition (EN)",
+      "url": "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "national",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 3,
+      "enabled": true,
+      "notes": "Broad national & tech signal aggregation across verified publishers."
+    },
+    {
+      "id": "gnews-india-hi",
+      "name": "Google News — India Edition (हिंदी)",
+      "url": "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
+      "category": "community",
+      "language": "hi",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Hindi-first civic, community, and regional state reporting signals."
+    }
+  ]
+}

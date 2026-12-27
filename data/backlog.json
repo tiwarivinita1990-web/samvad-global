@@ -1,0 +1,771 @@
+{
+  "queueVersion": "1.0.0",
+  "updatedAt": "2026-12-27T18:30:00+05:30",
+  "queue": [
+    {
+      "id": "sg-q-001",
+      "slug": "ondc-open-ecommerce-network-kirana-msme-shift",
+      "category": "economy",
+      "queuedAt": "2026-12-27T07:00:00+05:30",
+      "priority": 1,
+      "featured": false,
+      "trending": true,
+      "origin": "backlog-explainer",
+      "tags": ["ONDC", "E-Commerce", "Kirana", "DPI", "MSME"],
+      "sources": [
+        {
+          "name": "Open Network for Digital Commerce (ONDC)",
+          "url": "https://ondc.org/",
+          "type": "Digital Public Infrastructure Protocol"
+        },
+        {
+          "name": "DPIIT — E-Commerce & Internal Trade Updates",
+          "url": "https://dpiit.gov.in/",
+          "type": "Government Policy Release"
+        }
+      ],
+      "en": {
+        "title": "How ONDC Unbundles Indian E-Commerce: What Open Protocols Mean for Kirana Stores, Logistics, and Consumers",
+        "subtitle": "By separating buyer apps, seller catalogues, and hyperlocal delivery fleets, India's open commerce protocol aims to prevent platform lock-in for millions of small merchants.",
+        "kicker": "Digital Commerce & MSME Explainer",
+        "summary": "Unlike closed marketplace apps that control discovery, pricing, and delivery inside one walled garden, the Open Network for Digital Commerce (ONDC) uses standardized Beckn protocols. Here is how small sellers and metro commuters are actually using it.",
+        "leadParagraph": "For over a decade, small Indian retailers faced an uncomfortable choice when moving online: accept steep 18%–30% platform commissions and algorithm dependence inside dominant e-commerce marketplaces, or remain invisible to smartphone shoppers. Modeled philosophically on UPI's open payment rails, the Open Network for Digital Commerce (ONDC) breaks the monolithic marketplace into modular, interoperable layers.",
+        "bodyParagraphs": [
+          "Under ONDC's Beckn open-protocol design, a neighbourhood grocery shop or restaurant onboarded via one seller app becomes discoverable across dozens of consumer-facing buyer apps—whether banking apps, mobility super-apps, or specialized retail portals. Delivery is similarly decoupled: hyperlocal third-party logistics fleets compete on service-level speed and cost per kilometre rather than captive fleet exclusivity.",
+          "Real-world traction has moved from subsidized food pilots into higher-margin categories: metro transit ticketing, OTC pharmacy, farm-to-retail FPO produce, financial mutual-fund distribution, and B2B wholesale replenishment for tier-2 kirana stores.",
+          "Yet open networks introduce distinct governance challenges compared with single-app platforms. Handling customer refunds, damaged parcel disputes, and counterfeit seller screening across three separate network participants (buyer app, seller app, logistics provider) requires automated Issue & Grievance Management (IGM) protocols and strict merchant KYC.",
+          "As network commissions settle near 3%–8% compared with legacy platform fees, sustainable unit economics without promotional discounts are emerging as the true long-term benchmark of ONDC maturity."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Neighbourhood Kiranas & FPOs", "detail": "Small shops and farmer collectives retain customer relationship ownership and escape single-platform fee hikes." },
+          { "label": "Everyday Consumers", "detail": "Price transparency improves as local stores list comparable inventory across familiar payment and transit apps." },
+          { "label": "Hyperlocal Logistics", "detail": "Independent rider networks and EV parcel fleets gain standardized order volume without building consumer apps." },
+          { "label": "Consumer Trust & Refunds", "detail": "Network-wide IGM dispute resolution and ratings determine whether shoppers stick after promotional vouchers end." },
+          { "label": "Market Competition", "detail": "Lowers entry barriers for regional language commerce interfaces across tier-2 and tier-3 towns." }
+        ],
+        "timeline": [
+          { "date": "Dec 2021", "event": "ONDC incorporated as a Section 8 non-profit network facilitator backed by DPIIT and financial institutions." },
+          { "date": "2023", "event": "Daily retail and mobility orders cross early pilot scale across Bengaluru, Delhi-NCR, and Chennai." },
+          { "date": "2024–2025", "event": "Metro ticketing, B2B MSME sourcing, and financial services protocols join ONDC network tracks." },
+          { "date": "Dec 2026", "event": "Automated IGM grievance resolution and lower network-fee economics drive deeper tier-2 merchant adoption." }
+        ],
+        "author": "Samvad Global Economics Desk",
+        "location": "New Delhi / Bengaluru"
+      },
+      "hi": {
+        "title": "ओएनडीसी (ONDC) भारतीय ई-कॉमर्स को कैसे खोल रहा है: किराना दुकानों, लॉजिस्टिक्स और उपभोक्ताओं के लिए मायने",
+        "subtitle": "खरीदार ऐप, विक्रेता कैटलॉग और डिलीवरी नेटवर्क को अलग-अलग कर भारत का खुला वाणिज्य प्रोटोकॉल छोटे व्यापारियों को प्लेटफॉर्म एकाधिकार से बचाने का प्रयास कर रहा है।",
+        "kicker": "डिजिटल व्यापार व एमएसएमई विश्लेषण",
+        "summary": "बंद ई-कॉमर्स प्लेटफॉर्मों के विपरीत, जहां एक ही कंपनी खोज, कीमत और डिलीवरी नियंत्रित करती है, ONDC खुले बेकन (Beckn) प्रोटोकॉल पर चलता है। जानिए छोटे दुकानदार और यात्री इसका उपयोग कैसे कर रहे हैं।",
+        "leadParagraph": "पिछले एक दशक में छोटे भारतीय दुकानदारों के सामने ऑनलाइन आने पर कठिन विकल्प था: या तो बड़े ई-कॉमर्स प्लेटफॉर्मों को 18% से 30% तक का भारी कमीशन और एल्गोरिदम नियंत्रण स्वीकार करें, या स्मार्टफोन ग्राहकों की पहुंच से बाहर रहें। यूपीआई की खुली प्रणाली से प्रेरित 'ओपन नेटवर्क फॉर डिजिटल कॉमर्स' (ONDC) इसी एकाधिकार को तोड़कर ई-कॉमर्स को स्वतंत्र परतों में बांटता है।",
+        "bodyParagraphs": [
+          "ONDC के खुले प्रोटोकॉल के तहत किसी एक विक्रेता ऐप से जुड़ी मोहल्ले की किराना दुकान या रेस्तरां दर्जनों अलग-अलग ग्राहक ऐप्स पर दिखाई दे सकता है—चाहे वह बैंकिंग ऐप हो, मेट्रो टिकटिंग ऐप हो या स्थानीय शॉपिंग पोर्टल। इसी प्रकार डिलीवरी भी स्वतंत्र लॉजिस्टिक्स प्रदाताओं द्वारा प्रतिस्पर्धी दरों पर की जाती है।",
+          "जमीनी उपयोग अब शुरुआती छूट वाले भोजन ऑर्डर से आगे बढ़कर मेट्रो रेल टिकट, दवाइयां, किसान उत्पादक संगठनों (FPO) की उपज, म्यूचुअल फंड वितरण और टियर-2 किराना दुकानों की B2B थोक आपूर्ति तक फैल चुका है।",
+          "हालांकि खुले नेटवर्क की अपनी प्रशासनिक चुनौतियां भी हैं। जब एक ही ऑर्डर में खरीदार ऐप, विक्रेता ऐप और डिलीवरी कंपनी—तीन अलग भागीदार शामिल हों, तो रिफंड, खराब पैकेट या नकली विक्रेता की शिकायत का त्वरित निपटान सुनिश्चित करने के लिए मानकीकृत IGM (शिकायत प्रबंधन) प्रोटोकॉल और सख्त केवाईसी अनिवार्य हो जाता है।",
+          "चूंकि ONDC पर कुल मध्यस्थता शुल्क पारंपरिक प्लेटफॉर्म की तुलना में काफी कम (लगभग 3%–8%) रहता है, इसलिए बिना कृत्रिम छूट के टिकाऊ मुनाफा ही इसकी दीर्घकालिक सफलता का असली पैमाना बन रहा है।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "किराना दुकानें व FPO", "detail": "छोटे व्यापारी किसी एक ऐप की मनमानी शुल्क वृद्धि से बचते हुए सीधे डिजिटल ग्राहकों तक पहुंच बना सकते हैं।" },
+          { "label": "आम उपभोक्ता", "detail": "रोज़मर्रा के भुगतान व यात्रा ऐप्स के भीतर ही स्थानीय दुकानों की वास्तविक कीमतें तुलना के लिए उपलब्ध होती हैं।" },
+          { "label": "हाइपरलोकल डिलीवरी", "detail": "स्वतंत्र ईवी डिलीवरी बेड़ों को अपना ग्राहक ऐप बनाए बिना लगातार ऑर्डर मिलने की संभावना बढ़ती है।" },
+          { "label": "ग्राहक विश्वास व रिफंड", "detail": "मजबूत IGM शिकायत निवारण प्रणाली तय करेगी कि बिना भारी छूट के भी खरीदार बार-बार नेटवर्क पर लौटें।" },
+          { "label": "क्षेत्रीय भाषा वाणिज्य", "detail": "टियर-2 व टियर-3 शहरों के लिए हिंदी व आंचलिक भाषाओं में शॉपिंग इंटरफेस बनाने की बाधा कम होती है।" }
+        ],
+        "timeline": [
+          { "date": "दिसंबर 2021", "event": "डीपीआईआईटी और वित्तीय संस्थानों के सहयोग से गैर-लाभकारी नेटवर्क कंपनी के रूप में ONDC का गठन।" },
+          { "date": "2023", "event": "बेंगलुरु, दिल्ली-एनसीआर और चेन्नई में खुदरा व मोबिलिटी ऑर्डर ने शुरुआती स्तर पार किया।" },
+          { "date": "2024–2025", "event": "मेट्रो टिकटिंग, B2B एमएसएमई खरीद और वित्तीय उत्पाद प्रोटोकॉल नेटवर्क से जुड़े।" },
+          { "date": "दिसंबर 2026", "event": "स्वचालित शिकायत समाधान और कम कमीशन मॉडल से छोटे शहरों में व्यापारियों की भागीदारी मजबूत।" }
+        ],
+        "author": "संवाद ग्लोबल अर्थशास्त्र डेस्क",
+        "location": "नई दिल्ली / बेंगलुरु"
+      }
+    },
+    {
+      "id": "sg-q-002",
+      "slug": "abdm-digital-health-ids-interoperable-hospital-records",
+      "category": "national",
+      "queuedAt": "2026-12-27T07:05:00+05:30",
+      "priority": 2,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["ABDM", "ABHA", "Digital Health", "Healthcare", "DPI"],
+      "sources": [
+        {
+          "name": "National Health Authority (NHA) — Ayushman Bharat Digital Mission",
+          "url": "https://abdm.gov.in/",
+          "type": "National Health Authority"
+        }
+      ],
+      "en": {
+        "title": "Ayushman Bharat Digital Mission: How ABHA Health IDs and Consent-Based Lab Records Are Cutting Repeat Medical Tests",
+        "subtitle": "Connecting district hospitals, diagnostic labs, and private clinics over open HL7 FHIR standards without forcing patients to carry bulging paper files.",
+        "kicker": "Public Health & Digital Infrastructure",
+        "summary": "With hundreds of millions of ABHA health accounts generated, India's digital health backbone is moving from registration numbers to live exchange of discharge summaries, prescriptions, and insurance claims.",
+        "leadParagraph": "Anyone visiting a tertiary hospital in India knows the ritual of carrying plastic folders stuffed with faded blood tests, ultrasound films, and handwritten prescriptions—and repeating expensive diagnostics whenever records are lost across clinics. The Ayushman Bharat Digital Mission (ABDM) applies India's federated Digital Public Infrastructure model to create a consent-driven health data exchange.",
+        "bodyParagraphs": [
+          "Unlike centralized health databases where one server stores every citizen's clinical history, ABDM operates as a federated directory. A patient's 14-digit Ayushman Bharat Health Account (ABHA) acts merely as an address; lab reports and discharge summaries remain stored at the originating hospital or diagnostic laboratory and are shared only when the patient grants explicit, time-bound digital consent.",
+          "At busy outpatient counters, QR-based 'Scan and Share' tokens already eliminate multi-hour paper registration queues in thousands of public medical colleges and district hospitals. Meanwhile, the National Health Claims Exchange (NHCX) standardizes e-claims between hospitals and insurers, aiming to cut pre-authorization waiting times at discharge.",
+          "Wider adoption among standalone private clinics depends on lightweight, multilingual Health Management Information Systems (HMIS) that save doctors' time rather than adding clerical typing—alongside reliable offline-first sync in rural primary health centres.",
+          "Paired with India's DPDP health-privacy safeguards, transparent audit logs showing which clinic viewed which record will determine long-term citizen trust."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Patients & Rural Referrals", "detail": "Eliminates carrying brittle paper reports between village PHCs and city medical colleges while avoiding duplicate diagnostic bills." },
+          { "label": "Outpatient Queue Times", "detail": "Scan-and-Share QR OPD tokens cut hospital registration delays substantially at high-volume public hospitals." },
+          { "label": "Health Insurance Claims", "detail": "NHCX interoperable claim formats speed up cashless discharge approvals across TPA and insurance networks." },
+          { "label": "HealthTech Startups", "detail": "Unified FHIR record APIs allow verified tele-medicine and chronic-care apps to integrate across hospitals." },
+          { "label": "Privacy & Consent Control", "detail": "Federated storage ensures citizens can revoke clinic access anytime rather than surrendering records permanently." }
+        ],
+        "timeline": [
+          { "date": "Sep 2021", "event": "Ayushman Bharat Digital Mission (ABDM) launched nationwide by National Health Authority." },
+          { "date": "2023", "event": "Scan-and-Share QR OPD registration crosses major public hospital adoption milestones." },
+          { "date": "2024–2025", "event": "National Health Claims Exchange (NHCX) goes live to standardize digital insurance claim adjudication." },
+          { "date": "Dec 2026", "event": "Expanded diagnostic lab linking and voice-assisted HMIS tools accelerate tier-2 clinic onboarding." }
+        ],
+        "author": "Samvad Global National Desk",
+        "location": "New Delhi / Lucknow"
+      },
+      "hi": {
+        "title": "आयुष्मान भारत डिजिटल मिशन: आभा (ABHA) आईडी और सहमति-आधारित लैब रिकॉर्ड से बार-बार जांच का खर्च कैसे घट रहा है",
+        "subtitle": "मरीजों को भारी कागजी फाइलों के बोझ से मुक्त करते हुए सरकारी अस्पतालों, पैथोलॉजी लैब व निजी क्लिनिकों को खुले डिजिटल मानकों से जोड़ने की पहल।",
+        "kicker": "जन-स्वास्थ्य व डिजिटल ढांचा",
+        "summary": "करोड़ों आभा (ABHA) स्वास्थ्य खाते बनने के बाद अब भारत का डिजिटल स्वास्थ्य ढांचा पर्चों, डिस्चार्ज सारांश और बीमा दावों के सुरक्षित आदान-प्रदान के चरण में प्रवेश कर रहा है।",
+        "leadParagraph": "भारत के किसी भी बड़े अस्पताल में जाने वाले मरीज और परिजन इस परेशानी से परिचित हैं कि पुराने एक्स-रे, रक्त जांच और पर्चों की मोटी फाइल साथ लेकर चलना पड़ता है—और कागज खो जाने पर महंगे टेस्ट दोबारा कराने पड़ते हैं। आयुष्मान भारत डिजिटल मिशन (ABDM) स्वास्थ्य डेटा को सुरक्षित, सहमति-आधारित डिजिटल नेटवर्क से जोड़कर इसी समस्या का समाधान कर रहा है।",
+        "bodyParagraphs": [
+          "केंद्रीकृत डेटाबेस के बजाय ABDM एक संघीय (Federated) ढांचे पर काम करता है। मरीज का 14 अंकों का आभा (ABHA) नंबर केवल एक डिजिटल पता है; असली रिपोर्ट संबंधित लैब या अस्पताल के पास ही सुरक्षित रहती हैं और केवल मरीज की स्पष्ट, समयबद्ध सहमति मिलने पर ही दूसरे डॉक्टर को दिखाई जाती हैं।",
+          "भीड़भाड़ वाले सरकारी मेडिकल कॉलेजों और जिला अस्पतालों में 'स्कैन एंड शेयर' क्यूआर टोकन व्यवस्था ने ओपीडी पर्ची बनवाने की लंबी कतारों का समय काफी घटाया है। वहीं राष्ट्रीय स्वास्थ्य दावा विनिमय (NHCX) अस्पतालों और बीमा कंपनियों के बीच कैशलेस क्लेम निपटान को तेज़ बना रहा है।",
+          "निजी क्लीनिकों और छोटे नर्सिंग होम में इसके व्यापक उपयोग के लिए ऐसे सरल व हिंदी-अनुकूल सॉफ्टवेयर की आवश्यकता है जो डॉक्टर का समय बचाएं और ग्रामीण स्वास्थ्य केंद्रों में कम इंटरनेट पर भी काम कर सकें।",
+          "डेटा संरक्षण नियमों के साथ-साथ मरीज को यह देखने की सुविधा कि किस डॉक्टर ने कब कौन-सी रिपोर्ट देखी, इस प्रणाली में जन-विश्वास को मजबूत बनाएगी।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "मरीज व ग्रामीण रेफरल", "detail": "गांव के स्वास्थ्य केंद्र से शहर के बड़े अस्पताल जाने पर कागजी फाइल गुम होने और दोहरी जांच के खर्च से राहत मिलती है।" },
+          { "label": "ओपीडी कतार में बचत", "detail": "स्कैन-एंड-शेयर क्यूआर पंजीकरण से बड़े सरकारी अस्पतालों में रजिस्ट्रेशन प्रतीक्षा समय काफी कम हुआ है।" },
+          { "label": "स्वास्थ्य बीमा क्लेम", "detail": "NHCX मानक डिजिटल दावों से अस्पताल से छुट्टी के समय कैशलेस स्वीकृति प्रक्रिया तेज होती है।" },
+          { "label": "हेल्थटेक नवाचार", "detail": "मानकीकृत एपीआई से टेली-मेडिसिन और मधुमेह-हृदय रोग निगरानी ऐप्स का अस्पतालों से जुड़ाव आसान होता है।" },
+          { "label": "निजता व नियंत्रण", "detail": "मरीज जब चाहें किसी क्लिनिक को दी गई मेडिकल रिकॉर्ड देखने की अनुमति वापस ले सकते हैं।" }
+        ],
+        "timeline": [
+          { "date": "सितंबर 2021", "event": "राष्ट्रीय स्वास्थ्य प्राधिकरण द्वारा आयुष्मान भारत डिजिटल मिशन की राष्ट्रव्यापी शुरुआत।" },
+          { "date": "2023", "event": "प्रमुख सरकारी अस्पतालों में स्कैन-एंड-शेयर क्यूआर ओपीडी पंजीकरण ने व्यापक स्तर पार किया।" },
+          { "date": "2024–2025", "event": "बीमा क्लेम निपटान को मानकीकृत करने हेतु राष्ट्रीय स्वास्थ्य दावा विनिमय (NHCX) सक्रिय।" },
+          { "date": "दिसंबर 2026", "event": "निजी लैब एकीकरण और सरल बहुभाषी क्लिनिक सॉफ्टवेयर से छोटे शहरों में विस्तार।" }
+        ],
+        "author": "संवाद ग्लोबल राष्ट्रीय डेस्क",
+        "location": "नई दिल्ली / लखनऊ"
+      }
+    },
+    {
+      "id": "sg-q-003",
+      "slug": "imec-maritime-rail-corridor-global-supply-chain-outlook",
+      "category": "world",
+      "queuedAt": "2026-12-27T07:10:00+05:30",
+      "priority": 3,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["IMEC", "Trade Corridors", "Maritime", "Middle East", "Europe"],
+      "sources": [
+        {
+          "name": "Ministry of External Affairs — Connectivity Initiatives",
+          "url": "https://www.mea.gov.in/",
+          "type": "Foreign Policy Briefing"
+        }
+      ],
+      "en": {
+        "title": "India–Middle East–Europe Economic Corridor (IMEC): Tracking Port Readiness, Rail Gaps, and Clean Hydrogen Cables",
+        "subtitle": "Beyond geopolitical symbolism, shipping operators and Gulf infrastructure funds are advancing port-digitalization and western-coast terminal upgrades.",
+        "kicker": "Global Connectivity & Diplomacy",
+        "summary": "Announced to connect Mundra, Kandla, and JNPT/Vadhavan with Gulf rail networks and Mediterranean ports, IMEC faces regional security headwinds—yet incremental maritime and digital cable investments are moving ahead.",
+        "leadParagraph": "When the India–Middle East–Europe Economic Corridor (IMEC) memorandum was unveiled in New Delhi, it proposed a transformative multimodal bridge: container shipping from India's western ports to UAE terminals, cross-Arabian rail freight through Saudi Arabia and Jordan, and maritime links onward to European hubs. Three years on, geopolitical volatility in West Asia has forced planners to separate long-horizon rail ambitions from immediate maritime, customs, and subsea cable upgrades.",
+        "bodyParagraphs": [
+          "On India's western flank, major capacity expansion is already concrete. Deep-draft port modernization at Vadhavan (Maharashtra), Mundra, and JNPT prepares India to handle ultra-large container vessels directly—reducing reliance on distant transshipment ports and trimming voyage days toward Fujairah and Jebel Ali.",
+          "Across the Gulf Cooperation Council (GCC), harmonized customs data exchange—often termed a 'virtual trade corridor'—allows advance pre-clearance of Indian agricultural, pharmaceutical, and engineering shipments before vessels dock, cutting port dwell times even before continuous cross-border rail tracks are completed.",
+          "Parallel to physical cargo, IMEC's clean-energy and digital pillars—high-capacity subsea fibre cables linking Mumbai to Oman, the Red Sea, and Marseille, alongside green ammonia export agreements—face fewer geographic chokepoints than surface rail links across conflict-prone borders.",
+          "For global manufacturers diversifying supply chains under 'China+1', IMEC sits alongside the International North–South Transport Corridor (INSTC) as complementary long-term hedging rather than an overnight replacement for the Suez Canal."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Western Coast Ports", "detail": "Deep-water terminal investments at Vadhavan and Gujarat boost direct mainline shipping calls and port-led logistics jobs." },
+          { "label": "Pharma & Agri Exports", "detail": "Pre-arrival Gulf customs integration speeds up temperature-sensitive shipments from western India to GCC supermarkets." },
+          { "label": "Digital Subsea Latency", "detail": "New India–Gulf–Europe fibre routes strengthen cloud resilience and AI data-centre connectivity in Mumbai and Chennai." },
+          { "label": "Green Ammonia Trade", "detail": "Coastal renewable hubs in Kutch and Tuticorin align with future Gulf and European clean-molecule import demand." },
+          { "label": "Geopolitical Hedging", "detail": "Maintains diversified transit optionality alongside Suez and INSTC routes amid Red Sea shipping disruptions." }
+        ],
+        "timeline": [
+          { "date": "Sep 2023", "event": "IMEC Memorandum of Understanding signed at New Delhi G20 Summit by India, US, EU, Saudi Arabia, UAE, and partners." },
+          { "date": "2024", "event": "India and UAE launch bilateral virtual trade corridor customs-data pilot; Cabinet clears Vadhavan deep-draft port." },
+          { "date": "2025", "event": "GCC rail interoperability studies advance despite regional maritime security disruptions in the Red Sea." },
+          { "date": "Dec 2026", "event": "Maritime terminal upgrades and subsea fibre routes lead near-term IMEC implementation milestones." }
+        ],
+        "author": "Samvad Global World Desk",
+        "location": "New Delhi / Abu Dhabi / Athens"
+      },
+      "hi": {
+        "title": "भारत–मध्य पूर्व–यूरोप आर्थिक गलियारा (IMEC): बंदरगाह तैयारी, रेल चुनौतियां और डिजिटल केबल नेटवर्क",
+        "subtitle": "क्षेत्रीय भू-राजनीतिक अनिश्चितताओं के बीच पश्चिमी भारतीय बंदरगाहों का आधुनिकीकरण, वर्चुअल कस्टम कॉरिडोर और सब-सी फाइबर परियोजनाएं निरंतर आगे बढ़ रही हैं।",
+        "kicker": "वैश्विक संपर्क व कूटनीति",
+        "summary": "मुंद्रा, कांडला और वधावन बंदरगाहों को खाड़ी रेल नेटवर्क व यूरोप से जोड़ने की IMEC परिकल्पना के सामने पश्चिम एशियाई सुरक्षा चुनौतियां हैं, लेकिन समुद्री और डिजिटल संपर्क चरणबद्ध ढंग से आकार ले रहे हैं।",
+        "leadParagraph": "नई दिल्ली में जब भारत–मध्य पूर्व–यूरोप आर्थिक गलियारे (IMEC) के समझौते की घोषणा हुई, तब इसने भारत के पश्चिमी बंदरगाहों से संयुक्त अरब अमीरात, सऊदी अरब व जॉर्डन होते हुए यूरोप तक एक तेज़ समुद्री-रेल मार्ग का खाका खींचा था। पिछले तीन वर्षों में पश्चिम एशिया के तनावपूर्ण हालात ने योजनाकारों को दीर्घकालिक रेल निर्माण और तत्काल लागू होने वाले बंदरगाह व डिजिटल सुधारों को अलग चरणों में बांटने के लिए प्रेरित किया है।",
+        "bodyParagraphs": [
+          "भारत के पश्चिमी तट पर ढांचागत विस्तार तेज़ी से जारी है। महाराष्ट्र के वधावन गहरे पानी वाले बंदरगाह, मुंद्रा और जेएनपीटी में क्षमता विस्तार से विशाल कंटेनर जहाजों की सीधी आवाजाही संभव हो रही है, जिससे दूसरे देशों के ट्रांसशिपमेंट पोर्ट पर निर्भरता घटती है।",
+          "खाड़ी देशों (GCC) के साथ भारत 'वर्चुअल ट्रेड कॉरिडोर' यानी अग्रिम डिजिटल कस्टम डेटा विनिमय को आगे बढ़ा रहा है। इसके तहत जहाज के बंदरगाह पहुंचने से पहले ही भारतीय दवाओं, कृषि उत्पादों और इंजीनियरिंग सामान की जांच पूरी हो जाती है।",
+          "भौतिक माल ढुलाई के साथ-साथ IMEC के स्वच्छ ऊर्जा और डिजिटल स्तंभ—जैसे मुंबई से खाड़ी व यूरोप तक उच्च-क्षमता वाली समुद्री फाइबर केबल और हरित अमोनिया व्यापार—स्थलीय रेल पटरियों की तुलना में कम भौगोलिक बाधाओं का सामना करते हैं।",
+          "वैश्विक आपूर्ति श्रृंखला में विविधता तलाश रही कंपनियों के लिए IMEC स्वेज नहर का तुरंत विकल्प न सही, पर एक मजबूत दीर्घकालिक सामरिक विकल्प जरूर है।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "पश्चिमी तटीय बंदरगाह", "detail": "वधावन और गुजरात के बंदरगाहों में निवेश से सीधी शिपिंग लाइनें और तटीय लॉजिस्टिक्स रोजगार बढ़ रहे हैं।" },
+          { "label": "फार्मा व कृषि निर्यात", "detail": "डिजिटल कस्टम एकीकरण से खाड़ी बाज़ारों तक खराब होने वाले कृषि व दवा उत्पादों की पहुंच तेज़ होती है।" },
+          { "label": "सब-सी डेटा कनेक्टिविटी", "detail": "नए समुद्र के नीचे बिछने वाले फाइबर मार्ग मुंबई और चेन्नई के डेटा सेंटरों की वैश्विक गति और सुरक्षा बढ़ाते हैं।" },
+          { "label": "हरित ईंधन व्यापार", "detail": "कच्छ और तटीय नवीकरणीय ऊर्जा केंद्र भविष्य में यूरोप को हरित अमोनिया निर्यात से जुड़ सकते हैं।" },
+          { "label": "व्यापार सुरक्षा विकल्प", "detail": "लाल सागर संकट जैसी समुद्री बाधाओं के समय भारत के निर्यात मार्गों में अतिरिक्त लचीलापन आता है।" }
+        ],
+        "timeline": [
+          { "date": "सितंबर 2023", "event": "नई दिल्ली जी-20 शिखर सम्मेलन में IMEC समझौता ज्ञापन पर ऐतिहासिक हस्ताक्षर।" },
+          { "date": "2024", "event": "भारत-यूएई वर्चुअल ट्रेड कॉरिडोर पायलट शुरू तथा वधावन गहरे बंदरगाह को केंद्रीय स्वीकृति।" },
+          { "date": "2025", "event": "क्षेत्रीय समुद्री तनाव के बावजूद जीसीसी रेल मानकीकरण और बंदरगाह डिजिटलीकरण अध्ययन जारी।" },
+          { "date": "दिसंबर 2026", "event": "तटीय टर्मिनल विस्तार और सब-सी फाइबर नेटवर्क परियोजनाएं निकट-अवधि के प्रमुख स्तंभ बनीं।" }
+        ],
+        "author": "संवाद ग्लोबल विश्व डेस्क",
+        "location": "नई दिल्ली / अबू धाबी / एथेंस"
+      }
+    },
+    {
+      "id": "sg-q-004",
+      "slug": "quantum-mission-post-quantum-cryptography-india-banks",
+      "category": "tech",
+      "queuedAt": "2026-12-27T07:15:00+05:30",
+      "priority": 4,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["National Quantum Mission", "Cybersecurity", "Post-Quantum Cryptography", "QKD", "Banks"],
+      "sources": [
+        {
+          "name": "Department of Science & Technology (DST) — National Quantum Mission",
+          "url": "https://dst.gov.in/",
+          "type": "Science & Technology Mission"
+        }
+      ],
+      "en": {
+        "title": "Post-Quantum Encryption and India's National Quantum Mission: Why Banks and Telecoms Are Upgrading Security Early",
+        "subtitle": "Even before fault-tolerant quantum computers break current RSA encryption, 'harvest-now, decrypt-later' threats are pushing financial and defence networks toward quantum-safe standards.",
+        "kicker": "Frontier Tech & Cyber Security",
+        "summary": "Four thematic hubs under India's National Quantum Mission are advancing quantum communications, sensing, and materials—while CISOs across banking and DPI systems begin migrating toward post-quantum cryptography.",
+        "leadParagraph": "Large-scale fault-tolerant quantum computers capable of breaking today's widely deployed RSA and elliptic-curve encryption remain years away. Yet security architects at central banks, telecom operators, and defence networks are already migrating cryptographic libraries—driven by a simpler reality known as 'harvest now, decrypt later,' where adversaries capture encrypted traffic today to unlock once quantum machines mature.",
+        "bodyParagraphs": [
+          "Under India's ₹6,003-crore National Quantum Mission, four specialized Thematic Hubs (T-Hubs) hosted across premier institutes—IISc Bengaluru, IIT Madras with C-DOT, IIT Bombay, and IIT Delhi—are coordinating domestic hardware research across quantum computing, quantum key distribution (QKD), quantum materials, and precision quantum metrology.",
+          "In practical deployment, two distinct defences work together. The first is hardware-based Quantum Key Distribution (QKD) over optical fibre and free-space links, already tested across multi-hundred-kilometre telecom corridors by C-DOT and research labs to detect physical eavesdropping instantly. The second—far easier to scale across smartphones, UPI switches, and cloud APIs—is software-level Post-Quantum Cryptography (PQC) built on lattice-based mathematical problems standardized globally.",
+          "For Indian banks, Aadhaar infrastructure, and stock exchanges, cryptographic agility—knowing exactly where legacy certificates, TLS handshakes, and hardware security modules (HSMs) reside—is becoming an essential multi-year compliance audit.",
+          "Beyond cybersecurity, quantum magnetometers and gravimeters promise breakthroughs in mineral prospecting and GPS-denied navigation for maritime and mountain corridors."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Banking & Payment Security", "detail": "Early cryptographic inventory upgrades protect long-lived banking secrets, citizen records, and treasury settlements against future decryption." },
+          { "label": "Telecom & Fibre Operators", "detail": "C-DOT indigenous QKD appliances create domestic high-assurance security products for government and enterprise fibre links." },
+          { "label": "Deep-Tech Startups", "detail": "Dedicated T-Hub grants support Indian quantum software, cryogenics, photonics, and precision-sensor startups." },
+          { "label": "Academic Talent Pipeline", "detail": "Cross-disciplinary fellowships bridge physics, electrical engineering, and cryptographic software engineering." },
+          { "label": "Digital Public Infrastructure", "detail": "Prepares UPI, DigiLocker, and PKI certificate authorities for seamless PQC algorithm rotation over the next decade." }
+        ],
+        "timeline": [
+          { "date": "Apr 2023", "event": "Union Cabinet approves ₹6,003.65 crore National Quantum Mission (2023–2031)." },
+          { "date": "2024", "event": "NIST finalizes first global Post-Quantum Cryptography (PQC) algorithms; DST establishes four national T-Hubs." },
+          { "date": "2025", "event": "C-DOT and IIT teams demonstrate long-distance indigenous QKD over live optical fibre networks." },
+          { "date": "Dec 2026", "event": "Critical financial and telecom institutions accelerate cryptographic-agility inventories and PQC pilot testing." }
+        ],
+        "author": "Samvad Global Tech Desk",
+        "location": "Bengaluru / Chennai / New Delhi"
+      },
+      "hi": {
+        "title": "पोस्ट-क्वांटम एन्क्रिप्शन और भारत का राष्ट्रीय क्वांटम मिशन: बैंक और दूरसंचार नेटवर्क अभी से सुरक्षा क्यों बदल रहे हैं",
+        "subtitle": "भविष्य के क्वांटम कंप्यूटरों द्वारा मौजूदा पासवर्ड प्रणाली तोड़ने से पहले ही 'अभी डेटा चुराओ, बाद में डिक्रिप्ट करो' खतरे से निपटने के लिए नई सुरक्षा तकनीक अपनाई जा रही है।",
+        "kicker": "अग्रणी तकनीक व साइबर सुरक्षा",
+        "summary": "राष्ट्रीय क्वांटम मिशन के चार प्रमुख केंद्र क्वांटम संचार और सेंसर विकसित कर रहे हैं, वहीं बैंक और डिजिटल पेमेंट सिस्टम पोस्ट-क्वांटम क्रिप्टोग्राफी की ओर बढ़ने की तैयारी कर रहे हैं।",
+        "leadParagraph": "मौजूदा RSA और एलिप्टिक-कर्व एन्क्रिप्शन को तोड़ने में सक्षम पूर्ण क्वांटम कंप्यूटर अभी कुछ वर्ष दूर हैं, फिर भी बैंकों, दूरसंचार कंपनियों और रक्षा नेटवर्क के सुरक्षा विशेषज्ञ आज ही अपनी एन्क्रिप्शन प्रणालियां बदल रहे हैं। इसके पीछे 'हार्वेस्ट नाउ, डिक्रिप्ट लेटर' नामक वास्तविक खतरा है—अर्थात संवेदनशील एन्क्रिप्टेड डेटा आज चुराकर भविष्य में क्वांटम मशीनों से खोलने की आशंका।",
+        "bodyParagraphs": [
+          "₹6,003 करोड़ के राष्ट्रीय क्वांटम मिशन के तहत आईआईएससी बेंगलुरु, आईआईटी मद्रास-सीडॉट, आईआईटी बॉम्बे और आईआईटी दिल्ली में चार विशेष थीमैटिक हब (T-Hubs) क्वांटम कंप्यूटिंग, क्वांटम की डिस्ट्रीब्यूशन (QKD), क्वांटम सामग्री और सटीक सेंसिंग पर शोध का नेतृत्व कर रहे हैं।",
+          "व्यावहारिक सुरक्षा में दो तकनीकें साथ चल रही हैं। पहली है फाइबर ऑप्टिक पर हार्डवेयर आधारित QKD, जो डेटा के बीच में किसी भी ताक-झांक का तुरंत पता लगा लेती है। दूसरी—जिसे स्मार्टफोन, यूपीआई और क्लाउड एपीआई पर बड़े पैमाने पर लागू करना आसान है—सॉफ्टवेयर आधारित पोस्ट-क्वांटम क्रिप्टोग्राफी (PQC) है।",
+          "भारतीय बैंकों, शेयर बाज़ारों और डिजिटल जन-अवसंरचना के लिए 'क्रिप्टोग्राफिक एजीलिटी' अर्थात पुराने डिजिटल सर्टिफिकेट और हार्डवेयर सुरक्षा मॉड्यूल का पूरा लेखा-जोखा तैयार करना अनिवार्य सुरक्षा ऑडिट बनता जा रहा है।",
+          "साइबर सुरक्षा से आगे, क्वांटम सेंसर खनिज अन्वेषण और जीपीएस-रहित नेविगेशन में भी नए आयाम खोल रहे हैं।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "बैंकिंग व भुगतान सुरक्षा", "detail": "समयपूर्व एन्क्रिप्शन अद्यतन से दीर्घकालिक वित्तीय लेनदेन और नागरिक डेटा भविष्य के क्वांटम खतरों से सुरक्षित रहते हैं।" },
+          { "label": "स्वदेशी दूरसंचार उपकरण", "detail": "सी-डॉट द्वारा विकसित QKD प्रणालियां सरकारी और कॉर्पोरेट फाइबर नेटवर्क को स्वदेशी सुरक्षा कवच प्रदान करती हैं।" },
+          { "label": "डीप-टेक स्टार्टअप", "detail": "क्वांटम सॉफ्टवेयर, फोटोनिक्स और सटीक सेंसर बनाने वाले भारतीय स्टार्टअप्स को राष्ट्रीय हब से अनुदान व प्रयोगशाला सहयोग मिलता है।" },
+          { "label": "शैक्षणिक व शोध प्रतिभा", "detail": "भौतिकी, इलेक्ट्रॉनिक्स और कंप्यूटर विज्ञान के बीच अंतःविषय फेलोशिप से विशेषज्ञ मानव संसाधन तैयार हो रहा है।" },
+          { "label": "डिजिटल पब्लिक इन्फ्रास्ट्रक्चर", "detail": "आने वाले वर्षों में यूपीआई और डिजिलॉकर जैसी प्रणालियों को सुगम PQC एल्गोरिदम बदलाव के लिए तैयार किया जा रहा है।" }
+        ],
+        "timeline": [
+          { "date": "अप्रैल 2023", "event": "केंद्रीय मंत्रिमंडल ने ₹6,003.65 करोड़ के राष्ट्रीय क्वांटम मिशन (2023–2031) को स्वीकृति दी।" },
+          { "date": "2024", "event": "वैश्विक PQC मानक तय हुए तथा विज्ञान-प्रौद्योगिकी विभाग ने चार राष्ट्रीय टी-हब स्थापित किए।" },
+          { "date": "2025", "event": "सी-डॉट और आईआईटी टीमों ने लंबी दूरी के ऑप्टिकल फाइबर पर स्वदेशी QKD का सफल प्रदर्शन किया।" },
+          { "date": "दिसंबर 2026", "event": "प्रमुख बैंकिंग व दूरसंचार संस्थानों द्वारा क्रिप्टोग्राफिक ऑडिट और PQC पायलट परीक्षण में तेज़ी।" }
+        ],
+        "author": "संवाद ग्लोबल तकनीक डेस्क",
+        "location": "बेंगलुरु / चेन्नई / नई दिल्ली"
+      }
+    },
+    {
+      "id": "sg-q-005",
+      "slug": "diaspora-gulf-digital-consular-grievance-madad-emigrate",
+      "category": "community",
+      "queuedAt": "2026-12-27T07:20:00+05:30",
+      "priority": 5,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["Gulf Workers", "e-Migrate", "MADAD", "Pravasi Bharatiya", "Consular Services"],
+      "sources": [
+        {
+          "name": "Ministry of External Affairs — e-Migrate & MADAD Portal",
+          "url": "https://emigrate.gov.in/",
+          "type": "Consular Welfare Portal"
+        }
+      ],
+      "en": {
+        "title": "Digital Consular Protections for Overseas Workers: How e-Migrate, MADAD, and Pravasi Bharatiya Bima Help Blue-Collar Diaspora",
+        "subtitle": "From verifying overseas employer contracts before departure to resolving unpaid wage disputes at Indian missions in the Gulf, digital portals are cutting middleman abuse.",
+        "kicker": "Worker Welfare & Diaspora Rights",
+        "summary": "Nearly nine million Indians work across GCC economies. Understanding mandatory e-Migrate registration, ₹10-lakh Pravasi Bharatiya Bima insurance, and consular MADAD ticketing protects vulnerable families from distress.",
+        "leadParagraph": "While skilled tech and medical diaspora capture headlines in Europe and North America, the backbone of India's remittance lifeline remains millions of construction, hospitality, logistics, and domestic workers across the Gulf Cooperation Council (GCC) states. Historically, passport confiscation, contract substitution upon arrival, and unpaid salaries left workers isolated until local welfare groups intervened. Over recent years, integrated digital consular tools have created a clear verification shield.",
+        "bodyParagraphs": [
+          "The e-Migrate platform requires registered recruiting agents and verified foreign employers recruiting Emigration Check Required (ECR) passport holders to log standardized employment contracts—specifying salary in local currency, working hours, accommodation, and return airfare—before emigration clearance is issued at Indian airports.",
+          "Alongside verified contracts sits the mandatory Pravasi Bharatiya Bima Yojana (PBBY), an affordable multi-year insurance policy covering accidental death, permanent disability up to ₹10 lakh, medical emergencies, and legal expenses abroad—crucially accessible online with quick claim settlement for dependents back home.",
+          "When disputes arise overseas, the MADAD (Consular Grievances Monitoring System) links aggrieved workers or their families in Indian districts directly with Labour & Community Welfare Officers at Indian embassies in Riyadh, Abu Dhabi, Doha, Muscat, Kuwait, and Manama, tracking escalation timelines visibly.",
+          "The persistent blind spot involves workers travelling on tourist or visit visas converted informally abroad without e-Migrate registration—making grassroots district awareness drives across high-migration belts vital."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Blue-Collar Migrant Workers", "detail": "Pre-verified e-Migrate employer contracts stop illegal contract substitution and preserve passport custody rights." },
+          { "label": "Dependent Families in India", "detail": "PBBY insurance and direct mission escalation through MADAD offer structured financial and legal fallback during emergencies." },
+          { "label": "State Migrant Resource Centres", "detail": "States like Kerala, Uttar Pradesh, Bihar, and Telangana coordinate pre-departure verification to block unlicensed sub-agents." },
+          { "label": "GCC Employer Accountability", "detail": "Verified digital blacklisting prevents repeat-offender foreign contractors from recruiting freely in India." },
+          { "label": "Consular Transparency", "detail": "Time-stamped grievance tickets bring measurable accountability across embassies and regional passport offices." }
+        ],
+        "timeline": [
+          { "date": "2014–2015", "event": "MEA launches e-Migrate system and MADAD consular grievance portal to digitize overseas worker protection." },
+          { "date": "2017–2019", "event": "Pravasi Bharatiya Bima Yojana coverage upgraded to ₹10 lakh with streamlined online policy renewal." },
+          { "date": "2024", "event": "Enhanced e-Migrate portal integrates DigiLocker and state-level toll-free migrant helplines." },
+          { "date": "Dec 2026", "event": "Joint GCC wage-protection system alignment and multilingual chatbot support expand worker awareness." }
+        ],
+        "author": "Samvad Global Diaspora & Community Desk",
+        "location": "Dubai / Riyadh / Kochi"
+      },
+      "hi": {
+        "title": "विदेशी कामगारों के लिए डिजिटल सुरक्षा कवच: ई-माइग्रेट, मदद पोर्टल और प्रवासी भारतीय बीमा योजना की उपयोगिता",
+        "subtitle": "विदेश जाने से पहले रोजगार अनुबंध के सत्यापन से लेकर खाड़ी देशों के भारतीय दूतावासों में बकाया वेतन विवाद सुलझाने तक, डिजिटल पोर्टल श्रमिकों का सहारा बन रहे हैं।",
+        "kicker": "प्रवासी श्रमिक कल्याण व अधिकार",
+        "summary": "खाड़ी देशों में लगभग 90 लाख भारतीय कार्यरत हैं। जानिए अनिवार्य ई-माइग्रेट पंजीकरण, ₹10 लाख का प्रवासी भारतीय बीमा और 'मदद' पोर्टल श्रमिक परिवारों को धोखाधड़ी से कैसे बचाते हैं।",
+        "leadParagraph": "यूरोप और अमेरिका के आईटी व चिकित्सा पेशेवरों की चर्चा के बीच भारत आने वाले प्रेषण (रेमिटेंस) की असली रीढ़ खाड़ी देशों (GCC) में कार्यरत लाखों निर्माण, लॉजिस्टिक्स, आतिथ्य और घरेलू कामगार हैं। अतीत में पासपोर्ट जब्ती, विदेश पहुंचते ही अनुबंध बदल देने और वेतन न मिलने जैसी समस्याओं से श्रमिक असहाय हो जाते थे। अब एकीकृत डिजिटल काउंसलर पोर्टलों ने एक स्पष्ट सुरक्षा कवच तैयार किया है।",
+        "bodyParagraphs": [
+          "ई-माइग्रेट (e-Migrate) प्रणाली के तहत पंजीकृत भर्ती एजेंटों और विदेशी नियोक्ताओं को ECR पासपोर्ट धारक श्रमिक को भेजने से पहले मानकीकृत रोजगार अनुबंध दर्ज करना अनिवार्य होता है—जिसमें वेतन, कार्य के घंटे, आवास और वापसी टिकट का स्पष्ट उल्लेख रहता है।",
+          "इसके साथ ही 'प्रवासी भारतीय बीमा योजना' (PBBY) किफायती प्रीमियम पर ₹10 लाख तक का दुर्घटना, स्थायी विकलांगता, चिकित्सा आपातकाल और कानूनी सहायता कवर प्रदान करती है, जिसका लाभ भारत में रहने वाले आश्रितों को भी ऑनलाइन क्लेम द्वारा मिलता है।",
+          "यदि विदेश में कोई विवाद या संकट उत्पन्न होता है, तो 'मदद' (MADAD) पोर्टल के जरिए श्रमिक या भारत में उनके परिजन सीधे रियाद, अबू धाबी, दोहा, मस्कट, कुवैत और मनामा स्थित भारतीय दूतावासों के श्रम कल्याण अधिकारियों तक शिकायत पहुंचा सकते हैं और उसकी स्थिति ट्रैक कर सकते हैं।",
+          "सबसे बड़ी सावधानी अभी भी टूरिस्ट या विजिट वीजा पर काम करने के झांसे से बचने की है—क्योंकि ऐसे मामले ई-माइग्रेट रिकॉर्ड से बाहर रह जाते हैं, इसलिए जिलों में जनजागरूकता अत्यंत आवश्यक है।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "प्रवासी श्रमिक", "detail": "पूर्व-सत्यापित ई-माइग्रेट अनुबंध से विदेश में वेतन कटौती, धोखाधड़ी और पासपोर्ट जब्ती पर अंकुश लगता है।" },
+          { "label": "भारत में आश्रित परिवार", "detail": "PBBY बीमा और मदद पोर्टल पर सीधी शिकायत सुविधा संकट के समय त्वरित आर्थिक व कानूनी सहारा देती है।" },
+          { "label": "राज्य प्रवासी सहायता केंद्र", "detail": "केरल, उत्तर प्रदेश, बिहार और तेलंगाना के जिला केंद्र अवैध उप-एजेंटों के खिलाफ प्रस्थान-पूर्व जांच बढ़ा रहे हैं।" },
+          { "label": "नियोक्ता जवाबदेही", "detail": "नियम तोड़ने वाले विदेशी ठेकेदारों को ई-माइग्रेट पर काली सूची में डालने से भविष्य में श्रमिकों की सुरक्षा बढ़ती है।" },
+          { "label": "दूतावास पारदर्शिता", "detail": "समयबद्ध डिजिटल टिकट प्रणाली से शिकायत निवारण की जवाबदेही और गति में स्पष्ट सुधार आया है।" }
+        ],
+        "timeline": [
+          { "date": "2014–2015", "event": "विदेश मंत्रालय ने श्रमिक सुरक्षा डिजिटलीकरण हेतु ई-माइग्रेट और मदद काउंसलर पोर्टल की शुरुआत की।" },
+          { "date": "2017–2019", "event": "प्रवासी भारतीय बीमा योजना का कवर बढ़ाकर ₹10 लाख किया गया और ऑनलाइन नवीनीकरण सुगम बना।" },
+          { "date": "2024", "event": "अद्यतन ई-माइग्रेट पोर्टल ने डिजिलॉकर और राज्य-स्तरीय प्रवासी हेल्पलाइन से एकीकरण किया।" },
+          { "date": "दिसंबर 2026", "event": "जीसीसी वेतन-सुरक्षा प्रणालियों से समन्वय और बहुभाषी सहायता डेस्क से श्रमिक जागरूकता में विस्तार।" }
+        ],
+        "author": "संवाद ग्लोबल प्रवासी एवं समुदाय डेस्क",
+        "location": "दुबई / रियाद / कोच्चि"
+      }
+    },
+    {
+      "id": "sg-q-006",
+      "slug": "sebi-t-plus-zero-instant-settlement-retail-investors",
+      "category": "economy",
+      "queuedAt": "2026-12-27T07:25:00+05:30",
+      "priority": 6,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["SEBI", "Capital Markets", "T+0 Settlement", "Retail Investors", "Stock Exchanges"],
+      "sources": [
+        {
+          "name": "Securities and Exchange Board of India (SEBI)",
+          "url": "https://www.sebi.gov.in/",
+          "type": "Capital Markets Regulator"
+        }
+      ],
+      "en": {
+        "title": "Optional T+0 Same-Day Settlement in Indian Equities: How Instant Stock Clearing Works for Retail Savers",
+        "subtitle": "After leading global markets with T+1 clearing, SEBI's expanding same-day settlement framework links UPI-like speed with demat and broker liquidity rules.",
+        "kicker": "Capital Markets & Regulation",
+        "summary": "Selling shares and waiting days for cash to arrive is fading fast. Here is how India's optional T+0 same-day stock settlement works alongside T+1, and what foreign portfolio investors watch.",
+        "leadParagraph": "When India completed the shift to T+1 equity settlement across all listed stocks in early 2023—well ahead of the United States and Europe—skeptics warned of operational friction across time zones. Instead, volumes hit records without systemic hiccups. Building on that foundation, SEBI has expanded an optional T+0 same-day settlement track across top liquid equities, turning share sales into same-afternoon bank liquidity.",
+        "bodyParagraphs": [
+          "Under optional T+0 settlement, trades executed during the designated intraday window settle shares and funds on the very same day—either by end-of-day batch or near-instant clearing—meaning a retail investor selling stock at 11:00 AM can receive payout directly into their bank account before evening rather than waiting until the next working day.",
+          "Maintaining T+0 as optional alongside the main T+1 book prevents liquidity fragmentation. Foreign Portfolio Investors (FPIs) operating across US and European time zones can continue settling via T+1 custodian instructions without forcing overnight pre-funding, while domestic retail investors gain immediate capital velocity.",
+          "Crucially, same-day clearing reduces counterparty default risk at clearing corporations—shorter settlement windows mean fewer hours of uncollateralized market exposure during volatile sessions—and curbs illegal dabba or off-exchange trading lures.",
+          "Brokers and depository participants must nevertheless modernize real-time UPI ASBA (Application Supported by Blocked Amount) fund-blocking rails so retail clients retain interest on idle cash until trades actually execute."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Retail Equity Investors", "detail": "Same-day cash release upon share sale improves personal liquidity for emergencies without breaking fixed deposits." },
+          { "label": "UPI-ASBA Safety", "detail": "Funds remain safely blocked in investors' own bank accounts rather than sitting idle in broker pool ledgers." },
+          { "label": "Foreign Portfolio Investors", "detail": "Parallel T+1 preservation protects global institutional participation while India tests faster clearing." },
+          { "label": "Clearing Corporations", "detail": "Compressed settlement cycles trim systemic margin exposure during sharp global market swings." },
+          { "label": "Broker Tech Stack", "detail": "Discount and full-service brokers invest in real-time bank API treasury synchronization." }
+        ],
+        "timeline": [
+          { "date": "Jan 2023", "event": "India becomes the first major equity market globally to complete transition to T+1 settlement across listed equities." },
+          { "date": "Mar 2024", "event": "SEBI launches optional beta version of T+0 same-day settlement for select liquid stocks." },
+          { "date": "2025", "event": "Expanded T+0 stock basket and Qualified Stock Brokers integration widen access for domestic investors." },
+          { "date": "Dec 2026", "event": "UPI-ASBA secondary market integration complements same-day clearing adoption." }
+        ],
+        "author": "Samvad Global Economics Desk",
+        "location": "Mumbai"
+      },
+      "hi": {
+        "title": "भारतीय शेयर बाज़ार में वैकल्पिक T+0 समान-दिन निपटान: खुदरा निवेशकों के लिए तुरंत कैश और सुरक्षित डीमैट व्यवस्था",
+        "subtitle": "T+1 निपटान में विश्व का नेतृत्व करने के बाद सेबी का विस्तारित T+0 ढांचा शेयर बिक्री के दिन ही बैंक खाते में राशि उपलब्ध कराने की दिशा में बढ़ रहा है।",
+        "kicker": "पूंजी बाज़ार व विनियमन",
+        "summary": "शेयर बेचने के बाद नकदी के लिए कई दिन इंतजार करने का दौर समाप्त हो रहा है। जानिए भारत की वैकल्पिक T+0 व्यवस्था T+1 के साथ कैसे चलती है और खुदरा निवेशकों को क्या लाभ मिलता है।",
+        "leadParagraph": "जब भारत ने अमेरिका और यूरोप से पहले ही वर्ष 2023 में सभी सूचीबद्ध शेयरों के लिए T+1 निपटान (व्यापार के अगले दिन शेयर व पैसे का लेनदेन) लागू किया था, तब कई विदेशी विश्लेषकों ने परिचालन बाधाओं की आशंका जताई थी। लेकिन भारतीय बाज़ार ने बिना किसी अवरोध के नया रिकॉर्ड बनाया। इसी आधार पर सेबी (SEBI) ने प्रमुख तरल शेयरों में वैकल्पिक T+0 यानी उसी दिन निपटान का विस्तार किया है।",
+        "bodyParagraphs": [
+          "वैकल्पिक T+0 व्यवस्था के तहत निर्धारित समयसीमा में किए गए सौदों का निपटान उसी कार्यदिवस पर हो जाता है। इसका अर्थ है कि सुबह शेयर बेचने वाले खुदरा निवेशक को शाम से पहले ही बैंक खाते में धनराशि प्राप्त हो सकती है।",
+          "इसे मुख्य T+1 बाज़ार के समानांतर 'वैकल्पिक' रखने का लाभ यह है कि बाज़ार की तरलता नहीं बंटती। अमेरिकी और यूरोपीय टाइम-ज़ोन में काम करने वाले विदेशी संस्थागत निवेशक (FPI) अपने कस्टोडियन के माध्यम से T+1 में सहज काम जारी रख सकते हैं, जबकि घरेलू निवेशकों को तेज़ तरलता मिलती है।",
+          "त्वरित निपटान से क्लियरिंग कॉरपोरेशन का काउंटरपार्टी जोखिम भी घटता है—उतार-चढ़ाव वाले दिनों में खुला जोखिम कम घंटों तक रहता है और अनौपचारिक सट्टेबाज़ी का आकर्षण कम होता है।",
+          "इसके साथ ही UPI-ASBA प्रणाली के विस्तार से निवेशक का पैसा ब्रोकर के खाते में जमा होने के बजाय उसके अपने बैंक खाते में ही सुरक्षित ब्लॉक रहता है।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "खुदरा शेयर निवेशक", "detail": "शेयर बेचते ही उसी दिन नकदी उपलब्ध होने से आपात जरूरतों के लिए तरलता प्रबंधन बेहतर होता है।" },
+          { "label": "UPI-ASBA सुरक्षा", "detail": "निवेशकों की राशि ब्रोकर के पूल खाते के बजाय उनके अपने बैंक खाते में सुरक्षित ब्लॉक रहती है और ब्याज भी मिलता है।" },
+          { "label": "विदेशी संस्थागत निवेशक", "detail": "T+1 विकल्प बने रहने से वैश्विक फंड प्रबंधकों को समय-क्षेत्र की कोई बाधा नहीं आती।" },
+          { "label": "बाज़ार स्थिरता", "detail": "कम निपटान अवधि से तेज उतार-चढ़ाव के समय डिफॉल्ट और मार्जिन जोखिम घटता है।" },
+          { "label": "ब्रोकिंग तकनीक", "detail": "ब्रोकरेज प्लेटफॉर्म रियल-टाइम बैंक एपीआई और त्वरित डीमैट मिलान में निवेश बढ़ा रहे हैं।" }
+        ],
+        "timeline": [
+          { "date": "जनवरी 2023", "event": "भारत सभी सूचीबद्ध शेयरों में T+1 निपटान पूरा करने वाला विश्व का पहला प्रमुख बाज़ार बना।" },
+          { "date": "मार्च 2024", "event": "सेबी ने चुनिंदा प्रमुख शेयरों के लिए वैकल्पिक T+0 बीटा संस्करण लॉन्च किया।" },
+          { "date": "2025", "event": "अधिक तरल शेयरों और योग्य स्टॉक ब्रोकर्स तक T+0 निपटान का विस्तार।" },
+          { "date": "दिसंबर 2026", "event": "द्वितीयक बाज़ार में UPI-ASBA एकीकरण ने समान-दिन निपटान को और सुगम बनाया।" }
+        ],
+        "author": "संवाद ग्लोबल अर्थशास्त्र डेस्क",
+        "location": "मुंबई"
+      }
+    },
+    {
+      "id": "sg-q-007",
+      "slug": "pumped-hydro-bess-energy-storage-grid-transition",
+      "category": "national",
+      "queuedAt": "2026-12-27T07:30:00+05:30",
+      "priority": 7,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["Energy Storage", "BESS", "Pumped Hydro", "Solar Grid", "500 GW"],
+      "sources": [
+        {
+          "name": "Central Electricity Authority (CEA) — National Electricity Plan",
+          "url": "https://cea.nic.in/",
+          "type": "Power Grid Planning Authority"
+        }
+      ],
+      "en": {
+        "title": "Solving India's Evening Power Peak: Pumped Hydro vs Battery Energy Storage Systems (BESS)",
+        "subtitle": "Solar panels generate abundant cheap electricity at noon, but residential cooling demand peaks after sunset—making grid-scale storage India's decisive clean-power frontier.",
+        "kicker": "Grid Engineering & Energy Transition",
+        "summary": "With falling lithium-iron-phosphate (LFP) battery prices and Viability Gap Funding tenders alongside off-river pumped hydro projects, Indian utilities are shifting from pure daytime solar to round-the-clock dispatchable renewables.",
+        "leadParagraph": "Adding gigawatts of solar panels in Rajasthan and Gujarat solved only half of India's decarbonization challenge. Every evening between 6:30 PM and 10:30 PM, solar generation drops to zero just as households switch on lights, fans, and air conditioners—leaving grids reliant on coal plants to ramp steeply at dusk. Grid-scale energy storage—combining Battery Energy Storage Systems (BESS) and Pumped Storage Hydropower (PSP)—now bridges that evening cliff.",
+        "bodyParagraphs": [
+          "Battery Energy Storage Systems (BESS), predominantly lithium-iron-phosphate containers, excel at 2-to-4-hour evening peak shifting and sub-second frequency balancing. Aided by steep declines in global cell prices and central Viability Gap Funding (VGF) covering up to 30%–40% of capital costs, recent state utility auctions in Gujarat, Maharashtra, and Rajasthan have cleared BESS tariffs competitive with peaking gas or expensive imported coal power.",
+          "Meanwhile, Pumped Storage Hydropower (PSP) acts as a massive water battery for 6-to-8-hour overnight storage. Using surplus daytime solar power to pump water from a lower reservoir up to an upper ridge reservoir—and releasing it through reversible turbines after sunset—off-stream closed-loop PSP sites in Andhra Pradesh, Madhya Pradesh, and Maharashtra avoid river-dam displacement while offering 40-year asset lifespans.",
+          "Together with inter-regional Green Energy Corridors, co-locating storage at solar substations eliminates costly transmission congestion and curtails zero-price noon oversupply.",
+          "Long-term success depends on domestic cell manufacturing under PLI-ACC incentives and clear time-of-day tariff signals rewarding utilities that supply verified evening peak megawatts."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Evening Power Reliability", "detail": "Dedicated storage reduces unscheduled evening summer power cuts in growing semi-urban and rural feeders." },
+          { "label": "DISCOM Power Costs", "detail": "Storing ₹2.50/kWh noon solar for evening use avoids buying costly ₹10/kWh spot exchange electricity during peak hours." },
+          { "label": "Battery & Hydro Manufacturing", "detail": "Drives domestic demand for LFP battery pack assembly, power inverters, and reversible hydro turbines." },
+          { "label": "Industrial Clean Power", "detail": "Enables round-the-clock (RTC) renewable contracts for steel, aluminium, and data-centre buyers." },
+          { "label": "Grid Stability", "detail": "Millisecond BESS response stabilizes grid frequency as variable wind and solar shares rise." }
+        ],
+        "timeline": [
+          { "date": "2023", "event": "Central Electricity Authority projects 74 GW of combined BESS and Pumped Hydro storage requirement by 2031–32." },
+          { "date": "2024", "event": "Cabinet approves Viability Gap Funding scheme for grid-scale BESS; streamlined clearances issued for off-river PSP sites." },
+          { "date": "2025", "event": "Storage-linked Firm and Dispatchable Renewable Energy (FDRE) tenders outpace plain solar bids." },
+          { "date": "Dec 2026", "event": "Falling LFP storage tariffs trigger multi-gigawatt state utility BESS awards across western and southern grids." }
+        ],
+        "author": "Samvad Global National Desk",
+        "location": "New Delhi / Kurnool / Gandhinagar"
+      },
+      "hi": {
+        "title": "शाम के पीक बिजली संकट का समाधान: पंप्ड हाइड्रो बनाम बैटरी ऊर्जा भंडारण प्रणाली (BESS)",
+        "subtitle": "सोलर पैनल दोपहर में सस्ती बिजली पैदा करते हैं, लेकिन घरों में एसी व रोशनी की मांग सूर्यास्त के बाद चरम पर होती है—इसलिए ग्रिड-स्तरीय ऊर्जा भंडारण भारत की अगली बड़ी ऊर्जा क्रांति है।",
+        "kicker": "पावर ग्रिड व ऊर्जा संक्रमण",
+        "summary": "लिथियम-आयरन-फॉस्फेट बैटरी की गिरती कीमतों, केंद्र की VGF सहायता और बंद-लूप पंप्ड हाइड्रो परियोजनाओं के साथ भारतीय बिजली कंपनियां अब 24 घंटे विश्वसनीय हरित बिजली की ओर बढ़ रही हैं।",
+        "leadParagraph": "राजस्थान और गुजरात में विशाल सोलर पार्क लगाने से भारत की स्वच्छ ऊर्जा चुनौती का केवल आधा हिस्सा हल हुआ है। हर शाम 6:30 से रात 10:30 बजे के बीच जब सूरज ढलता है, सौर उत्पादन शून्य हो जाता है, ठीक उसी समय घरों में पंखे, कूलर और एसी चलने से मांग चरम पर पहुंच जाती है। इसी शाम के अंतर को पाटने के लिए बैटरी ऊर्जा भंडारण (BESS) और पंप्ड स्टोरेज हाइड्रो (PSP) निर्णायक भूमिका निभा रहे हैं।",
+        "bodyParagraphs": [
+          "लिथियम-आयरन-फॉस्फेट (LFP) आधारित बैटरी भंडारण प्रणालियां 2 से 4 घंटे की शाम की पीक मांग पूरी करने और ग्रिड की आवृत्ति तुरंत संतुलित करने में बेहद सक्षम हैं। वैश्विक बैटरी सेल कीमतों में भारी गिरावट और केंद्र सरकार की वायबिलिटी गैप फंडिंग (VGF) से गुजरात, महाराष्ट्र और राजस्थान की निविदाओं में बैटरी भंडारण दरें पीक-आवर बिजली के मुकाबले प्रतिस्पर्धी हो गई हैं।",
+          "दूसरी ओर, पंप्ड स्टोरेज हाइड्रो (PSP) एक विशाल 'जल बैटरी' की तरह 6 से 8 घंटे का बैकअप देता है। इसमें दोपहर की अतिरिक्त सस्ती सौर बिजली से निचले जलाशय का पानी ऊपरी जलाशय में पंप किया जाता है और शाम को टरबाइन चलाकर बिजली पैदा की जाती है। नदी से अलग बंद-लूप (Off-river) परियोजनाओं में विस्थापन समस्या भी नहीं होती और इनकी उम्र 40 वर्ष तक रहती है।",
+          "सोलर सबस्टेशनों के पास ही स्टोरेज लगाने से दोपहर की अतिरिक्त बिजली बर्बाद नहीं होती और ट्रांसमिशन लाइनों पर भीड़ भी कम होती है।",
+          "दीर्घकालिक आत्मनिर्भरता के लिए PLI-ACC योजना के तहत भारत में ही बैटरी सेल निर्माण शुरू होना सबसे महत्वपूर्ण कड़ी रहेगा।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "शाम की निर्बाध बिजली", "detail": "ग्रिड भंडारण से गर्मियों की शाम कस्बों और ग्रामीण क्षेत्रों में अघोषित बिजली कटौती कम करने में मदद मिलती है।" },
+          { "label": "डिस्कॉम खर्च में बचत", "detail": "दोपहर की ₹2.50/यूनिट सौर बिजली संचित कर शाम को इस्तेमाल करने से ₹10/यूनिट की महंगी स्पॉट खरीद से बचाव होता है।" },
+          { "label": "बैटरी व टरबाइन उद्योग", "detail": "घरेलू स्तर पर LFP बैटरी पैक असेंबली, इन्वर्टर और रिवर्सिबल हाइड्रो टरबाइन निर्माण को मांग मिलती है।" },
+          { "label": "उद्योगों के लिए 24x7 हरित ऊर्जा", "detail": "इस्पात, एल्युमीनियम और डेटा सेंटरों को चौबीसों घंटे नवीकरणीय बिजली अनुबंध मिल पाते हैं।" },
+          { "label": "ग्रिड स्थिरता", "detail": "तेज़ प्रतिक्रिया वाली बैटरी प्रणालियां पवन व सौर ऊर्जा बढ़ने पर ग्रिड वोल्टेज को संतुलित रखती हैं।" }
+        ],
+        "timeline": [
+          { "date": "2023", "event": "केंद्रीय विद्युत प्राधिकरण ने 2031–32 तक 74 गीगावाट बैटरी और पंप्ड हाइड्रो भंडारण जरूरत का अनुमान जारी किया।" },
+          { "date": "2024", "event": "ग्रिड बैटरी भंडारण हेतु VGF योजना स्वीकृत और ऑफ-रिवर पंप्ड हाइड्रो परियोजनाओं के लिए त्वरित मंजूरी नियम लागू।" },
+          { "date": "2025", "event": "भंडारण-युक्त डिस्पैचेबल स्वच्छ ऊर्जा (FDRE) निविदाओं ने साधारण सोलर बोलियों को पीछे छोड़ा।" },
+          { "date": "दिसंबर 2026", "event": "गिरती बैटरी दरों के चलते पश्चिमी और दक्षिणी ग्रिड में बहु-गीगावाट राज्य उपयोगिता टेंडर तेज़।" }
+        ],
+        "author": "संवाद ग्लोबल राष्ट्रीय डेस्क",
+        "location": "नई दिल्ली / कुरनूल / गांधीनगर"
+      }
+    },
+    {
+      "id": "sg-q-008",
+      "slug": "global-deep-sea-cable-resilience-red-sea-indo-pacific",
+      "category": "world",
+      "queuedAt": "2026-12-27T07:35:00+05:30",
+      "priority": 8,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["Subsea Cables", "Digital Infrastructure", "Indo-Pacific", "Cloud", "Telecom"],
+      "sources": [
+        {
+          "name": "Telecom Regulatory Authority of India (TRAI) — Subsea Cable Recommendations",
+          "url": "https://www.trai.gov.in/",
+          "type": "Telecom Regulation"
+        }
+      ],
+      "en": {
+        "title": "Undersea Internet Cables at Risk: Why India and Indo-Pacific Allies Are Investing in Diverse Subsea Routes and Repair Fleets",
+        "subtitle": "Over 98% of international banking, cloud, and AI traffic travels along fragile seabed fibres—prompting new landing stations beyond Mumbai and Chennai plus Indian-flagged repair ships.",
+        "kicker": "Global Infrastructure & Geopolitics",
+        "summary": "Cable cuts near maritime chokepoints exposed how dependent global finance and cloud services are on a narrow corridor through the Red Sea. Here is how India is diversifying landing ports and seabed repair capacity.",
+        "leadParagraph": "Satellite internet captures public imagination, yet more than 98% of international financial clearing, video streaming, and cross-border cloud traffic still moves through hair-thin glass fibres laid across ocean floors. When anchor drags and maritime security incidents severed multiple subsea cables along the Red Sea bottleneck, latency spiked between Asia and Europe—turning seabed infrastructure into an urgent national security priority.",
+        "bodyParagraphs": [
+          "India sits uniquely astride the Indian Ocean trade and data crossroads, yet for decades nearly all international submarine cable landings concentrated tightly around two coastal hubs—Mumbai on the west coast and Chennai on the east—creating single-point weather and congestion risks. New high-capacity systems such as 2Africa Pearls, India-Europe-Xpress (IEX), and Southeast Asia links are adding fresh landing diversity toward Kochi, Visakhapatnam, Digha, and the Andaman & Nicobar Islands.",
+          "An equally overlooked vulnerability sits in maintenance logistics: globally, only a small fleet of specialized cable-repair vessels operates in the Indian Ocean, often stationed thousands of miles away. Delays in obtaining diplomatic permits or coastal clearances previously stretched cable repairs from days into weeks.",
+          "Regulatory reforms recommended by TRAI aim to designate subsea cable landing stations and repair ships as Critical Information Infrastructure, streamlining customs permissions for spare repeaters and incentivizing Indian-flagged repair ships.",
+          "As India positions itself as a regional AI inference and cloud-hosting hub linking Southeast Asia, the Gulf, and East Africa, resilient multi-path subsea routing determines real-world competitiveness."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Cloud & IT Services", "detail": "Diverse landing stations in Kochi and Visakhapatnam prevent sudden international latency spikes for global capability centres." },
+          { "label": "Banking & Payment Uptime", "detail": "Multi-route redundancy safeguards cross-border card clearing, SWIFT messaging, and diaspora remittance platforms." },
+          { "label": "Island & Coastal Connectivity", "detail": "Subsea spur links transform broadband reliability in the Andaman & Nicobar and Lakshadweep archipelagos." },
+          { "label": "Repair Fleet Autonomy", "detail": "Stationing Indian-flagged cable repair ships trims outage duration from weeks to days during monsoon damage." },
+          { "label": "Indo-Pacific Diplomacy", "detail": "Trusted subsea partnerships under Quad frameworks strengthen regional digital resilience for smaller island nations." }
+        ],
+        "timeline": [
+          { "date": "2020–2023", "event": "Subsea optical links connect Chennai to Andaman & Nicobar Islands and Kochi to Lakshadweep." },
+          { "date": "Jun 2023", "event": "TRAI submits landmark recommendations on licensing, domestic repair vessels, and cable protection zones." },
+          { "date": "2024–2025", "event": "Red Sea cable disruptions highlight chokepoint risk, accelerating alternate Gulf–Europe terrestrial and subsea bypasses." },
+          { "date": "Dec 2026", "event": "New high-fibre-count systems expand India's international bandwidth capacity beyond Mumbai and Chennai." }
+        ],
+        "author": "Samvad Global World Desk",
+        "location": "Mumbai / Visakhapatnam / Singapore"
+      },
+      "hi": {
+        "title": "समुद्री इंटरनेट केबलों की सुरक्षा: भारत और हिंद-प्रशांत देश नए रूट व स्वदेशी मरम्मत जहाजों में निवेश क्यों कर रहे हैं",
+        "subtitle": "वैश्विक बैंकिंग, क्लाउड और एआई डेटा का 98% से अधिक हिस्सा समुद्र तल में बिछे नाजुक फाइबर केबलों से गुजरता है—जिसके चलते मुंबई-चेन्नई के अलावा नए लैंडिंग केंद्र बन रहे हैं।",
+        "kicker": "वैश्विक अवसंरचना व भू-राजनीति",
+        "summary": "समुद्री मार्गों के संकरे बिंदुओं पर केबल कटने की घटनाओं ने दिखा दिया कि लाल सागर मार्ग पर अति-निर्भरता कितनी जोखिम भरी है। जानिए भारत समुद्री डेटा लचीलापन कैसे बढ़ा रहा है।",
+        "leadParagraph": "सैटेलाइट इंटरनेट भले ही सुर्खियों में रहता हो, लेकिन आज भी दुनिया के 98% से अधिक अंतरराष्ट्रीय बैंकिंग लेनदेन, वीडियो स्ट्रीमिंग और क्लाउड डेटा समुद्र की गहराई में बिछे बाल जैसे पतले ऑप्टिकल फाइबर केबलों से ही गुजरते हैं। जब लाल सागर क्षेत्र में जहाजों के लंगर और समुद्री तनाव से कई केबल कटे, तो एशिया और यूरोप के बीच इंटरनेट गति प्रभावित हुई—जिसने समुद्री केबल सुरक्षा को राष्ट्रीय प्राथमिकता बना दिया।",
+        "bodyParagraphs": [
+          "भारत हिंद महासागर के डेटा चौराहे पर स्थित है, फिर भी दशकों तक लगभग सभी अंतरराष्ट्रीय सब-सी केबल केवल दो शहरों—पश्चिम में मुंबई और पूर्व में चेन्नई—में ही उतरते रहे। इससे चक्रवात या स्थानीय अवरोध का खतरा बना रहता था। अब कोच्चि, विशाखापत्तनम, दीघा और अंडमान-निकोबार द्वीप समूह में नए केबल लैंडिंग स्टेशन विकसित किए जा रहे हैं।",
+          "एक अनदेखी कमजोरी केबल मरम्मत जहाजों की कमी रही है: हिंद महासागर में बहुत कम विशेष मरम्मत पोत उपलब्ध हैं, और सीमा-शुल्क व तटीय अनुमतियों में देरी के कारण टूटे केबल ठीक होने में हफ्तों लग जाते थे।",
+          "ट्राई (TRAI) की सिफारिशों में सब-सी केबल लैंडिंग स्टेशनों को महत्वपूर्ण सूचना अवसंरचना का दर्जा देने, अतिरिक्त उपकरणों की त्वरित कस्टम मंजूरी और भारतीय ध्वज वाले मरम्मत जहाजों को प्रोत्साहन देने पर जोर दिया गया है।",
+          "दक्षिण-पूर्व एशिया, खाड़ी और पूर्वी अफ्रीका को जोड़ने वाले क्षेत्रीय क्लाउड व एआई केंद्र के रूप में उभरने के लिए बहु-मार्गीय समुद्री फाइबर नेटवर्क भारत की प्रमुख ताकत बनेगा।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "क्लाउड व आईटी क्षेत्र", "detail": "कोच्चि और विशाखापत्तनम जैसे नए लैंडिंग केंद्र भारत के ग्लोबल कैपेबिलिटी सेंटरों को वैकल्पिक हाई-स्पीड मार्ग देते हैं।" },
+          { "label": "बैंकिंग व भुगतान स्थिरता", "detail": "बहु-मार्गीय फाइबर सुरक्षा अंतरराष्ट्रीय कार्ड निपटान, स्विफ्ट और प्रवासी धनप्रेषण को निर्बाध रखती है।" },
+          { "label": "द्वीप व तटीय ब्रॉडबैंड", "detail": "अंडमान-निकोबार और लक्षद्वीप में समुद्री फाइबर से उच्च-गति इंटरनेट और टेली-स्वास्थ्य सेवाएं मजबूत हुई हैं।" },
+          { "label": "तटीय मरम्मत क्षमता", "detail": "भारतीय मरम्मत पोतों के तैनात होने से केबल कटने पर सुधार का समय हफ्तों से घटकर दिनों में आ सकता है।" },
+          { "label": "हिंद-प्रशांत साझेदारी", "detail": "क्वाड और क्षेत्रीय साझेदारों के साथ विश्वसनीय केबल नेटवर्क छोटे द्वीपीय देशों की डिजिटल सुरक्षा बढ़ाता है।" }
+        ],
+        "timeline": [
+          { "date": "2020–2023", "event": "चेन्नई से अंडमान-निकोबार तथा कोच्चि से लक्षद्वीप तक समुद्री ऑप्टिकल फाइबर लिंक सक्रिय।" },
+          { "date": "जून 2023", "event": "ट्राई ने लाइसेंसिंग, घरेलू केबल-मरम्मत जहाज और सुरक्षा क्षेत्रों पर महत्वपूर्ण सिफारिशें जारी कीं।" },
+          { "date": "2024–2025", "event": "लाल सागर में केबल क्षति ने वैकल्पिक खाड़ी-यूरोप स्थलीय और समुद्री मार्गों की जरूरत को रेखांकित किया।" },
+          { "date": "दिसंबर 2026", "event": "उच्च-क्षमता वाली नई केबल प्रणालियां मुंबई और चेन्नई से आगे भारत की अंतरराष्ट्रीय बैंडविड्थ बढ़ा रही हैं।" }
+        ],
+        "author": "संवाद ग्लोबल विश्व डेस्क",
+        "location": "मुंबई / विशाखापत्तनम / सिंगापुर"
+      }
+    },
+    {
+      "id": "sg-q-009",
+      "slug": "bharat-net-last-mile-rural-fibre-panchayat-enterprise",
+      "category": "community",
+      "queuedAt": "2026-12-27T07:40:00+05:30",
+      "priority": 9,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["BharatNet", "Rural Broadband", "Gram Panchayat", "Local ISPs", "Digital India"],
+      "sources": [
+        {
+          "name": "Department of Telecommunications (DoT) — BharatNet & USOF",
+          "url": "https://dot.gov.in/",
+          "type": "Telecom Policy Bulletin"
+        }
+      ],
+      "en": {
+        "title": "Amended BharatNet and Village Fibre Entrepreneurs: Fixing Last-Mile Rural Broadband Uptime Across Gram Panchayats",
+        "subtitle": "By pairing ring-topology optical resilience with village-level Udyamis who maintain local fibre-to-the-home drops, India aims to turn dark panchayat cables into reliable village Wi-Fi.",
+        "kicker": "Rural Digital Inclusion Explainer",
+        "summary": "Laying fibre up to gram panchayat buildings solved only the middle mile; without local repair incentives, cables sat idle after road digs. Amended BharatNet restructures maintenance around village-level entrepreneurs.",
+        "leadParagraph": "While 4G and 5G mobile towers transformed personal smartphone access across rural India, fixed-line fibre broadband remains indispensable for village schools, primary health clinics, e-governance Common Service Centres (CSCs), and small rural workshops. Under earlier phases of BharatNet, optical fibre reached well over two lakh gram panchayats—yet chronic fibre cuts from road works and slow central maintenance left thousands of panchayat connections dark in practice.",
+        "bodyParagraphs": [
+          "The revamped Amended BharatNet model attacks the uptime problem through two engineering and incentive shifts. First, linear 'tree' spurs are being upgraded to resilient ring-topology optical networks with remote network monitoring so a single excavator cut does not black out an entire block.",
+          "Second—and more transformative for rural communities—last-mile Fibre-to-the-Home (FTTH) delivery is now anchored through local BharatNet Udyamis (village-level fibre entrepreneurs). Operating on revenue-sharing contracts backed by initial hardware support, local technicians have direct financial motivation to splice broken drops within hours and market affordable ₹200–₹400/month home plans to nearby households, coaching centres, and panchayat offices.",
+          "Non-discriminatory access allows private telecoms, regional cable operators, and OTT education platforms to lease dark fibre capacity without duplicating trenching costs.",
+          "Reliable panchayat fibre also unlocks rural tele-medicine consultations, local agritech soil testing uploads, and remote digital work opportunities without forcing rural youth to migrate solely for decent upload bandwidth."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Village Schools & Students", "detail": "Consistent high-bandwidth FTTH supports smart classrooms, online exam preparation, and bilingual digital libraries." },
+          { "label": "Local Fibre Entrepreneurs", "detail": "BharatNet Udyamis earn recurring subscription revenue by maintaining neighbourhood connections right inside their own blocks." },
+          { "label": "Rural Health & CSCs", "detail": "Sub-second tele-consultation video and e-governance portal uptime cuts costly trips to district headquarters." },
+          { "label": "Remote Rural Jobs", "detail": "Stable upload speeds enable BPO support, digital design, and accounting work from tier-4 towns and villages." },
+          { "label": "Regional ISPs & Cable TV", "detail": "Open access lets small local broadband operators scale without massive backhaul capex." }
+        ],
+        "timeline": [
+          { "date": "2011–2017", "event": "National Optical Fibre Network evolves into BharatNet, bringing middle-mile fibre toward gram panchayats." },
+          { "date": "Aug 2023", "event": "Union Cabinet approves ₹1.39 lakh crore Amended BharatNet expansion introducing ring topology and Udyami model." },
+          { "date": "2024–2025", "event": "Village-level FTTH entrepreneur onboarding scales across multiple states with SLA uptime tracking." },
+          { "date": "Dec 2026", "event": "Ring-network upgrades and multi-ISP open access raise active rural household fibre subscriptions." }
+        ],
+        "author": "Samvad Global Diaspora & Community Desk",
+        "location": "Lucknow / Patna / New Delhi"
+      },
+      "hi": {
+        "title": "संशोधित भारतनेट और ग्रामीण फाइबर उद्यमी: ग्राम पंचायतों में अंतिम छोर तक भरोसेमंद ब्रॉडबैंड का मॉडल",
+        "subtitle": "रिंग-टोपोलॉजी ऑप्टिकल नेटवर्क और गांव स्तर के 'भारतनेट उद्यमियों' के माध्यम से कटे फाइबर की त्वरित मरम्मत और सस्ते घरेलू वाई-फाई कनेक्शन का विस्तार हो रहा है।",
+        "kicker": "ग्रामीण डिजिटल समावेशन विश्लेषण",
+        "summary": "ग्राम पंचायत भवन तक फाइबर पहुंचाना केवल आधा काम था; सड़क खुदाई में तार कटने के बाद मरम्मत में देरी से कनेक्शन ठप रहते थे। जानिए संशोधित भारतनेट गांव-स्तरीय उद्यमियों से यह स्थिति कैसे बदल रहा है।",
+        "leadParagraph": "ग्रामीण भारत में 4G और 5G मोबाइल नेटवर्क ने स्मार्टफोन इंटरनेट को सुलभ बनाया है, लेकिन गांव के स्कूलों, प्राथमिक स्वास्थ्य केंद्रों, कॉमन सर्विस सेंटरों (CSC) और छोटे ग्रामीण उद्यमों के लिए स्थिर फिक्स्ड-लाइन फाइबर ब्रॉडबैंड अब भी अनिवार्य है। भारतनेट के शुरुआती चरणों में दो लाख से अधिक ग्राम पंचायतों तक केबल पहुंचा, पर सड़क निर्माण के दौरान तार कटने और केंद्रीय मरम्मत में देरी के कारण बड़ी संख्या में कनेक्शन निष्क्रिय रहते थे।",
+        "bodyParagraphs": [
+          "संशोधित भारतनेट कार्यक्रम इस रखरखाव संकट को दो बड़े बदलावों से हल कर रहा है। पहला, सीधी 'ट्री' लाइन के बजाय रिंग-टोपोलॉजी नेटवर्क और रिमोट निगरानी लागू की जा रही है, ताकि एक जगह तार कटने पर भी पूरे ब्लॉक का इंटरनेट बंद न हो।",
+          "दूसरा और अधिक व्यावहारिक बदलाव 'भारतनेट उद्यमी' (ग्रामीण फाइबर उद्यमी) मॉडल है। राजस्व-साझेदारी अनुबंध पर काम करने वाले स्थानीय तकनीशियन अब कुछ ही घंटों में टूटे फाइबर को जोड़ते हैं और गांव के घरों, कोचिंग केंद्रों व पंचायत दफ्तरों को ₹200–₹400 मासिक जैसे किफायती प्लान बेचते हैं।",
+          "खुले व गैर-भेदभावपूर्ण नेटवर्क नियम निजी दूरसंचार कंपनियों और स्थानीय केबल ऑपरेटरों को भी बिना नई खुदाई किए बैकहॉल क्षमता किराए पर लेने की सुविधा देते हैं।",
+          "भरोसेमंद ग्राम पंचायत फाइबर से ग्रामीण टेली-मेडिसिन, कृषि-परीक्षण डेटा अपलोड और गांव में ही रहकर रिमोट डिजिटल काम करने के नए अवसर खुल रहे हैं।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "ग्रामीण स्कूल व छात्र", "detail": "स्थिर हाई-स्पीड फाइबर से स्मार्ट क्लासरूम, प्रतियोगी परीक्षा तैयारी और डिजिटल पुस्तकालय सुचारु चलते हैं।" },
+          { "label": "स्थानीय फाइबर उद्यमी", "detail": "गांव के युवाओं को अपने ही ब्लॉक में कनेक्शन संभालने और मासिक सब्सक्रिप्शन से नियमित आजीविका मिलती है।" },
+          { "label": "स्वास्थ्य व जन-सेवा केंद्र", "detail": "बिना रुकावट टेली-चिकित्सा परामर्श और ई-गवर्नेंस सेवाओं से जिला मुख्यालय के चक्कर कम होते हैं।" },
+          { "label": "गांव में रिमोट रोजगार", "detail": "अच्छी अपलोड स्पीड से छोटे कस्बों और गांवों में बीपीओ, अकाउंटिंग और डिजिटल डिज़ाइन कार्य संभव होते हैं।" },
+          { "label": "क्षेत्रीय केबल व ISP", "detail": "खुली नेटवर्क पहुंच से छोटे स्थानीय इंटरनेट प्रदाता कम पूंजी में तेजी से विस्तार कर सकते हैं।" }
+        ],
+        "timeline": [
+          { "date": "2011–2017", "event": "नेशनल ऑप्टिकल फाइबर नेटवर्क का भारतनेट में रूपांतरण, ग्राम पंचायतों तक मिडिल-माइल फाइबर विस्तार।" },
+          { "date": "अगस्त 2023", "event": "केंद्रीय मंत्रिमंडल ने रिंग टोपोलॉजी और उद्यमी मॉडल के साथ ₹1.39 लाख करोड़ के संशोधित भारतनेट को मंजूरी दी।" },
+          { "date": "2024–2025", "event": "SLA अपटाइम निगरानी के साथ अनेक राज्यों में ग्रामीण FTTH उद्यमियों की नियुक्ति व प्रशिक्षण।" },
+          { "date": "दिसंबर 2026", "event": "रिंग-नेटवर्क अपग्रेड और खुले नेटवर्क उपयोग से सक्रिय ग्रामीण घरेलू फाइबर कनेक्शनों में उल्लेखनीय वृद्धि।" }
+        ],
+        "author": "संवाद ग्लोबल प्रवासी एवं समुदाय डेस्क",
+        "location": "लखनऊ / पटना / नई दिल्ली"
+      }
+    },
+    {
+      "id": "sg-q-010",
+      "slug": "green-hydrogen-electrolyser-manufacturing-india-export-shift",
+      "category": "economy",
+      "queuedAt": "2026-12-27T07:45:00+05:30",
+      "priority": 10,
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "tags": ["Green Hydrogen", "SIGHT Scheme", "Electrolysers", "Decarbonization", "Fertilizers"],
+      "sources": [
+        {
+          "name": "Ministry of New and Renewable Energy (MNRE) — National Green Hydrogen Mission",
+          "url": "https://nghm.mnre.gov.in/",
+          "type": "Clean Energy Mission"
+        }
+      ],
+      "en": {
+        "title": "India's Green Hydrogen Pivot: Why Domestic Fertilizers and Refineries Lead Ahead of Long-Haul Exports",
+        "subtitle": "SIGHT production incentives are scaling Indian electrolyser manufacturing, while near-term demand anchors in replacing imported grey ammonia and refinery hydrogen rather than pure European exports.",
+        "kicker": "Industrial Policy & Clean Energy",
+        "summary": "Early hydrogen hype centered on shipping green molecules overseas; realistic project economics now prioritize domestic fertilizer plants, oil refineries, and coastal steel hubs where pipelines already exist.",
+        "leadParagraph": "When India announced its ₹19,744-crore National Green Hydrogen Mission, headline targets centered on becoming a global export powerhouse for green ammonia. Four years of engineering feasibility studies and global shipping cost assessments have refined that strategy: before conquering distant European ports, the clearest commercial path lies in replacing imported grey hydrogen and ammonia inside India's own fertilizer, refining, and steel complexes.",
+        "bodyParagraphs": [
+          "Through the Strategic Interventions for Green Hydrogen Transition (SIGHT) programme, India awarded dual-track incentives—both for domestic electrolyser manufacturing gigafactories and per-kilogram green hydrogen production. Because renewable solar-wind hybrid tariffs in Kutch, Rajasthan, and coastal Andhra Pradesh rank among the lowest globally, power costs give Indian hydrogen developers a structural edge.",
+          "Replacing imported liquefied natural gas used to manufacture ammonia for urea and DAP fertilizers directly cuts India's import bill and insulates farmers from global gas price shocks. Coastal hubs like Kandla, Paradip, and Tuticorin are consolidating shared green hydrogen pipelines and desalination units so individual off-takers do not duplicate infrastructure.",
+          "Meanwhile, alkaline and PEM electrolyser stacks built domestically by Indian conglomerates and European joint ventures are steadily bringing capital costs down from early pilot prices.",
+          "Export contracts to Japan, South Korea, and the EU remain viable longer-term opportunities, particularly once global carbon border tariffs widen the price premium for zero-carbon ammonia."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          { "label": "Fertilizer Security & Subsidies", "detail": "Gradual blending of green ammonia buffers India's massive annual fertilizer import bill from volatile LNG spikes." },
+          { "label": "Electrolyser Supply Chain", "detail": "SIGHT manufacturing awards spur domestic precision metallurgy, membrane, and balance-of-plant engineering firms." },
+          { "label": "Port Industrial Clusters", "detail": "Kandla, Paradip, and Tuticorin emerge as integrated green-molecule corridors with shared water and renewable power grids." },
+          { "label": "Refinery & Steel Decarbonization", "detail": "Blending green hydrogen helps Indian export steel lower embedded emissions ahead of tighter CBAM thresholds." },
+          { "label": "Skilled Industrial Jobs", "detail": "High-pressure piping, chemical process safety, and renewable grid balancing generate technical careers across coastal states." }
+        ],
+        "timeline": [
+          { "date": "Jan 2023", "event": "Cabinet approves ₹19,744 crore National Green Hydrogen Mission targeting 5 MMT annual output by 2030." },
+          { "date": "2024", "event": "First two SIGHT tranches award 3,000 MW/annum electrolyser manufacturing and 412,000 TPA green hydrogen capacity." },
+          { "date": "2025", "event": "Public sector oil refineries and fertilizer cooperatives float multi-year green hydrogen off-take tenders." },
+          { "date": "Dec 2026", "event": "Kandla, Paradip, and Tuticorin hydrogen hubs advance shared pipeline and coastal desalination infrastructure." }
+        ],
+        "author": "Samvad Global Economics Desk",
+        "location": "Kandla / New Delhi"
+      },
+      "hi": {
+        "title": "भारत का ग्रीन हाइड्रोजन बदलाव: निर्यात से पहले घरेलू उर्वरक और रिफाइनरी क्षेत्र क्यों बने हैं प्रमुख आधार",
+        "subtitle": "साइट (SIGHT) प्रोत्साहन योजना से देश में इलेक्ट्रोलाइज़र निर्माण बढ़ रहा है, जबकि तटीय बंदरगाहों पर सस्ते हरित अमोनिया से आयातित गैस का बोझ घटाने की व्यावहारिक रणनीति आगे है।",
+        "kicker": "औद्योगिक नीति व स्वच्छ ऊर्जा",
+        "summary": "शुरुआती उत्साह हरित हाइड्रोजन के विदेशी निर्यात पर केंद्रित था, लेकिन व्यावहारिक अर्थशास्त्र अब भारत के अपने उर्वरक संयंत्रों, तेल रिफाइनरियों और तटीय इस्पात केंद्रों में घरेलू उपयोग को प्राथमिकता दे रहा है।",
+        "leadParagraph": "जब भारत ने ₹19,744 करोड़ के राष्ट्रीय ग्रीन हाइड्रोजन मिशन की घोषणा की थी, तब सबसे अधिक चर्चा वैश्विक निर्यात केंद्र बनने की हुई थी। चार वर्षों के तकनीकी-आर्थिक आकलन के बाद इस रणनीति ने अधिक व्यावहारिक रूप ले लिया है: दूरदराज़ के यूरोपीय बंदरगाहों से पहले भारत के अपने उर्वरक कारखानों, तेल रिफाइनरियों और तटीय इस्पात संयंत्रों में आयातित ग्रे हाइड्रोजन व प्राकृतिक गैस की जगह लेना सबसे ठोस व्यावसायिक मार्ग बनकर उभरा है।",
+        "bodyParagraphs": [
+          "मिशन के तहत 'साइट' (SIGHT) कार्यक्रम ने दोहरा प्रोत्साहन दिया है—एक तरफ घरेलू इलेक्ट्रोलाइज़र निर्माण गीगाफैक्ट्रियों को समर्थन और दूसरी ओर प्रति किलोग्राम हरित हाइड्रोजन उत्पादन पर प्रोत्साहन। कच्छ, राजस्थान और तटीय आंध्र प्रदेश में सस्ती सौर-पवन हाइब्रिड बिजली उपलब्ध होने से भारतीय परियोजनाओं को प्राकृतिक लागत बढ़त प्राप्त है।",
+          "यूरिया और डीएपी उर्वरक बनाने के लिए आयात होने वाली महंगी प्राकृतिक गैस (LNG) के स्थान पर घरेलू हरित अमोनिया का उपयोग बढ़ने से देश का आयात बिल घटता है और वैश्विक गैस कीमतों के झटकों से किसानों को सुरक्षा मिलती है। कांडला, पारादीप और तूतीकोरिन बंदरगाहों को साझा पाइपलाइन व अलवणीकरण (Desalination) केंद्रों के रूप में विकसित किया जा रहा है।",
+          "भारतीय औद्योगिक समूहों और अंतरराष्ट्रीय तकनीकी साझेदारों द्वारा घरेलू स्तर पर बनाए जा रहे एल्कलाइन व पीईएम इलेक्ट्रोलाइज़र धीरे-धीरे पूंजीगत लागत कम कर रहे हैं।",
+          "जापान, दक्षिण कोरिया और यूरोप को निर्यात के अनुबंध भी दीर्घकालिक अवसर बने हुए हैं, विशेषकर जब कार्बन बॉर्डर कर लागू होने से शून्य-कार्बन अमोनिया को प्रीमियम कीमत मिलने लगेगी।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          { "label": "उर्वरक सुरक्षा व सब्सिडी", "detail": "हरित अमोनिया के क्रमिक उपयोग से भारत के भारी उर्वरक आयात बिल और सरकारी सब्सिडी दबाव में कमी आएगी।" },
+          { "label": "इलेक्ट्रोलाइज़र विनिर्माण", "detail": "साइट योजना के आवंटन से देश में प्रिसिजन मेटलर्जी, मेम्ब्रेन और रासायनिक संयंत्र उपकरण उद्योग को बढ़ावा मिल रहा है।" },
+          { "label": "तटीय हरित हब", "detail": "कांडला, पारादीप और तूतीकोरिन साझा जल व स्वच्छ बिजली ग्रिड वाले एकीकृत हरित अणु केंद्र बन रहे हैं।" },
+          { "label": "इस्पात व रिफाइनरी डीकार्बनाइजेशन", "detail": "निर्यात किए जाने वाले भारतीय इस्पात में कार्बन उत्सर्जन घटाने से यूरोपीय CBAM कर का दबाव कम करने में मदद मिलती है।" },
+          { "label": "तकनीकी रोजगार", "detail": "उच्च-दबाव पाइपिंग, प्रक्रिया सुरक्षा और नवीकरणीय ऊर्जा प्रबंधन में तटीय राज्यों में नए इंजीनियरिंग रोजगार सृजित होंगे।" }
+        ],
+        "timeline": [
+          { "date": "जनवरी 2023", "event": "मंत्रिमंडल ने 2030 तक 50 लाख मीट्रिक टन वार्षिक लक्ष्य वाले ₹19,744 करोड़ के राष्ट्रीय ग्रीन हाइड्रोजन मिशन को मंजूरी दी।" },
+          { "date": "2024", "event": "SIGHT के पहले दो चरणों में 3,000 मेगावाट/वर्ष इलेक्ट्रोलाइज़र व 4.12 लाख टन/वर्ष हरित हाइड्रोजन क्षमता आवंटित।" },
+          { "date": "2025", "event": "सार्वजनिक क्षेत्र की रिफाइनरियों और उर्वरक सहकारी संस्थाओं ने दीर्घकालिक खरीद निविदाएं जारी कीं।" },
+          { "date": "दिसंबर 2026", "event": "कांडला, पारादीप और तूतीकोरिन हब में साझा पाइपलाइन व तटीय जल संयंत्र अवसंरचना का विस्तार।" }
+        ],
+        "author": "संवाद ग्लोबल अर्थशास्त्र डेस्क",
+        "location": "कांडला / नई दिल्ली"
+      }
+    }
+  ]
+}

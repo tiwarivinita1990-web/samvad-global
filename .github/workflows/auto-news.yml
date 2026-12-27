@@ -1,0 +1,66 @@
+name: Automated Bilingual News Drip Publisher
+
+on:
+  schedule:
+    # Runs twice daily at 01:30 UTC & 13:30 UTC (7:00 AM & 7:00 PM IST)
+    - cron: "30 1,13 * * *"
+  workflow_dispatch:
+    inputs:
+      max_posts:
+        description: "Posts to publish per run (strict anti-spam cap: 1-3)"
+        required: false
+        default: "2"
+      fetch_rss:
+        description: "Attempt live RSS/Atom feed ingestion"
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: "auto-news-drip"
+  cancel-in-progress: false
+
+jobs:
+  publish-drip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run automated RSS ingestion & drip publisher
+        run: |
+          MAX_POSTS="${{ github.event.inputs.max_posts || '2' }}"
+          FETCH_FLAG="--fetch-rss"
+          if [ "${{ github.event.inputs.fetch_rss }}" = "false" ]; then
+            FETCH_FLAG=""
+          fi
+          node scripts/auto-publish.mjs $FETCH_FLAG --max "$MAX_POSTS"
+
+      - name: Rebuild static site to validate updated catalog
+        run: |
+          npm run check
+          npm run build
+
+      - name: Commit updated articles & trigger Pages deploy if new stories added
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain data/articles.json data/backlog.json data/publish-log.json data/rss-inbox.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/articles.json data/backlog.json data/publish-log.json data/rss-inbox.json
+            git commit -m "chore(news): automated bilingual drip publish ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push
+            gh workflow run deploy.yml --ref main
+          else
+            echo "No new stories promoted; skipping commit and deploy."
+          fi
