@@ -1,7 +1,286 @@
 {
   "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-27T18:30:00+05:30",
+  "updatedAt": "2026-12-28T01:25:51+05:30",
   "articles": [
+    {
+      "id": "sg-2026-013",
+      "slug": "ondc-open-ecommerce-network-kirana-msme-shift",
+      "category": "economy",
+      "publishedAt": "2026-12-28T01:25:51+05:30",
+      "updatedAt": "2026-12-28T01:25:51+05:30",
+      "featured": false,
+      "trending": true,
+      "origin": "backlog-explainer",
+      "sourceHash": "6b83a0c9ad0866daec8c1cb010730fcd307cf79b1a006c629166a4b4466d3618",
+      "tags": [
+        "ONDC",
+        "E-Commerce",
+        "Kirana",
+        "DPI",
+        "MSME"
+      ],
+      "sources": [
+        {
+          "name": "Open Network for Digital Commerce (ONDC)",
+          "url": "https://ondc.org/",
+          "type": "Digital Public Infrastructure Protocol"
+        },
+        {
+          "name": "DPIIT — E-Commerce & Internal Trade Updates",
+          "url": "https://dpiit.gov.in/",
+          "type": "Government Policy Release"
+        }
+      ],
+      "en": {
+        "title": "How ONDC Unbundles Indian E-Commerce: What Open Protocols Mean for Kirana Stores, Logistics, and Consumers",
+        "subtitle": "By separating buyer apps, seller catalogues, and hyperlocal delivery fleets, India's open commerce protocol aims to prevent platform lock-in for millions of small merchants.",
+        "kicker": "Digital Commerce & MSME Explainer",
+        "summary": "Unlike closed marketplace apps that control discovery, pricing, and delivery inside one walled garden, the Open Network for Digital Commerce (ONDC) uses standardized Beckn protocols. Here is how small sellers and metro commuters are actually using it.",
+        "leadParagraph": "For over a decade, small Indian retailers faced an uncomfortable choice when moving online: accept steep 18%–30% platform commissions and algorithm dependence inside dominant e-commerce marketplaces, or remain invisible to smartphone shoppers. Modeled philosophically on UPI's open payment rails, the Open Network for Digital Commerce (ONDC) breaks the monolithic marketplace into modular, interoperable layers.",
+        "bodyParagraphs": [
+          "Under ONDC's Beckn open-protocol design, a neighbourhood grocery shop or restaurant onboarded via one seller app becomes discoverable across dozens of consumer-facing buyer apps—whether banking apps, mobility super-apps, or specialized retail portals. Delivery is similarly decoupled: hyperlocal third-party logistics fleets compete on service-level speed and cost per kilometre rather than captive fleet exclusivity.",
+          "Real-world traction has moved from subsidized food pilots into higher-margin categories: metro transit ticketing, OTC pharmacy, farm-to-retail FPO produce, financial mutual-fund distribution, and B2B wholesale replenishment for tier-2 kirana stores.",
+          "Yet open networks introduce distinct governance challenges compared with single-app platforms. Handling customer refunds, damaged parcel disputes, and counterfeit seller screening across three separate network participants (buyer app, seller app, logistics provider) requires automated Issue & Grievance Management (IGM) protocols and strict merchant KYC.",
+          "As network commissions settle near 3%–8% compared with legacy platform fees, sustainable unit economics without promotional discounts are emerging as the true long-term benchmark of ONDC maturity."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          {
+            "label": "Neighbourhood Kiranas & FPOs",
+            "detail": "Small shops and farmer collectives retain customer relationship ownership and escape single-platform fee hikes."
+          },
+          {
+            "label": "Everyday Consumers",
+            "detail": "Price transparency improves as local stores list comparable inventory across familiar payment and transit apps."
+          },
+          {
+            "label": "Hyperlocal Logistics",
+            "detail": "Independent rider networks and EV parcel fleets gain standardized order volume without building consumer apps."
+          },
+          {
+            "label": "Consumer Trust & Refunds",
+            "detail": "Network-wide IGM dispute resolution and ratings determine whether shoppers stick after promotional vouchers end."
+          },
+          {
+            "label": "Market Competition",
+            "detail": "Lowers entry barriers for regional language commerce interfaces across tier-2 and tier-3 towns."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "Dec 2021",
+            "event": "ONDC incorporated as a Section 8 non-profit network facilitator backed by DPIIT and financial institutions."
+          },
+          {
+            "date": "2023",
+            "event": "Daily retail and mobility orders cross early pilot scale across Bengaluru, Delhi-NCR, and Chennai."
+          },
+          {
+            "date": "2024–2025",
+            "event": "Metro ticketing, B2B MSME sourcing, and financial services protocols join ONDC network tracks."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Automated IGM grievance resolution and lower network-fee economics drive deeper tier-2 merchant adoption."
+          }
+        ],
+        "author": "Samvad Global Economics Desk",
+        "location": "New Delhi / Bengaluru"
+      },
+      "hi": {
+        "title": "ओएनडीसी (ONDC) भारतीय ई-कॉमर्स को कैसे खोल रहा है: किराना दुकानों, लॉजिस्टिक्स और उपभोक्ताओं के लिए मायने",
+        "subtitle": "खरीदार ऐप, विक्रेता कैटलॉग और डिलीवरी नेटवर्क को अलग-अलग कर भारत का खुला वाणिज्य प्रोटोकॉल छोटे व्यापारियों को प्लेटफॉर्म एकाधिकार से बचाने का प्रयास कर रहा है।",
+        "kicker": "डिजिटल व्यापार व एमएसएमई विश्लेषण",
+        "summary": "बंद ई-कॉमर्स प्लेटफॉर्मों के विपरीत, जहां एक ही कंपनी खोज, कीमत और डिलीवरी नियंत्रित करती है, ONDC खुले बेकन (Beckn) प्रोटोकॉल पर चलता है। जानिए छोटे दुकानदार और यात्री इसका उपयोग कैसे कर रहे हैं।",
+        "leadParagraph": "पिछले एक दशक में छोटे भारतीय दुकानदारों के सामने ऑनलाइन आने पर कठिन विकल्प था: या तो बड़े ई-कॉमर्स प्लेटफॉर्मों को 18% से 30% तक का भारी कमीशन और एल्गोरिदम नियंत्रण स्वीकार करें, या स्मार्टफोन ग्राहकों की पहुंच से बाहर रहें। यूपीआई की खुली प्रणाली से प्रेरित 'ओपन नेटवर्क फॉर डिजिटल कॉमर्स' (ONDC) इसी एकाधिकार को तोड़कर ई-कॉमर्स को स्वतंत्र परतों में बांटता है।",
+        "bodyParagraphs": [
+          "ONDC के खुले प्रोटोकॉल के तहत किसी एक विक्रेता ऐप से जुड़ी मोहल्ले की किराना दुकान या रेस्तरां दर्जनों अलग-अलग ग्राहक ऐप्स पर दिखाई दे सकता है—चाहे वह बैंकिंग ऐप हो, मेट्रो टिकटिंग ऐप हो या स्थानीय शॉपिंग पोर्टल। इसी प्रकार डिलीवरी भी स्वतंत्र लॉजिस्टिक्स प्रदाताओं द्वारा प्रतिस्पर्धी दरों पर की जाती है।",
+          "जमीनी उपयोग अब शुरुआती छूट वाले भोजन ऑर्डर से आगे बढ़कर मेट्रो रेल टिकट, दवाइयां, किसान उत्पादक संगठनों (FPO) की उपज, म्यूचुअल फंड वितरण और टियर-2 किराना दुकानों की B2B थोक आपूर्ति तक फैल चुका है।",
+          "हालांकि खुले नेटवर्क की अपनी प्रशासनिक चुनौतियां भी हैं। जब एक ही ऑर्डर में खरीदार ऐप, विक्रेता ऐप और डिलीवरी कंपनी—तीन अलग भागीदार शामिल हों, तो रिफंड, खराब पैकेट या नकली विक्रेता की शिकायत का त्वरित निपटान सुनिश्चित करने के लिए मानकीकृत IGM (शिकायत प्रबंधन) प्रोटोकॉल और सख्त केवाईसी अनिवार्य हो जाता है।",
+          "चूंकि ONDC पर कुल मध्यस्थता शुल्क पारंपरिक प्लेटफॉर्म की तुलना में काफी कम (लगभग 3%–8%) रहता है, इसलिए बिना कृत्रिम छूट के टिकाऊ मुनाफा ही इसकी दीर्घकालिक सफलता का असली पैमाना बन रहा है।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          {
+            "label": "किराना दुकानें व FPO",
+            "detail": "छोटे व्यापारी किसी एक ऐप की मनमानी शुल्क वृद्धि से बचते हुए सीधे डिजिटल ग्राहकों तक पहुंच बना सकते हैं।"
+          },
+          {
+            "label": "आम उपभोक्ता",
+            "detail": "रोज़मर्रा के भुगतान व यात्रा ऐप्स के भीतर ही स्थानीय दुकानों की वास्तविक कीमतें तुलना के लिए उपलब्ध होती हैं।"
+          },
+          {
+            "label": "हाइपरलोकल डिलीवरी",
+            "detail": "स्वतंत्र ईवी डिलीवरी बेड़ों को अपना ग्राहक ऐप बनाए बिना लगातार ऑर्डर मिलने की संभावना बढ़ती है।"
+          },
+          {
+            "label": "ग्राहक विश्वास व रिफंड",
+            "detail": "मजबूत IGM शिकायत निवारण प्रणाली तय करेगी कि बिना भारी छूट के भी खरीदार बार-बार नेटवर्क पर लौटें।"
+          },
+          {
+            "label": "क्षेत्रीय भाषा वाणिज्य",
+            "detail": "टियर-2 व टियर-3 शहरों के लिए हिंदी व आंचलिक भाषाओं में शॉपिंग इंटरफेस बनाने की बाधा कम होती है।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "दिसंबर 2021",
+            "event": "डीपीआईआईटी और वित्तीय संस्थानों के सहयोग से गैर-लाभकारी नेटवर्क कंपनी के रूप में ONDC का गठन।"
+          },
+          {
+            "date": "2023",
+            "event": "बेंगलुरु, दिल्ली-एनसीआर और चेन्नई में खुदरा व मोबिलिटी ऑर्डर ने शुरुआती स्तर पार किया।"
+          },
+          {
+            "date": "2024–2025",
+            "event": "मेट्रो टिकटिंग, B2B एमएसएमई खरीद और वित्तीय उत्पाद प्रोटोकॉल नेटवर्क से जुड़े।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "स्वचालित शिकायत समाधान और कम कमीशन मॉडल से छोटे शहरों में व्यापारियों की भागीदारी मजबूत।"
+          }
+        ],
+        "author": "संवाद ग्लोबल अर्थशास्त्र डेस्क",
+        "location": "नई दिल्ली / बेंगलुरु"
+      }
+    },
+    {
+      "id": "sg-2026-014",
+      "slug": "abdm-digital-health-ids-interoperable-hospital-records",
+      "category": "national",
+      "publishedAt": "2026-12-28T01:13:51+05:30",
+      "updatedAt": "2026-12-28T01:13:51+05:30",
+      "featured": false,
+      "trending": false,
+      "origin": "backlog-explainer",
+      "sourceHash": "89be005c14932538d69c8a4caaffa49d12c1171b607e1949acdc9b6fa9dd8998",
+      "tags": [
+        "ABDM",
+        "ABHA",
+        "Digital Health",
+        "Healthcare",
+        "DPI"
+      ],
+      "sources": [
+        {
+          "name": "National Health Authority (NHA) — Ayushman Bharat Digital Mission",
+          "url": "https://abdm.gov.in/",
+          "type": "National Health Authority"
+        }
+      ],
+      "en": {
+        "title": "Ayushman Bharat Digital Mission: How ABHA Health IDs and Consent-Based Lab Records Are Cutting Repeat Medical Tests",
+        "subtitle": "Connecting district hospitals, diagnostic labs, and private clinics over open HL7 FHIR standards without forcing patients to carry bulging paper files.",
+        "kicker": "Public Health & Digital Infrastructure",
+        "summary": "With hundreds of millions of ABHA health accounts generated, India's digital health backbone is moving from registration numbers to live exchange of discharge summaries, prescriptions, and insurance claims.",
+        "leadParagraph": "Anyone visiting a tertiary hospital in India knows the ritual of carrying plastic folders stuffed with faded blood tests, ultrasound films, and handwritten prescriptions—and repeating expensive diagnostics whenever records are lost across clinics. The Ayushman Bharat Digital Mission (ABDM) applies India's federated Digital Public Infrastructure model to create a consent-driven health data exchange.",
+        "bodyParagraphs": [
+          "Unlike centralized health databases where one server stores every citizen's clinical history, ABDM operates as a federated directory. A patient's 14-digit Ayushman Bharat Health Account (ABHA) acts merely as an address; lab reports and discharge summaries remain stored at the originating hospital or diagnostic laboratory and are shared only when the patient grants explicit, time-bound digital consent.",
+          "At busy outpatient counters, QR-based 'Scan and Share' tokens already eliminate multi-hour paper registration queues in thousands of public medical colleges and district hospitals. Meanwhile, the National Health Claims Exchange (NHCX) standardizes e-claims between hospitals and insurers, aiming to cut pre-authorization waiting times at discharge.",
+          "Wider adoption among standalone private clinics depends on lightweight, multilingual Health Management Information Systems (HMIS) that save doctors' time rather than adding clerical typing—alongside reliable offline-first sync in rural primary health centres.",
+          "Paired with India's DPDP health-privacy safeguards, transparent audit logs showing which clinic viewed which record will determine long-term citizen trust."
+        ],
+        "impactTitle": "Impact on Citizens, India & Markets",
+        "impactPoints": [
+          {
+            "label": "Patients & Rural Referrals",
+            "detail": "Eliminates carrying brittle paper reports between village PHCs and city medical colleges while avoiding duplicate diagnostic bills."
+          },
+          {
+            "label": "Outpatient Queue Times",
+            "detail": "Scan-and-Share QR OPD tokens cut hospital registration delays substantially at high-volume public hospitals."
+          },
+          {
+            "label": "Health Insurance Claims",
+            "detail": "NHCX interoperable claim formats speed up cashless discharge approvals across TPA and insurance networks."
+          },
+          {
+            "label": "HealthTech Startups",
+            "detail": "Unified FHIR record APIs allow verified tele-medicine and chronic-care apps to integrate across hospitals."
+          },
+          {
+            "label": "Privacy & Consent Control",
+            "detail": "Federated storage ensures citizens can revoke clinic access anytime rather than surrendering records permanently."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "Sep 2021",
+            "event": "Ayushman Bharat Digital Mission (ABDM) launched nationwide by National Health Authority."
+          },
+          {
+            "date": "2023",
+            "event": "Scan-and-Share QR OPD registration crosses major public hospital adoption milestones."
+          },
+          {
+            "date": "2024–2025",
+            "event": "National Health Claims Exchange (NHCX) goes live to standardize digital insurance claim adjudication."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Expanded diagnostic lab linking and voice-assisted HMIS tools accelerate tier-2 clinic onboarding."
+          }
+        ],
+        "author": "Samvad Global National Desk",
+        "location": "New Delhi / Lucknow"
+      },
+      "hi": {
+        "title": "आयुष्मान भारत डिजिटल मिशन: आभा (ABHA) आईडी और सहमति-आधारित लैब रिकॉर्ड से बार-बार जांच का खर्च कैसे घट रहा है",
+        "subtitle": "मरीजों को भारी कागजी फाइलों के बोझ से मुक्त करते हुए सरकारी अस्पतालों, पैथोलॉजी लैब व निजी क्लिनिकों को खुले डिजिटल मानकों से जोड़ने की पहल।",
+        "kicker": "जन-स्वास्थ्य व डिजिटल ढांचा",
+        "summary": "करोड़ों आभा (ABHA) स्वास्थ्य खाते बनने के बाद अब भारत का डिजिटल स्वास्थ्य ढांचा पर्चों, डिस्चार्ज सारांश और बीमा दावों के सुरक्षित आदान-प्रदान के चरण में प्रवेश कर रहा है।",
+        "leadParagraph": "भारत के किसी भी बड़े अस्पताल में जाने वाले मरीज और परिजन इस परेशानी से परिचित हैं कि पुराने एक्स-रे, रक्त जांच और पर्चों की मोटी फाइल साथ लेकर चलना पड़ता है—और कागज खो जाने पर महंगे टेस्ट दोबारा कराने पड़ते हैं। आयुष्मान भारत डिजिटल मिशन (ABDM) स्वास्थ्य डेटा को सुरक्षित, सहमति-आधारित डिजिटल नेटवर्क से जोड़कर इसी समस्या का समाधान कर रहा है।",
+        "bodyParagraphs": [
+          "केंद्रीकृत डेटाबेस के बजाय ABDM एक संघीय (Federated) ढांचे पर काम करता है। मरीज का 14 अंकों का आभा (ABHA) नंबर केवल एक डिजिटल पता है; असली रिपोर्ट संबंधित लैब या अस्पताल के पास ही सुरक्षित रहती हैं और केवल मरीज की स्पष्ट, समयबद्ध सहमति मिलने पर ही दूसरे डॉक्टर को दिखाई जाती हैं।",
+          "भीड़भाड़ वाले सरकारी मेडिकल कॉलेजों और जिला अस्पतालों में 'स्कैन एंड शेयर' क्यूआर टोकन व्यवस्था ने ओपीडी पर्ची बनवाने की लंबी कतारों का समय काफी घटाया है। वहीं राष्ट्रीय स्वास्थ्य दावा विनिमय (NHCX) अस्पतालों और बीमा कंपनियों के बीच कैशलेस क्लेम निपटान को तेज़ बना रहा है।",
+          "निजी क्लीनिकों और छोटे नर्सिंग होम में इसके व्यापक उपयोग के लिए ऐसे सरल व हिंदी-अनुकूल सॉफ्टवेयर की आवश्यकता है जो डॉक्टर का समय बचाएं और ग्रामीण स्वास्थ्य केंद्रों में कम इंटरनेट पर भी काम कर सकें।",
+          "डेटा संरक्षण नियमों के साथ-साथ मरीज को यह देखने की सुविधा कि किस डॉक्टर ने कब कौन-सी रिपोर्ट देखी, इस प्रणाली में जन-विश्वास को मजबूत बनाएगी।"
+        ],
+        "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
+        "impactPoints": [
+          {
+            "label": "मरीज व ग्रामीण रेफरल",
+            "detail": "गांव के स्वास्थ्य केंद्र से शहर के बड़े अस्पताल जाने पर कागजी फाइल गुम होने और दोहरी जांच के खर्च से राहत मिलती है।"
+          },
+          {
+            "label": "ओपीडी कतार में बचत",
+            "detail": "स्कैन-एंड-शेयर क्यूआर पंजीकरण से बड़े सरकारी अस्पतालों में रजिस्ट्रेशन प्रतीक्षा समय काफी कम हुआ है।"
+          },
+          {
+            "label": "स्वास्थ्य बीमा क्लेम",
+            "detail": "NHCX मानक डिजिटल दावों से अस्पताल से छुट्टी के समय कैशलेस स्वीकृति प्रक्रिया तेज होती है।"
+          },
+          {
+            "label": "हेल्थटेक नवाचार",
+            "detail": "मानकीकृत एपीआई से टेली-मेडिसिन और मधुमेह-हृदय रोग निगरानी ऐप्स का अस्पतालों से जुड़ाव आसान होता है।"
+          },
+          {
+            "label": "निजता व नियंत्रण",
+            "detail": "मरीज जब चाहें किसी क्लिनिक को दी गई मेडिकल रिकॉर्ड देखने की अनुमति वापस ले सकते हैं।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "सितंबर 2021",
+            "event": "राष्ट्रीय स्वास्थ्य प्राधिकरण द्वारा आयुष्मान भारत डिजिटल मिशन की राष्ट्रव्यापी शुरुआत।"
+          },
+          {
+            "date": "2023",
+            "event": "प्रमुख सरकारी अस्पतालों में स्कैन-एंड-शेयर क्यूआर ओपीडी पंजीकरण ने व्यापक स्तर पार किया।"
+          },
+          {
+            "date": "2024–2025",
+            "event": "बीमा क्लेम निपटान को मानकीकृत करने हेतु राष्ट्रीय स्वास्थ्य दावा विनिमय (NHCX) सक्रिय।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "निजी लैब एकीकरण और सरल बहुभाषी क्लिनिक सॉफ्टवेयर से छोटे शहरों में विस्तार।"
+          }
+        ],
+        "author": "संवाद ग्लोबल राष्ट्रीय डेस्क",
+        "location": "नई दिल्ली / लखनऊ"
+      }
+    },
     {
       "id": "sg-2026-001",
       "slug": "upi-cross-border-corridors-2026-explainer",
@@ -12,7 +291,13 @@
       "trending": true,
       "origin": "editorial-curated",
       "sourceHash": "a8c91d4f20b67e819a21f440bc18e3b0d55e1a09f6b47e21d9301e6b9c87a101",
-      "tags": ["UPI", "RBI", "Remittances", "Cross-Border Payments", "Fintech"],
+      "tags": [
+        "UPI",
+        "RBI",
+        "Remittances",
+        "Cross-Border Payments",
+        "Fintech"
+      ],
       "sources": [
         {
           "name": "Reserve Bank of India — Payment & Settlement Systems Bulletins",
@@ -39,17 +324,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Diaspora & Families", "detail": "Lower FX markups and near-instant settlement cut fees on small recurring family remittances compared with legacy wire houses." },
-          { "label": "Indian Travellers", "detail": "Tourists and students abroad can pay verified local merchants directly in INR without carrying multi-currency prepaid forex cards." },
-          { "label": "MSME & Service Exports", "detail": "Small consulting, design, and tourism providers gain predictable cross-border receivables with transparent rupee credit timelines." },
-          { "label": "Banks & Fintech Margins", "detail": "Traditional correspondent-banking FX spread revenue faces compression, pushing domestic banks toward volume-driven API treasury services." },
-          { "label": "Compliance & LRS Rules", "detail": "Transactions remain tagged against each resident's USD 250,000 annual LRS ceiling and Tax Collected at Source (TCS) reporting thresholds." }
+          {
+            "label": "Diaspora & Families",
+            "detail": "Lower FX markups and near-instant settlement cut fees on small recurring family remittances compared with legacy wire houses."
+          },
+          {
+            "label": "Indian Travellers",
+            "detail": "Tourists and students abroad can pay verified local merchants directly in INR without carrying multi-currency prepaid forex cards."
+          },
+          {
+            "label": "MSME & Service Exports",
+            "detail": "Small consulting, design, and tourism providers gain predictable cross-border receivables with transparent rupee credit timelines."
+          },
+          {
+            "label": "Banks & Fintech Margins",
+            "detail": "Traditional correspondent-banking FX spread revenue faces compression, pushing domestic banks toward volume-driven API treasury services."
+          },
+          {
+            "label": "Compliance & LRS Rules",
+            "detail": "Transactions remain tagged against each resident's USD 250,000 annual LRS ceiling and Tax Collected at Source (TCS) reporting thresholds."
+          }
         ],
         "timeline": [
-          { "date": "Feb 2023", "event": "RBI and Monetary Authority of Singapore launch live UPI–PayNow real-time P2P linkage." },
-          { "date": "Feb 2024", "event": "UPI merchant QR acceptance goes live across select UAE, Sri Lanka, Mauritius, and France corridors." },
-          { "date": "Mid 2025", "event": "RBI participates in Project Nexus blueprint with ASEAN central banks for multilateral hub connectivity." },
-          { "date": "Dec 2026", "event": "Expanded bilateral acquiring corridors and NRE/NRO UPI onboarding broaden diaspora and traveller adoption." }
+          {
+            "date": "Feb 2023",
+            "event": "RBI and Monetary Authority of Singapore launch live UPI–PayNow real-time P2P linkage."
+          },
+          {
+            "date": "Feb 2024",
+            "event": "UPI merchant QR acceptance goes live across select UAE, Sri Lanka, Mauritius, and France corridors."
+          },
+          {
+            "date": "Mid 2025",
+            "event": "RBI participates in Project Nexus blueprint with ASEAN central banks for multilateral hub connectivity."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Expanded bilateral acquiring corridors and NRE/NRO UPI onboarding broaden diaspora and traveller adoption."
+          }
         ],
         "author": "Samvad Global Economics Desk",
         "location": "Mumbai / New Delhi"
@@ -68,17 +380,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "प्रवासी भारतीय और परिवार", "detail": "कम विनिमय मार्जिन और तुरंत निपटान से छोटे-छोटे मासिक घरेलू प्रेषण पर लगने वाला भारी शुल्क घटता है।" },
-          { "label": "भारतीय यात्री और छात्र", "detail": "विदेश यात्रा के दौरान प्रीपेड फॉरेक्स कार्ड की निर्भरता कम होती है और सत्यापित स्थानीय दुकानों पर सीधे रुपये से भुगतान संभव होता है।" },
-          { "label": "एमएसएमई और सेवा निर्यातक", "detail": "छोटे परामर्शदाता, डिज़ाइन और पर्यटन व्यवसायों को पारदर्शी समयसीमा के साथ सीमा-पार भुगतान प्राप्त होता है।" },
-          { "label": "बैंक और फिनटेक मार्जिन", "detail": "पारंपरिक फॉरेक्स स्प्रेड पर दबाव बढ़ता है, जिससे बैंक अब वॉल्यूम-आधारित एपीआई ट्रेजरी सेवाओं की ओर मुड़ रहे हैं।" },
-          { "label": "एलआरएस व कर अनुपालन", "detail": "सभी बाहरी प्रेषण प्रति वर्ष 2.5 लाख अमेरिकी डॉलर की LRS सीमा और टीसीएस (TCS) रिपोर्टिंग नियमों के अधीन ही दर्ज होते हैं।" }
+          {
+            "label": "प्रवासी भारतीय और परिवार",
+            "detail": "कम विनिमय मार्जिन और तुरंत निपटान से छोटे-छोटे मासिक घरेलू प्रेषण पर लगने वाला भारी शुल्क घटता है।"
+          },
+          {
+            "label": "भारतीय यात्री और छात्र",
+            "detail": "विदेश यात्रा के दौरान प्रीपेड फॉरेक्स कार्ड की निर्भरता कम होती है और सत्यापित स्थानीय दुकानों पर सीधे रुपये से भुगतान संभव होता है।"
+          },
+          {
+            "label": "एमएसएमई और सेवा निर्यातक",
+            "detail": "छोटे परामर्शदाता, डिज़ाइन और पर्यटन व्यवसायों को पारदर्शी समयसीमा के साथ सीमा-पार भुगतान प्राप्त होता है।"
+          },
+          {
+            "label": "बैंक और फिनटेक मार्जिन",
+            "detail": "पारंपरिक फॉरेक्स स्प्रेड पर दबाव बढ़ता है, जिससे बैंक अब वॉल्यूम-आधारित एपीआई ट्रेजरी सेवाओं की ओर मुड़ रहे हैं।"
+          },
+          {
+            "label": "एलआरएस व कर अनुपालन",
+            "detail": "सभी बाहरी प्रेषण प्रति वर्ष 2.5 लाख अमेरिकी डॉलर की LRS सीमा और टीसीएस (TCS) रिपोर्टिंग नियमों के अधीन ही दर्ज होते हैं।"
+          }
         ],
         "timeline": [
-          { "date": "फरवरी 2023", "event": "आरबीआई और सिंगापुर के मौद्रिक प्राधिकरण ने लाइव UPI–PayNow P2P सेतु की शुरुआत की।" },
-          { "date": "फरवरी 2024", "event": "यूएई, श्रीलंका, मॉरीशस और फ्रांस के प्रमुख केंद्रों में यूपीआई मर्चेंट क्यूआर भुगतान सक्रिय हुआ।" },
-          { "date": "मध्य 2025", "event": "बहुपक्षीय त्वरित भुगतान हब के लिए आसियान केंद्रीय बैंकों के साथ प्रोजेक्ट नेक्सस रूपरेखा में भारत की भागीदारी।" },
-          { "date": "दिसंबर 2026", "event": "अंतरराष्ट्रीय क्यूआर कॉरिडोर और एनआरई/एनआरओ यूपीआई ऑनबोर्डिंग से प्रवासी उपयोग में तेज़ी।" }
+          {
+            "date": "फरवरी 2023",
+            "event": "आरबीआई और सिंगापुर के मौद्रिक प्राधिकरण ने लाइव UPI–PayNow P2P सेतु की शुरुआत की।"
+          },
+          {
+            "date": "फरवरी 2024",
+            "event": "यूएई, श्रीलंका, मॉरीशस और फ्रांस के प्रमुख केंद्रों में यूपीआई मर्चेंट क्यूआर भुगतान सक्रिय हुआ।"
+          },
+          {
+            "date": "मध्य 2025",
+            "event": "बहुपक्षीय त्वरित भुगतान हब के लिए आसियान केंद्रीय बैंकों के साथ प्रोजेक्ट नेक्सस रूपरेखा में भारत की भागीदारी।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "अंतरराष्ट्रीय क्यूआर कॉरिडोर और एनआरई/एनआरओ यूपीआई ऑनबोर्डिंग से प्रवासी उपयोग में तेज़ी।"
+          }
         ],
         "author": "संवाद ग्लोबल अर्थशास्त्र डेस्क",
         "location": "मुंबई / नई दिल्ली"
@@ -94,7 +433,13 @@
       "trending": true,
       "origin": "editorial-curated",
       "sourceHash": "c2f891b03d5e9417d8a3b440196e8c74a5d8e910f23c1a892b0c9d11fe72a302",
-      "tags": ["IndiaAI", "GPUs", "Sovereign AI", "Bhashini", "Startups"],
+      "tags": [
+        "IndiaAI",
+        "GPUs",
+        "Sovereign AI",
+        "Bhashini",
+        "Startups"
+      ],
       "sources": [
         {
           "name": "Ministry of Electronics & Information Technology (MeitY) — IndiaAI",
@@ -121,17 +466,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Deep-Tech Startups", "detail": "Early-stage AI teams gain predictable INR-denominated GPU access without burning venture seed rounds on foreign cloud egress fees." },
-          { "label": "Regional Language Users", "detail": "Voice-first interfaces in Hindi and regional languages improve citizen access to welfare portals, court filings, and crop advisories." },
-          { "label": "Data Centre & Power Grid", "detail": "Surging rack power density accelerates private investment in liquid cooling and captive renewable energy contracts across tier-1 hubs." },
-          { "label": "Universities & Research", "detail": "IITs, NITs, and state engineering institutes gain shared cluster quotas for indigenous domain models and safety evaluations." },
-          { "label": "Enterprise Governance", "detail": "Regulated sectors like BFSI and healthcare get domestic hosting options aligned with India's data localization and fiduciary norms." }
+          {
+            "label": "Deep-Tech Startups",
+            "detail": "Early-stage AI teams gain predictable INR-denominated GPU access without burning venture seed rounds on foreign cloud egress fees."
+          },
+          {
+            "label": "Regional Language Users",
+            "detail": "Voice-first interfaces in Hindi and regional languages improve citizen access to welfare portals, court filings, and crop advisories."
+          },
+          {
+            "label": "Data Centre & Power Grid",
+            "detail": "Surging rack power density accelerates private investment in liquid cooling and captive renewable energy contracts across tier-1 hubs."
+          },
+          {
+            "label": "Universities & Research",
+            "detail": "IITs, NITs, and state engineering institutes gain shared cluster quotas for indigenous domain models and safety evaluations."
+          },
+          {
+            "label": "Enterprise Governance",
+            "detail": "Regulated sectors like BFSI and healthcare get domestic hosting options aligned with India's data localization and fiduciary norms."
+          }
         ],
         "timeline": [
-          { "date": "Mar 2024", "event": "Union Cabinet approves IndiaAI Mission with ₹10,371.92 crore outlay across seven pillars." },
-          { "date": "Early 2025", "event": "First tranche of empanelled GPU clusters opens for startup and academic compute allocation." },
-          { "date": "Mid 2026", "event": "AIKosh datasets and Bhashini speech-translation APIs surpass nationwide civic portal integrations." },
-          { "date": "Dec 2026", "event": "Expanded inference clusters target sub-second vernacular voice AI for district administration." }
+          {
+            "date": "Mar 2024",
+            "event": "Union Cabinet approves IndiaAI Mission with ₹10,371.92 crore outlay across seven pillars."
+          },
+          {
+            "date": "Early 2025",
+            "event": "First tranche of empanelled GPU clusters opens for startup and academic compute allocation."
+          },
+          {
+            "date": "Mid 2026",
+            "event": "AIKosh datasets and Bhashini speech-translation APIs surpass nationwide civic portal integrations."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Expanded inference clusters target sub-second vernacular voice AI for district administration."
+          }
         ],
         "author": "Samvad Global Tech Desk",
         "location": "Bengaluru / New Delhi"
@@ -150,17 +522,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "डीप-टेक स्टार्टअप्स", "detail": "नए एआई उद्यमियों को शुरुआती पूंजी विदेशी क्लाउड बिल पर खर्च किए बिना रुपये में किफायती जीपीयू क्षमता मिलती है।" },
-          { "label": "क्षेत्रीय भाषाओं के नागरिक", "detail": "हिंदी व अन्य भारतीय भाषाओं में वॉइस-आधारित सेवाओं से सरकारी योजनाओं, अदालती दस्तावेज़ों और कृषि सलाह तक पहुंच आसान होती है।" },
-          { "label": "डेटा सेंटर व ऊर्जा बाज़ार", "detail": "बढ़ते सर्वर घनत्व से लिक्विड कूलिंग तकनीक और निजी नवीकरणीय ऊर्जा अनुबंधों में निवेश तेज़ होता है।" },
-          { "label": "विश्वविद्यालय और शोध", "detail": "आईआईटी, एनआईटी और राज्य तकनीकी संस्थानों को स्वदेशी भाषा और चिकित्सा मॉडल प्रशिक्षित करने के लिए साझा कोटा प्राप्त होता है।" },
-          { "label": "डेटा संप्रभुता व बैंकिंग", "detail": "बैंकिंग, बीमा और स्वास्थ्य क्षेत्र की कंपनियों को भारतीय डेटा संरक्षण मानकों के अनुरूप घरेलू होस्टिंग विकल्प मिलता है।" }
+          {
+            "label": "डीप-टेक स्टार्टअप्स",
+            "detail": "नए एआई उद्यमियों को शुरुआती पूंजी विदेशी क्लाउड बिल पर खर्च किए बिना रुपये में किफायती जीपीयू क्षमता मिलती है।"
+          },
+          {
+            "label": "क्षेत्रीय भाषाओं के नागरिक",
+            "detail": "हिंदी व अन्य भारतीय भाषाओं में वॉइस-आधारित सेवाओं से सरकारी योजनाओं, अदालती दस्तावेज़ों और कृषि सलाह तक पहुंच आसान होती है।"
+          },
+          {
+            "label": "डेटा सेंटर व ऊर्जा बाज़ार",
+            "detail": "बढ़ते सर्वर घनत्व से लिक्विड कूलिंग तकनीक और निजी नवीकरणीय ऊर्जा अनुबंधों में निवेश तेज़ होता है।"
+          },
+          {
+            "label": "विश्वविद्यालय और शोध",
+            "detail": "आईआईटी, एनआईटी और राज्य तकनीकी संस्थानों को स्वदेशी भाषा और चिकित्सा मॉडल प्रशिक्षित करने के लिए साझा कोटा प्राप्त होता है।"
+          },
+          {
+            "label": "डेटा संप्रभुता व बैंकिंग",
+            "detail": "बैंकिंग, बीमा और स्वास्थ्य क्षेत्र की कंपनियों को भारतीय डेटा संरक्षण मानकों के अनुरूप घरेलू होस्टिंग विकल्प मिलता है।"
+          }
         ],
         "timeline": [
-          { "date": "मार्च 2024", "event": "केंद्रीय मंत्रिमंडल ने सात स्तंभों वाले इंडियाएआई मिशन के लिए ₹10,371.92 करोड़ के परिव्यय को मंजूरी दी।" },
-          { "date": "प्रारंभिक 2025", "event": "स्टार्टअप्स और शोधकर्ताओं के लिए सूचीबद्ध जीपीयू क्लस्टर आवंटन की पहली खेप शुरू हुई।" },
-          { "date": "मध्य 2026", "event": "एआईकोश डेटासेट और भाषिनी अनुवाद एपीआई का प्रमुख नागरिक सेवा पोर्टलों से व्यापक एकीकरण।" },
-          { "date": "दिसंबर 2026", "event": "जिला प्रशासन और जन-शिकायत निवारण के लिए कम-विलंबता वाले स्वदेशी वॉइस एआई क्लस्टर का विस्तार।" }
+          {
+            "date": "मार्च 2024",
+            "event": "केंद्रीय मंत्रिमंडल ने सात स्तंभों वाले इंडियाएआई मिशन के लिए ₹10,371.92 करोड़ के परिव्यय को मंजूरी दी।"
+          },
+          {
+            "date": "प्रारंभिक 2025",
+            "event": "स्टार्टअप्स और शोधकर्ताओं के लिए सूचीबद्ध जीपीयू क्लस्टर आवंटन की पहली खेप शुरू हुई।"
+          },
+          {
+            "date": "मध्य 2026",
+            "event": "एआईकोश डेटासेट और भाषिनी अनुवाद एपीआई का प्रमुख नागरिक सेवा पोर्टलों से व्यापक एकीकरण।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "जिला प्रशासन और जन-शिकायत निवारण के लिए कम-विलंबता वाले स्वदेशी वॉइस एआई क्लस्टर का विस्तार।"
+          }
         ],
         "author": "संवाद ग्लोबल तकनीक डेस्क",
         "location": "बेंगलुरु / नई दिल्ली"
@@ -176,7 +575,13 @@
       "trending": true,
       "origin": "editorial-curated",
       "sourceHash": "e41f8d227ab00c19d561bc3148fe72e892a7b45c1031e542a7c89b10f634d503",
-      "tags": ["Dedicated Freight Corridor", "Gati Shakti", "Railways", "Logistics", "Exports"],
+      "tags": [
+        "Dedicated Freight Corridor",
+        "Gati Shakti",
+        "Railways",
+        "Logistics",
+        "Exports"
+      ],
       "sources": [
         {
           "name": "Ministry of Railways & DFCCIL Updates",
@@ -203,17 +608,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Consumer Prices & Supply", "detail": "Predictable rail transit cuts spoilage in perishable farm produce and lowers seasonal freight inflation in essential goods." },
-          { "label": "Export Competitiveness", "detail": "Faster container turnarounds between northern factories and western ports bring Indian apparel and auto-parts closer to East Asian benchmarks." },
-          { "label": "Highway Safety & Traffic", "detail": "Diverting heavy multi-axle freight trucks onto dedicated rail frees national highways and lowers urban peripheral congestion." },
-          { "label": "Power & Coal Reliability", "detail": "EDFC rakes cut coal transit turnaround times to northern thermal power plants, reducing summer grid peak shortages." },
-          { "label": "Warehouse Real Estate", "detail": "Demand is clustering around Gati Shakti MMLPs in Nagpur, Indore, Dadri, and Sanand rather than fragmented urban godowns." }
+          {
+            "label": "Consumer Prices & Supply",
+            "detail": "Predictable rail transit cuts spoilage in perishable farm produce and lowers seasonal freight inflation in essential goods."
+          },
+          {
+            "label": "Export Competitiveness",
+            "detail": "Faster container turnarounds between northern factories and western ports bring Indian apparel and auto-parts closer to East Asian benchmarks."
+          },
+          {
+            "label": "Highway Safety & Traffic",
+            "detail": "Diverting heavy multi-axle freight trucks onto dedicated rail frees national highways and lowers urban peripheral congestion."
+          },
+          {
+            "label": "Power & Coal Reliability",
+            "detail": "EDFC rakes cut coal transit turnaround times to northern thermal power plants, reducing summer grid peak shortages."
+          },
+          {
+            "label": "Warehouse Real Estate",
+            "detail": "Demand is clustering around Gati Shakti MMLPs in Nagpur, Indore, Dadri, and Sanand rather than fragmented urban godowns."
+          }
         ],
         "timeline": [
-          { "date": "Oct 2021", "event": "PM Gati Shakti National Master Plan launched to synchronize 16 infrastructure ministries on one GIS platform." },
-          { "date": "2023–2024", "event": "Eastern Dedicated Freight Corridor reaches full operational integration; WDFC connects Dadri toward JNPT spur." },
-          { "date": "2025", "event": "Unified Logistics Interface Platform (ULIP) enables real-time container tracking across ports, customs, and rail." },
-          { "date": "Dec 2026", "event": "New multimodal logistics parks and feeder spurs anchor the next phase of coastal and hinterland rail expansion." }
+          {
+            "date": "Oct 2021",
+            "event": "PM Gati Shakti National Master Plan launched to synchronize 16 infrastructure ministries on one GIS platform."
+          },
+          {
+            "date": "2023–2024",
+            "event": "Eastern Dedicated Freight Corridor reaches full operational integration; WDFC connects Dadri toward JNPT spur."
+          },
+          {
+            "date": "2025",
+            "event": "Unified Logistics Interface Platform (ULIP) enables real-time container tracking across ports, customs, and rail."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "New multimodal logistics parks and feeder spurs anchor the next phase of coastal and hinterland rail expansion."
+          }
         ],
         "author": "Samvad Global National Desk",
         "location": "New Delhi / Dadri"
@@ -232,17 +664,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "उपभोक्ता और खाद्य आपूर्ति", "detail": "समयबद्ध रेल ढुलाई से फल-सब्जियों की बर्बादी घटती है और मौसमी परिवहन महंगाई नियंत्रित रखने में मदद मिलती है।" },
-          { "label": "निर्यात प्रतिस्पर्धा", "detail": "उत्तरी भारत के कारखानों से पश्चिमी बंदरगाहों तक तेज़ कंटेनर आवाजाही वस्त्र व ऑटो-पार्ट्स निर्यातकों की लागत घटाती है।" },
-          { "label": "राजमार्ग सुरक्षा व यातायात", "detail": "भारी मल्टी-एक्सल ट्रकों के रेल पर शिफ्ट होने से राष्ट्रीय राजमार्गों पर जाम और दुर्घटना जोखिम कम होता है।" },
-          { "label": "बिजली और कोयला आपूर्ति", "detail": "पूर्वी गलियारे से उत्तरी तापीय बिजली संयंत्रों को कोयले की आपूर्ति तेज़ होने से गर्मियों में बिजली संकट का खतरा घटता है।" },
-          { "label": "गोदाम व रियल एस्टेट", "detail": "शहरी गोदामों के बजाय नागपुर, इंदौर, दादरी और साणंद जैसे गति शक्ति लॉजिस्टिक्स हब के पास आधुनिक वेयरहाउसिंग निवेश बढ़ रहा है।" }
+          {
+            "label": "उपभोक्ता और खाद्य आपूर्ति",
+            "detail": "समयबद्ध रेल ढुलाई से फल-सब्जियों की बर्बादी घटती है और मौसमी परिवहन महंगाई नियंत्रित रखने में मदद मिलती है।"
+          },
+          {
+            "label": "निर्यात प्रतिस्पर्धा",
+            "detail": "उत्तरी भारत के कारखानों से पश्चिमी बंदरगाहों तक तेज़ कंटेनर आवाजाही वस्त्र व ऑटो-पार्ट्स निर्यातकों की लागत घटाती है।"
+          },
+          {
+            "label": "राजमार्ग सुरक्षा व यातायात",
+            "detail": "भारी मल्टी-एक्सल ट्रकों के रेल पर शिफ्ट होने से राष्ट्रीय राजमार्गों पर जाम और दुर्घटना जोखिम कम होता है।"
+          },
+          {
+            "label": "बिजली और कोयला आपूर्ति",
+            "detail": "पूर्वी गलियारे से उत्तरी तापीय बिजली संयंत्रों को कोयले की आपूर्ति तेज़ होने से गर्मियों में बिजली संकट का खतरा घटता है।"
+          },
+          {
+            "label": "गोदाम व रियल एस्टेट",
+            "detail": "शहरी गोदामों के बजाय नागपुर, इंदौर, दादरी और साणंद जैसे गति शक्ति लॉजिस्टिक्स हब के पास आधुनिक वेयरहाउसिंग निवेश बढ़ रहा है।"
+          }
         ],
         "timeline": [
-          { "date": "अक्टूबर 2021", "event": "16 बुनियादी ढांचा मंत्रालयों को एक जीआईएस मंच पर जोड़ने हेतु पीएम गति शक्ति मास्टर प्लान शुरू।" },
-          { "date": "2023–2024", "event": "पूर्वी समर्पित मालवाहक गलियारे का पूर्ण संचालन; पश्चिमी गलियारे का दादरी से बंदरगाह खंडों से जुड़ाव।" },
-          { "date": "2025", "event": "यूनिफाइड लॉजिस्टिक्स इंटरफेस प्लेटफॉर्म (ULIP) से कंटेनरों की रियल-टाइम ट्रैकिंग शुरू।" },
-          { "date": "दिसंबर 2026", "event": "नए मल्टीमॉडल पार्क और तटीय फीडर लाइनों के साथ रेलवे माल ढुलाई विस्तार का अगला चरण।" }
+          {
+            "date": "अक्टूबर 2021",
+            "event": "16 बुनियादी ढांचा मंत्रालयों को एक जीआईएस मंच पर जोड़ने हेतु पीएम गति शक्ति मास्टर प्लान शुरू।"
+          },
+          {
+            "date": "2023–2024",
+            "event": "पूर्वी समर्पित मालवाहक गलियारे का पूर्ण संचालन; पश्चिमी गलियारे का दादरी से बंदरगाह खंडों से जुड़ाव।"
+          },
+          {
+            "date": "2025",
+            "event": "यूनिफाइड लॉजिस्टिक्स इंटरफेस प्लेटफॉर्म (ULIP) से कंटेनरों की रियल-टाइम ट्रैकिंग शुरू।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "नए मल्टीमॉडल पार्क और तटीय फीडर लाइनों के साथ रेलवे माल ढुलाई विस्तार का अगला चरण।"
+          }
         ],
         "author": "संवाद ग्लोबल राष्ट्रीय डेस्क",
         "location": "नई दिल्ली / दादरी"
@@ -258,7 +717,13 @@
       "trending": true,
       "origin": "editorial-curated",
       "sourceHash": "f9a32c18456e7b80912d3c44b8f1920e88d3a10f92b41e5a8c761d09f2b11404",
-      "tags": ["EU CBAM", "Trade Policy", "Steel", "Aluminium", "Carbon Market"],
+      "tags": [
+        "EU CBAM",
+        "Trade Policy",
+        "Steel",
+        "Aluminium",
+        "Carbon Market"
+      ],
       "sources": [
         {
           "name": "European Commission — Carbon Border Adjustment Mechanism (CBAM)",
@@ -285,17 +750,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Metals & Engineering Exporters", "detail": "Verified low-emission production lines win premium European contracts, while unverified coal-heavy plants face steep margin compression." },
-          { "label": "MSME Component Suppliers", "detail": "Small forging and fastener units need shared cluster-level emissions measurement tools to avoid punitive EU default values." },
-          { "label": "Domestic Carbon Market", "detail": "Accelerates rollout of India's Carbon Credit Trading Scheme (CCTS) so decarbonization pricing stays within domestic regulation." },
-          { "label": "Industrial Renewable Demand", "detail": "Boosts corporate Power Purchase Agreements (PPAs) for round-the-clock wind-solar-storage energy across industrial corridors." },
-          { "label": "Trade Diplomacy", "detail": "Forms a central negotiating point in India–EU Free Trade Agreement talks regarding equitable green transition standards." }
+          {
+            "label": "Metals & Engineering Exporters",
+            "detail": "Verified low-emission production lines win premium European contracts, while unverified coal-heavy plants face steep margin compression."
+          },
+          {
+            "label": "MSME Component Suppliers",
+            "detail": "Small forging and fastener units need shared cluster-level emissions measurement tools to avoid punitive EU default values."
+          },
+          {
+            "label": "Domestic Carbon Market",
+            "detail": "Accelerates rollout of India's Carbon Credit Trading Scheme (CCTS) so decarbonization pricing stays within domestic regulation."
+          },
+          {
+            "label": "Industrial Renewable Demand",
+            "detail": "Boosts corporate Power Purchase Agreements (PPAs) for round-the-clock wind-solar-storage energy across industrial corridors."
+          },
+          {
+            "label": "Trade Diplomacy",
+            "detail": "Forms a central negotiating point in India–EU Free Trade Agreement talks regarding equitable green transition standards."
+          }
         ],
         "timeline": [
-          { "date": "Oct 2023", "event": "EU CBAM enters transitional reporting phase requiring quarterly embedded-emissions disclosures." },
-          { "date": "Mid 2024", "event": "India notifies Carbon Credit Trading Scheme (CCTS) governance framework for industrial sectors." },
-          { "date": "Jan 2026", "event": "Definitive CBAM regime commences with phased elimination of free EU ETS allowances." },
-          { "date": "Dec 2026", "event": "Indian metal exporters ramp up accredited emissions audits ahead of 2027 certificate surrender cycles." }
+          {
+            "date": "Oct 2023",
+            "event": "EU CBAM enters transitional reporting phase requiring quarterly embedded-emissions disclosures."
+          },
+          {
+            "date": "Mid 2024",
+            "event": "India notifies Carbon Credit Trading Scheme (CCTS) governance framework for industrial sectors."
+          },
+          {
+            "date": "Jan 2026",
+            "event": "Definitive CBAM regime commences with phased elimination of free EU ETS allowances."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Indian metal exporters ramp up accredited emissions audits ahead of 2027 certificate surrender cycles."
+          }
         ],
         "author": "Samvad Global World Desk",
         "location": "Brussels / New Delhi"
@@ -314,17 +806,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "धातु व इंजीनियरिंग निर्यातक", "detail": "सत्यापित कम-उत्सर्जन वाले संयंत्रों को यूरोप में प्रीमियम ऑर्डर मिलेंगे, जबकि पुरानी कोयला-निर्भर इकाइयों का मुनाफा घटेगा।" },
-          { "label": "एमएसएमई आपूर्तिकर्ता", "detail": "छोटी औद्योगिक इकाइयों को दंडात्मक डिफॉल्ट दरों से बचने के लिए साझा क्लस्टर-स्तरीय कार्बन ऑडिट प्रणाली की आवश्यकता होगी।" },
-          { "label": "घरेलू कार्बन बाज़ार", "detail": "भारत की कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) के क्रियान्वयन को गति मिलेगी ताकि हरित राजस्व देश के भीतर रहे।" },
-          { "label": "औद्योगिक हरित ऊर्जा", "detail": "औद्योगिक गलियारों में 24 घंटे पवन-सौर-बैटरी हाइब्रिड बिजली खरीद समझौतों (PPA) की मांग तेज़ी से बढ़ रही है।" },
-          { "label": "व्यापार कूटनीति", "detail": "भारत–यूरोपीय संघ मुक्त व्यापार समझौते (FTA) की वार्ताओं में विकासशील देशों के लिए न्यायसंगत संक्रमण शर्तें प्रमुख मुद्दा हैं।" }
+          {
+            "label": "धातु व इंजीनियरिंग निर्यातक",
+            "detail": "सत्यापित कम-उत्सर्जन वाले संयंत्रों को यूरोप में प्रीमियम ऑर्डर मिलेंगे, जबकि पुरानी कोयला-निर्भर इकाइयों का मुनाफा घटेगा।"
+          },
+          {
+            "label": "एमएसएमई आपूर्तिकर्ता",
+            "detail": "छोटी औद्योगिक इकाइयों को दंडात्मक डिफॉल्ट दरों से बचने के लिए साझा क्लस्टर-स्तरीय कार्बन ऑडिट प्रणाली की आवश्यकता होगी।"
+          },
+          {
+            "label": "घरेलू कार्बन बाज़ार",
+            "detail": "भारत की कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) के क्रियान्वयन को गति मिलेगी ताकि हरित राजस्व देश के भीतर रहे।"
+          },
+          {
+            "label": "औद्योगिक हरित ऊर्जा",
+            "detail": "औद्योगिक गलियारों में 24 घंटे पवन-सौर-बैटरी हाइब्रिड बिजली खरीद समझौतों (PPA) की मांग तेज़ी से बढ़ रही है।"
+          },
+          {
+            "label": "व्यापार कूटनीति",
+            "detail": "भारत–यूरोपीय संघ मुक्त व्यापार समझौते (FTA) की वार्ताओं में विकासशील देशों के लिए न्यायसंगत संक्रमण शर्तें प्रमुख मुद्दा हैं।"
+          }
         ],
         "timeline": [
-          { "date": "अक्टूबर 2023", "event": "यूरोपीय संघ के CBAM का संक्रमणकालीन चरण शुरू, जिसमें तिमाही उत्सर्जन रिपोर्टिंग अनिवार्य हुई।" },
-          { "date": "मध्य 2024", "event": "भारत ने प्रमुख औद्योगिक क्षेत्रों के लिए कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) का ढांचा अधिसूचित किया।" },
-          { "date": "जनवरी 2026", "event": "निशुल्क यूरोपीय उत्सर्जन भत्तों की चरणबद्ध समाप्ति के साथ CBAM का निर्णायक दौर आरंभ।" },
-          { "date": "दिसंबर 2026", "event": "2027 के प्रमाणपत्र निपटान चक्र से पहले भारतीय निर्यातकों द्वारा मान्यता प्राप्त कार्बन ऑडिट में तेज़ी।" }
+          {
+            "date": "अक्टूबर 2023",
+            "event": "यूरोपीय संघ के CBAM का संक्रमणकालीन चरण शुरू, जिसमें तिमाही उत्सर्जन रिपोर्टिंग अनिवार्य हुई।"
+          },
+          {
+            "date": "मध्य 2024",
+            "event": "भारत ने प्रमुख औद्योगिक क्षेत्रों के लिए कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS) का ढांचा अधिसूचित किया।"
+          },
+          {
+            "date": "जनवरी 2026",
+            "event": "निशुल्क यूरोपीय उत्सर्जन भत्तों की चरणबद्ध समाप्ति के साथ CBAM का निर्णायक दौर आरंभ।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "2027 के प्रमाणपत्र निपटान चक्र से पहले भारतीय निर्यातकों द्वारा मान्यता प्राप्त कार्बन ऑडिट में तेज़ी।"
+          }
         ],
         "author": "संवाद ग्लोबल विश्व डेस्क",
         "location": "ब्रुसेल्स / नई दिल्ली"
@@ -340,7 +859,13 @@
       "trending": true,
       "origin": "editorial-curated",
       "sourceHash": "b1920c4f82e6a951f710d3bc412e870912a9bc8d3401f5e712bc4a89d3e11205",
-      "tags": ["NRI", "OCI", "LRS", "Diaspora", "Banking Compliance"],
+      "tags": [
+        "NRI",
+        "OCI",
+        "LRS",
+        "Diaspora",
+        "Banking Compliance"
+      ],
       "sources": [
         {
           "name": "Ministry of External Affairs (MEA) — Overseas Indian Affairs",
@@ -367,17 +892,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Newly Relocated Professionals", "detail": "Converting resident accounts to NRO upon taking overseas employment avoids FEMA penalties and unexpected TDS disputes." },
-          { "label": "Retirees & Senior Parents", "detail": "Clean nominee and joint-holder designations between resident parents and NRI children simplify emergency medical and banking access." },
-          { "label": "Diaspora Property Owners", "detail": "Advance alignment of Form 15CA/15CB and capital-gains filings prevents delays when repatriating sale proceeds up to USD 1M/year." },
-          { "label": "Fintech & NRI Wealth Flows", "detail": "International mobile number UPI access increases diaspora participation in domestic mutual funds, NPS, and GIFT City products." },
-          { "label": "Airport & Consular Travel", "detail": "Keeping OCI passport updates current online ensures smooth e-gate and immigration clearance during family visits." }
+          {
+            "label": "Newly Relocated Professionals",
+            "detail": "Converting resident accounts to NRO upon taking overseas employment avoids FEMA penalties and unexpected TDS disputes."
+          },
+          {
+            "label": "Retirees & Senior Parents",
+            "detail": "Clean nominee and joint-holder designations between resident parents and NRI children simplify emergency medical and banking access."
+          },
+          {
+            "label": "Diaspora Property Owners",
+            "detail": "Advance alignment of Form 15CA/15CB and capital-gains filings prevents delays when repatriating sale proceeds up to USD 1M/year."
+          },
+          {
+            "label": "Fintech & NRI Wealth Flows",
+            "detail": "International mobile number UPI access increases diaspora participation in domestic mutual funds, NPS, and GIFT City products."
+          },
+          {
+            "label": "Airport & Consular Travel",
+            "detail": "Keeping OCI passport updates current online ensures smooth e-gate and immigration clearance during family visits."
+          }
         ],
         "timeline": [
-          { "date": "2021", "event": "MHA simplifies OCI re-issuance rules, requiring online document upload on passport renewal rather than physical card replacement in most cases." },
-          { "date": "2023", "event": "NPCI enables UPI onboarding for NRE/NRO accounts tied to international mobile numbers in 10+ countries." },
-          { "date": "2024–2025", "event": "Income Tax portal streamlines electronic Form 10F filing for non-residents claiming DTAA treaty benefits." },
-          { "date": "Dec 2026", "event": "Expanded digital Video-KYC and GIFT City IFSC avenues widen compliant wealth management tools for NRIs." }
+          {
+            "date": "2021",
+            "event": "MHA simplifies OCI re-issuance rules, requiring online document upload on passport renewal rather than physical card replacement in most cases."
+          },
+          {
+            "date": "2023",
+            "event": "NPCI enables UPI onboarding for NRE/NRO accounts tied to international mobile numbers in 10+ countries."
+          },
+          {
+            "date": "2024–2025",
+            "event": "Income Tax portal streamlines electronic Form 10F filing for non-residents claiming DTAA treaty benefits."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Expanded digital Video-KYC and GIFT City IFSC avenues widen compliant wealth management tools for NRIs."
+          }
         ],
         "author": "Samvad Global Diaspora & Community Desk",
         "location": "London / New Delhi / Dubai"
@@ -396,17 +948,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "विदेश जाने वाले पेशेवर", "detail": "विदेशी नौकरी शुरू होते ही निवासी खाते को NRO में बदलने से फेमा जुर्माने और टैक्स नोटिस से बचाव होता है।" },
-          { "label": "वरिष्ठ माता-पिता व परिवार", "detail": "निवासी माता-पिता और एनआरआई बच्चों के बीच स्पष्ट नॉमिनी व संयुक्त खाता संरचना आपात समय में बैंकिंग आसान बनाती है।" },
-          { "label": "संपत्ति विक्रेता प्रवासी", "detail": "फॉर्म 15CA/15CB और पूंजीगत लाभ कर की पूर्व योजना से सालाना 10 लाख डॉलर तक की धन-वापसी सुगम होती है।" },
-          { "label": "यूपीआई व निवेश प्रवाह", "detail": "विदेशी नंबर पर यूपीआई से प्रवासी भारतीयों की म्यूचुअल फंड, एनपीएस और गिफ्ट सिटी उत्पादों में भागीदारी बढ़ रही है।" },
-          { "label": "यात्रा व इमिग्रेशन सुगमता", "detail": "ओसीआई पोर्टल पर पासपोर्ट विवरण समय पर अद्यतन रहने से भारत आगमन पर हवाई अड्डों पर अनावश्यक विलंब नहीं होता।" }
+          {
+            "label": "विदेश जाने वाले पेशेवर",
+            "detail": "विदेशी नौकरी शुरू होते ही निवासी खाते को NRO में बदलने से फेमा जुर्माने और टैक्स नोटिस से बचाव होता है।"
+          },
+          {
+            "label": "वरिष्ठ माता-पिता व परिवार",
+            "detail": "निवासी माता-पिता और एनआरआई बच्चों के बीच स्पष्ट नॉमिनी व संयुक्त खाता संरचना आपात समय में बैंकिंग आसान बनाती है।"
+          },
+          {
+            "label": "संपत्ति विक्रेता प्रवासी",
+            "detail": "फॉर्म 15CA/15CB और पूंजीगत लाभ कर की पूर्व योजना से सालाना 10 लाख डॉलर तक की धन-वापसी सुगम होती है।"
+          },
+          {
+            "label": "यूपीआई व निवेश प्रवाह",
+            "detail": "विदेशी नंबर पर यूपीआई से प्रवासी भारतीयों की म्यूचुअल फंड, एनपीएस और गिफ्ट सिटी उत्पादों में भागीदारी बढ़ रही है।"
+          },
+          {
+            "label": "यात्रा व इमिग्रेशन सुगमता",
+            "detail": "ओसीआई पोर्टल पर पासपोर्ट विवरण समय पर अद्यतन रहने से भारत आगमन पर हवाई अड्डों पर अनावश्यक विलंब नहीं होता।"
+          }
         ],
         "timeline": [
-          { "date": "2021", "event": "गृह मंत्रालय ने पासपोर्ट नवीनीकरण पर भौतिक कार्ड बदलने के बजाय ऑनलाइन दस्तावेज़ अपलोड की सरल OCI व्यवस्था लागू की।" },
-          { "date": "2023", "event": "NPCI ने 10 से अधिक देशों के अंतरराष्ट्रीय मोबाइल नंबरों से NRE/NRO यूपीआई लिंक करने की अनुमति दी।" },
-          { "date": "2024–2025", "event": "आयकर पोर्टल ने अनिवासी करदाताओं के लिए DTAA लाभ हेतु इलेक्ट्रॉनिक फॉर्म 10F प्रक्रिया को सुगम बनाया।" },
-          { "date": "दिसंबर 2026", "event": "डिजिटल वीडियो-केवाईसी और गिफ्ट सिटी निवेश विकल्पों से प्रवासी वित्तीय प्रबंधन और पारदर्शी बना।" }
+          {
+            "date": "2021",
+            "event": "गृह मंत्रालय ने पासपोर्ट नवीनीकरण पर भौतिक कार्ड बदलने के बजाय ऑनलाइन दस्तावेज़ अपलोड की सरल OCI व्यवस्था लागू की।"
+          },
+          {
+            "date": "2023",
+            "event": "NPCI ने 10 से अधिक देशों के अंतरराष्ट्रीय मोबाइल नंबरों से NRE/NRO यूपीआई लिंक करने की अनुमति दी।"
+          },
+          {
+            "date": "2024–2025",
+            "event": "आयकर पोर्टल ने अनिवासी करदाताओं के लिए DTAA लाभ हेतु इलेक्ट्रॉनिक फॉर्म 10F प्रक्रिया को सुगम बनाया।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "डिजिटल वीडियो-केवाईसी और गिफ्ट सिटी निवेश विकल्पों से प्रवासी वित्तीय प्रबंधन और पारदर्शी बना।"
+          }
         ],
         "author": "संवाद ग्लोबल प्रवासी एवं समुदाय डेस्क",
         "location": "लंदन / नई दिल्ली / दुबई"
@@ -422,7 +1001,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "d409e3bc1894012f7e81b650931a7c45e0814f3d9a120e75bc90134e8f729306",
-      "tags": ["RBI", "Digital Lending", "NBFC", "Consumer Protection", "KFS"],
+      "tags": [
+        "RBI",
+        "Digital Lending",
+        "NBFC",
+        "Consumer Protection",
+        "KFS"
+      ],
       "sources": [
         {
           "name": "Reserve Bank of India — Regulatory Directives on Digital Lending",
@@ -444,17 +1029,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Retail & Salaried Borrowers", "detail": "Upfront APR tables in the Key Fact Statement eliminate surprise fee deductions and let households compare true loan costs." },
-          { "label": "Data Privacy & Dignity", "detail": "Prohibition on accessing contact lists and photo galleries curtails coercive digital harassment during repayment delays." },
-          { "label": "Small Shopkeepers & Gig Workers", "detail": "Compliant cash-flow-based sachet loans remain accessible via Account Aggregator data without predatory fine print." },
-          { "label": "NBFCs & Fintech Partnerships", "detail": "Fintech LSPs shift toward transparent fee contracts and lower default-loss guarantees (DLG) capped at 5% under RBI norms." },
-          { "label": "App Store & Cyber Safety", "detail": "Public DLA whitelists make it easier for telecom regulators and app marketplaces to delist unlicensed loan apps." }
+          {
+            "label": "Retail & Salaried Borrowers",
+            "detail": "Upfront APR tables in the Key Fact Statement eliminate surprise fee deductions and let households compare true loan costs."
+          },
+          {
+            "label": "Data Privacy & Dignity",
+            "detail": "Prohibition on accessing contact lists and photo galleries curtails coercive digital harassment during repayment delays."
+          },
+          {
+            "label": "Small Shopkeepers & Gig Workers",
+            "detail": "Compliant cash-flow-based sachet loans remain accessible via Account Aggregator data without predatory fine print."
+          },
+          {
+            "label": "NBFCs & Fintech Partnerships",
+            "detail": "Fintech LSPs shift toward transparent fee contracts and lower default-loss guarantees (DLG) capped at 5% under RBI norms."
+          },
+          {
+            "label": "App Store & Cyber Safety",
+            "detail": "Public DLA whitelists make it easier for telecom regulators and app marketplaces to delist unlicensed loan apps."
+          }
         ],
         "timeline": [
-          { "date": "Sep 2022", "event": "RBI issues comprehensive Digital Lending Guidelines mandating direct bank-to-borrower flows." },
-          { "date": "Jun 2023", "event": "First Loss Default Guarantee (FLDG) framework capped at 5% for regulated entities and fintech partners." },
-          { "date": "Oct 2024", "event": "Standardized Key Fact Statement (KFS) with full APR disclosure extended across all retail and MSME loans." },
-          { "date": "Dec 2026", "event": "Public Digital Lending App directory and stricter recovery agent conduct checks deepen market trust." }
+          {
+            "date": "Sep 2022",
+            "event": "RBI issues comprehensive Digital Lending Guidelines mandating direct bank-to-borrower flows."
+          },
+          {
+            "date": "Jun 2023",
+            "event": "First Loss Default Guarantee (FLDG) framework capped at 5% for regulated entities and fintech partners."
+          },
+          {
+            "date": "Oct 2024",
+            "event": "Standardized Key Fact Statement (KFS) with full APR disclosure extended across all retail and MSME loans."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Public Digital Lending App directory and stricter recovery agent conduct checks deepen market trust."
+          }
         ],
         "author": "Samvad Global Economics Desk",
         "location": "Mumbai"
@@ -473,17 +1085,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "वेतनभोगी व खुदरा उधारकर्ता", "detail": "KFS में कुल APR पहले ही दिखने से छिपे कटौतियों का अंत होता है और अलग-अलग ऋण प्रस्तावों की तुलना आसान बनती है।" },
-          { "label": "निजता और सम्मान की रक्षा", "detail": "संपर्क सूची और फोटो तक पहुंच पर प्रतिबंध से वसूली के दौरान होने वाले डिजिटल उत्पीड़न पर सीधी रोक लगी है।" },
-          { "label": "छोटे दुकानदार व गिग कामगार", "detail": "अकाउंट एग्रीगेटर आधारित नकदी-प्रवाह ऋण अब सुरक्षित व पारदर्शी शर्तों के साथ उपलब्ध हो रहे हैं।" },
-          { "label": "एनबीएफसी व फिनटेक अनुबंध", "detail": "डिफॉल्ट लॉस गारंटी (DLG) को 5% तक सीमित किए जाने से फिनटेक साझेदारियों में जोखिम अनुशासन बढ़ा है।" },
-          { "label": "साइबर सुरक्षा व ऐप जांच", "detail": "अधिकृत ऐप्स की सार्वजनिक सूची से दूरसंचार व ऐप प्लेटफॉर्म द्वारा फर्जी क्लोन ऐप्स को हटाना आसान हुआ है।" }
+          {
+            "label": "वेतनभोगी व खुदरा उधारकर्ता",
+            "detail": "KFS में कुल APR पहले ही दिखने से छिपे कटौतियों का अंत होता है और अलग-अलग ऋण प्रस्तावों की तुलना आसान बनती है।"
+          },
+          {
+            "label": "निजता और सम्मान की रक्षा",
+            "detail": "संपर्क सूची और फोटो तक पहुंच पर प्रतिबंध से वसूली के दौरान होने वाले डिजिटल उत्पीड़न पर सीधी रोक लगी है।"
+          },
+          {
+            "label": "छोटे दुकानदार व गिग कामगार",
+            "detail": "अकाउंट एग्रीगेटर आधारित नकदी-प्रवाह ऋण अब सुरक्षित व पारदर्शी शर्तों के साथ उपलब्ध हो रहे हैं।"
+          },
+          {
+            "label": "एनबीएफसी व फिनटेक अनुबंध",
+            "detail": "डिफॉल्ट लॉस गारंटी (DLG) को 5% तक सीमित किए जाने से फिनटेक साझेदारियों में जोखिम अनुशासन बढ़ा है।"
+          },
+          {
+            "label": "साइबर सुरक्षा व ऐप जांच",
+            "detail": "अधिकृत ऐप्स की सार्वजनिक सूची से दूरसंचार व ऐप प्लेटफॉर्म द्वारा फर्जी क्लोन ऐप्स को हटाना आसान हुआ है।"
+          }
         ],
         "timeline": [
-          { "date": "सितंबर 2022", "event": "आरबीआई ने सीधे बैंक-से-उधारकर्ता लेनदेन अनिवार्य करते हुए व्यापक डिजिटल लेंडिंग दिशानिर्देश जारी किए।" },
-          { "date": "जून 2023", "event": "फिनटेक साझेदारियों के लिए डिफॉल्ट लॉस गारंटी (FLDG) की सीमा 5% तय की गई।" },
-          { "date": "अक्टूबर 2024", "event": "सभी खुदरा और एमएसएमई ऋणों पर पूर्ण APR खुलासे वाला मानकीकृत KFS अनिवार्य किया गया।" },
-          { "date": "दिसंबर 2026", "event": "सार्वजनिक अधिकृत ऐप निर्देशिका और वसूली एजेंट आचार संहिता जांच से बाज़ार में भरोसा मजबूत।" }
+          {
+            "date": "सितंबर 2022",
+            "event": "आरबीआई ने सीधे बैंक-से-उधारकर्ता लेनदेन अनिवार्य करते हुए व्यापक डिजिटल लेंडिंग दिशानिर्देश जारी किए।"
+          },
+          {
+            "date": "जून 2023",
+            "event": "फिनटेक साझेदारियों के लिए डिफॉल्ट लॉस गारंटी (FLDG) की सीमा 5% तय की गई।"
+          },
+          {
+            "date": "अक्टूबर 2024",
+            "event": "सभी खुदरा और एमएसएमई ऋणों पर पूर्ण APR खुलासे वाला मानकीकृत KFS अनिवार्य किया गया।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "सार्वजनिक अधिकृत ऐप निर्देशिका और वसूली एजेंट आचार संहिता जांच से बाज़ार में भरोसा मजबूत।"
+          }
         ],
         "author": "संवाद ग्लोबल अर्थशास्त्र डेस्क",
         "location": "मुंबई"
@@ -499,7 +1138,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "c810fe54a971289b3f66e1a7c45d01b28934ec112a50d7e81239a0f7bc842507",
-      "tags": ["Semiconductors", "India Semiconductor Mission", "Dholera", "Assam OSAT", "Supply Chain"],
+      "tags": [
+        "Semiconductors",
+        "India Semiconductor Mission",
+        "Dholera",
+        "Assam OSAT",
+        "Supply Chain"
+      ],
       "sources": [
         {
           "name": "India Semiconductor Mission (ISM)",
@@ -526,17 +1171,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Auto & EV Makers", "detail": "Local supply of 28nm–65nm automotive microcontrollers and power chips insulates Indian car and two-wheeler lines from external shocks." },
-          { "label": "Eastern India Jobs", "detail": "Assam's OSAT plant catalyzes high-precision electronics manufacturing and skilled technician employment outside traditional western hubs." },
-          { "label": "Electronics Value Add", "detail": "Moves India's electronics sector beyond final smartphone assembly toward higher domestic bill-of-materials value capture." },
-          { "label": "Engineering Graduates", "detail": "Expands domestic career paths beyond software and VLSI verification into cleanroom process engineering and advanced packaging." },
-          { "label": "Specialty Chemical Firms", "detail": "Creates long-term high-purity demand for domestic chemical, industrial gas, and precision tooling suppliers." }
+          {
+            "label": "Auto & EV Makers",
+            "detail": "Local supply of 28nm–65nm automotive microcontrollers and power chips insulates Indian car and two-wheeler lines from external shocks."
+          },
+          {
+            "label": "Eastern India Jobs",
+            "detail": "Assam's OSAT plant catalyzes high-precision electronics manufacturing and skilled technician employment outside traditional western hubs."
+          },
+          {
+            "label": "Electronics Value Add",
+            "detail": "Moves India's electronics sector beyond final smartphone assembly toward higher domestic bill-of-materials value capture."
+          },
+          {
+            "label": "Engineering Graduates",
+            "detail": "Expands domestic career paths beyond software and VLSI verification into cleanroom process engineering and advanced packaging."
+          },
+          {
+            "label": "Specialty Chemical Firms",
+            "detail": "Creates long-term high-purity demand for domestic chemical, industrial gas, and precision tooling suppliers."
+          }
         ],
         "timeline": [
-          { "date": "Dec 2021", "event": "Union Cabinet launches ₹76,000 crore Semicon India programme and establishes India Semiconductor Mission." },
-          { "date": "Jun 2023", "event": "First major ATMP facility approved in Sanand, Gujarat, marking commercial packaging entry." },
-          { "date": "Feb 2024", "event": "Cabinet clears India's first commercial wafer fab in Dholera plus major OSAT plants in Morigaon (Assam) and Sanand." },
-          { "date": "Dec 2026", "event": "Cleanroom tool installation, pilot qualification wafers, and chemical supply-park tie-ups advance toward commercial ramp." }
+          {
+            "date": "Dec 2021",
+            "event": "Union Cabinet launches ₹76,000 crore Semicon India programme and establishes India Semiconductor Mission."
+          },
+          {
+            "date": "Jun 2023",
+            "event": "First major ATMP facility approved in Sanand, Gujarat, marking commercial packaging entry."
+          },
+          {
+            "date": "Feb 2024",
+            "event": "Cabinet clears India's first commercial wafer fab in Dholera plus major OSAT plants in Morigaon (Assam) and Sanand."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Cleanroom tool installation, pilot qualification wafers, and chemical supply-park tie-ups advance toward commercial ramp."
+          }
         ],
         "author": "Samvad Global Tech Desk",
         "location": "Ahmedabad / Guwahati / Bengaluru"
@@ -555,17 +1227,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "ऑटो व ईवी विनिर्माता", "detail": "28nm–65nm चिप्स की घरेलू उपलब्धता से भारतीय कार और दोपहिया उद्योग को वैश्विक आपूर्ति झटकों से सुरक्षा मिलती है।" },
-          { "label": "पूर्वोत्तर भारत में रोजगार", "detail": "असम का OSAT संयंत्र पारंपरिक पश्चिमी औद्योगिक बेल्ट से बाहर उच्च-तकनीकी रोजगार और कौशल विकास का नया केंद्र बनता है।" },
-          { "label": "इलेक्ट्रॉनिक्स मूल्य संवर्धन", "detail": "भारत केवल स्मार्टफोन असेंबली से आगे बढ़कर इलेक्ट्रॉनिक्स आपूर्ति श्रृंखला के उच्च-मूल्य चरण में प्रवेश कर रहा है।" },
-          { "label": "इंजीनियरिंग युवाओं के अवसर", "detail": "सॉफ्टवेयर व वीएलएसआई डिज़ाइन से आगे क्लीनरूम प्रोसेस इंजीनियरिंग और एडवांस्ड पैकेजिंग में नए करियर खुल रहे हैं।" },
-          { "label": "विशेष रसायन व गैस उद्योग", "detail": "अति-शुद्ध रसायन, औद्योगिक गैस और प्रिसिजन टूलिंग बनाने वाली भारतीय कंपनियों को दीर्घकालिक मांग मिल रही है।" }
+          {
+            "label": "ऑटो व ईवी विनिर्माता",
+            "detail": "28nm–65nm चिप्स की घरेलू उपलब्धता से भारतीय कार और दोपहिया उद्योग को वैश्विक आपूर्ति झटकों से सुरक्षा मिलती है।"
+          },
+          {
+            "label": "पूर्वोत्तर भारत में रोजगार",
+            "detail": "असम का OSAT संयंत्र पारंपरिक पश्चिमी औद्योगिक बेल्ट से बाहर उच्च-तकनीकी रोजगार और कौशल विकास का नया केंद्र बनता है।"
+          },
+          {
+            "label": "इलेक्ट्रॉनिक्स मूल्य संवर्धन",
+            "detail": "भारत केवल स्मार्टफोन असेंबली से आगे बढ़कर इलेक्ट्रॉनिक्स आपूर्ति श्रृंखला के उच्च-मूल्य चरण में प्रवेश कर रहा है।"
+          },
+          {
+            "label": "इंजीनियरिंग युवाओं के अवसर",
+            "detail": "सॉफ्टवेयर व वीएलएसआई डिज़ाइन से आगे क्लीनरूम प्रोसेस इंजीनियरिंग और एडवांस्ड पैकेजिंग में नए करियर खुल रहे हैं।"
+          },
+          {
+            "label": "विशेष रसायन व गैस उद्योग",
+            "detail": "अति-शुद्ध रसायन, औद्योगिक गैस और प्रिसिजन टूलिंग बनाने वाली भारतीय कंपनियों को दीर्घकालिक मांग मिल रही है।"
+          }
         ],
         "timeline": [
-          { "date": "दिसंबर 2021", "event": "केंद्रीय मंत्रिमंडल ने ₹76,000 करोड़ के सेमीकॉन इंडिया कार्यक्रम और इंडिया सेमीकंडक्टर मिशन को स्वीकृति दी।" },
-          { "date": "जून 2023", "event": "साणंद (गुजरात) में पहली प्रमुख सेमीकंडक्टर पैकेजिंग (ATMP) इकाई को मंजूरी मिली।" },
-          { "date": "फरवरी 2024", "event": "धोलेरा में भारत के पहले व्यावसायिक वेफर फैब तथा मोरीगांव (असम) व साणंद के OSAT संयंत्रों को स्वीकृति।" },
-          { "date": "दिसंबर 2026", "event": "क्लीनरूम उपकरण स्थापना, पायलट वेफर परीक्षण और रासायनिक आपूर्ति पार्क साझेदारियां वाणिज्यिक उत्पादन की ओर अग्रसर।" }
+          {
+            "date": "दिसंबर 2021",
+            "event": "केंद्रीय मंत्रिमंडल ने ₹76,000 करोड़ के सेमीकॉन इंडिया कार्यक्रम और इंडिया सेमीकंडक्टर मिशन को स्वीकृति दी।"
+          },
+          {
+            "date": "जून 2023",
+            "event": "साणंद (गुजरात) में पहली प्रमुख सेमीकंडक्टर पैकेजिंग (ATMP) इकाई को मंजूरी मिली।"
+          },
+          {
+            "date": "फरवरी 2024",
+            "event": "धोलेरा में भारत के पहले व्यावसायिक वेफर फैब तथा मोरीगांव (असम) व साणंद के OSAT संयंत्रों को स्वीकृति।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "क्लीनरूम उपकरण स्थापना, पायलट वेफर परीक्षण और रासायनिक आपूर्ति पार्क साझेदारियां वाणिज्यिक उत्पादन की ओर अग्रसर।"
+          }
         ],
         "author": "संवाद ग्लोबल तकनीक डेस्क",
         "location": "अहमदाबाद / गुवाहाटी / बेंगलुरु"
@@ -581,7 +1280,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "a721f0985c34be67d1129a5e8f34b9c0178d2e54f301b92a65c8d30f1a4b9508",
-      "tags": ["Critical Minerals", "Lithium", "Clean Energy", "KABIL", "Geopolitics"],
+      "tags": [
+        "Critical Minerals",
+        "Lithium",
+        "Clean Energy",
+        "KABIL",
+        "Geopolitics"
+      ],
       "sources": [
         {
           "name": "Ministry of Mines, Government of India — National Critical Mineral Mission",
@@ -608,17 +1313,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "EV & Battery Affordability", "detail": "Secure midstream lithium and cathode precursors keep electric two-wheeler and bus battery prices insulated from sudden export curbs." },
-          { "label": "Power Grid Expansion", "detail": "Reliable copper and rare-earth supply supports high-voltage transformers and wind turbine generators for 500 GW non-fossil targets." },
-          { "label": "Battery Recycling Startups", "detail": "Extended Producer Responsibility (EPR) mandates create formal feedstock streams for domestic hydrometallurgical recyclers." },
-          { "label": "Strategic Autonomy", "detail": "Diversified sourcing across South America, Australia, and Africa reduces single-country vulnerability in defence and telecom hardware." },
-          { "label": "Environmental Governance", "detail": "Strict water-table and tailings oversight is essential as exploration advances in ecologically sensitive belts." }
+          {
+            "label": "EV & Battery Affordability",
+            "detail": "Secure midstream lithium and cathode precursors keep electric two-wheeler and bus battery prices insulated from sudden export curbs."
+          },
+          {
+            "label": "Power Grid Expansion",
+            "detail": "Reliable copper and rare-earth supply supports high-voltage transformers and wind turbine generators for 500 GW non-fossil targets."
+          },
+          {
+            "label": "Battery Recycling Startups",
+            "detail": "Extended Producer Responsibility (EPR) mandates create formal feedstock streams for domestic hydrometallurgical recyclers."
+          },
+          {
+            "label": "Strategic Autonomy",
+            "detail": "Diversified sourcing across South America, Australia, and Africa reduces single-country vulnerability in defence and telecom hardware."
+          },
+          {
+            "label": "Environmental Governance",
+            "detail": "Strict water-table and tailings oversight is essential as exploration advances in ecologically sensitive belts."
+          }
         ],
         "timeline": [
-          { "date": "Jun 2023", "event": "India publishes first official list of 30 critical minerals and joins the US-led Mineral Security Partnership (MSP)." },
-          { "date": "Jan 2024", "event": "KABIL signs landmark agreement in Argentina for five lithium brine blocks in Catamarca province." },
-          { "date": "Jul 2024", "event": "Union Budget announces National Critical Mineral Mission plus customs duty exemptions on 25 critical minerals." },
-          { "date": "Dec 2026", "event": "Domestic auction tranches and commercial black-mass battery recycling plants expand local midstream capacity." }
+          {
+            "date": "Jun 2023",
+            "event": "India publishes first official list of 30 critical minerals and joins the US-led Mineral Security Partnership (MSP)."
+          },
+          {
+            "date": "Jan 2024",
+            "event": "KABIL signs landmark agreement in Argentina for five lithium brine blocks in Catamarca province."
+          },
+          {
+            "date": "Jul 2024",
+            "event": "Union Budget announces National Critical Mineral Mission plus customs duty exemptions on 25 critical minerals."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Domestic auction tranches and commercial black-mass battery recycling plants expand local midstream capacity."
+          }
         ],
         "author": "Samvad Global World Desk",
         "location": "New Delhi / Buenos Aires"
@@ -637,17 +1369,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "ईवी व बैटरी की कीमतें", "detail": "लिथियम और कैथोड रसायनों की सुरक्षित आपूर्ति से इलेक्ट्रिक दोपहिया और बसों की बैटरी कीमतें अचानक निर्यात प्रतिबंधों से बची रहती हैं।" },
-          { "label": "बिजली ग्रिड विस्तार", "detail": "तांबे व दुर्लभ चुंबकीय तत्वों की उपलब्धता 500 गीगावाट गैर-जीवाश्म ऊर्जा लक्ष्य के लिए ट्रांसफॉर्मर व टरबाइन निर्माण को सहारा देती है।" },
-          { "label": "बैटरी रीसाइक्लिंग स्टार्टअप", "detail": "विस्तारित उत्पादक उत्तरदायित्व (EPR) नियमों से घरेलू रीसाइक्लिंग संयंत्रों को नियमित कच्चा माल प्राप्त हो रहा है।" },
-          { "label": "सामरिक स्वायत्तता", "detail": "दक्षिण अमेरिका, ऑस्ट्रेलिया और अफ्रीका से विविध स्रोतों द्वारा रक्षा व दूरसंचार हार्डवेयर की एक-देशीय निर्भरता घटती है।" },
-          { "label": "पर्यावरणीय निगरानी", "detail": "संवेदनशील पारिस्थितिकी क्षेत्रों में अन्वेषण बढ़ने के साथ जल-स्तर और अपशिष्ट प्रबंधन के कड़े मानक अनिवार्य बने हुए हैं।" }
+          {
+            "label": "ईवी व बैटरी की कीमतें",
+            "detail": "लिथियम और कैथोड रसायनों की सुरक्षित आपूर्ति से इलेक्ट्रिक दोपहिया और बसों की बैटरी कीमतें अचानक निर्यात प्रतिबंधों से बची रहती हैं।"
+          },
+          {
+            "label": "बिजली ग्रिड विस्तार",
+            "detail": "तांबे व दुर्लभ चुंबकीय तत्वों की उपलब्धता 500 गीगावाट गैर-जीवाश्म ऊर्जा लक्ष्य के लिए ट्रांसफॉर्मर व टरबाइन निर्माण को सहारा देती है।"
+          },
+          {
+            "label": "बैटरी रीसाइक्लिंग स्टार्टअप",
+            "detail": "विस्तारित उत्पादक उत्तरदायित्व (EPR) नियमों से घरेलू रीसाइक्लिंग संयंत्रों को नियमित कच्चा माल प्राप्त हो रहा है।"
+          },
+          {
+            "label": "सामरिक स्वायत्तता",
+            "detail": "दक्षिण अमेरिका, ऑस्ट्रेलिया और अफ्रीका से विविध स्रोतों द्वारा रक्षा व दूरसंचार हार्डवेयर की एक-देशीय निर्भरता घटती है।"
+          },
+          {
+            "label": "पर्यावरणीय निगरानी",
+            "detail": "संवेदनशील पारिस्थितिकी क्षेत्रों में अन्वेषण बढ़ने के साथ जल-स्तर और अपशिष्ट प्रबंधन के कड़े मानक अनिवार्य बने हुए हैं।"
+          }
         ],
         "timeline": [
-          { "date": "जून 2023", "event": "भारत ने 30 महत्वपूर्ण खनिजों की पहली आधिकारिक सूची जारी की और मिनरल सिक्योरिटी पार्टनरशिप (MSP) में शामिल हुआ।" },
-          { "date": "जनवरी 2024", "event": "काबिल (KABIL) ने अर्जेंटीना के कैटामार्का प्रांत में पांच लिथियम ब्लॉकों के अन्वेषण हेतु समझौता किया।" },
-          { "date": "जुलाई 2024", "event": "केंद्रीय बजट में राष्ट्रीय क्रिटिकल मिनरल मिशन तथा 25 खनिजों पर सीमा-शुल्क छूट की घोषणा।" },
-          { "date": "दिसंबर 2026", "event": "घरेलू खनिज नीलामी चरणों और वाणिज्यिक ब्लैक-मास बैटरी रीसाइक्लिंग संयंत्रों से स्थानीय क्षमता में वृद्धि।" }
+          {
+            "date": "जून 2023",
+            "event": "भारत ने 30 महत्वपूर्ण खनिजों की पहली आधिकारिक सूची जारी की और मिनरल सिक्योरिटी पार्टनरशिप (MSP) में शामिल हुआ।"
+          },
+          {
+            "date": "जनवरी 2024",
+            "event": "काबिल (KABIL) ने अर्जेंटीना के कैटामार्का प्रांत में पांच लिथियम ब्लॉकों के अन्वेषण हेतु समझौता किया।"
+          },
+          {
+            "date": "जुलाई 2024",
+            "event": "केंद्रीय बजट में राष्ट्रीय क्रिटिकल मिनरल मिशन तथा 25 खनिजों पर सीमा-शुल्क छूट की घोषणा।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "घरेलू खनिज नीलामी चरणों और वाणिज्यिक ब्लैक-मास बैटरी रीसाइक्लिंग संयंत्रों से स्थानीय क्षमता में वृद्धि।"
+          }
         ],
         "author": "संवाद ग्लोबल विश्व डेस्क",
         "location": "नई दिल्ली / ब्यूनस आयर्स"
@@ -663,7 +1422,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "e104ba92817f3dc5208f7c4a12d93e40a6b7120e4d8c93401f23c9d0815b4609",
-      "tags": ["PM Surya Ghar", "Rooftop Solar", "DISCOMs", "Clean Energy", "Households"],
+      "tags": [
+        "PM Surya Ghar",
+        "Rooftop Solar",
+        "DISCOMs",
+        "Clean Energy",
+        "Households"
+      ],
       "sources": [
         {
           "name": "Ministry of New and Renewable Energy (MNRE) — PM Surya Ghar Portal",
@@ -685,17 +1450,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Middle-Class Households", "detail": "Up to 300 units of monthly offset cuts annual electricity bills sharply over a 25-year panel life once loan EMIs finish." },
-          { "label": "Local Solar Installers", "detail": "Empanelled state vendors and trained rooftop technicians see sustained multi-year demand across tier-2 and tier-3 cities." },
-          { "label": "State DISCOM Finances", "detail": "Daytime distribution losses drop, though utilities increasingly adopt Time-of-Day tariffs to manage evening peak ramps." },
-          { "label": "Domestic Cell Manufacturing", "detail": "Mandatory DCR module norms anchor orders for Indian solar cell makers rather than cheap imported panels." },
-          { "label": "Grid Resilience", "detail": "Distributed rooftop clusters reduce feeder stress during intense summer cooling demand spikes." }
+          {
+            "label": "Middle-Class Households",
+            "detail": "Up to 300 units of monthly offset cuts annual electricity bills sharply over a 25-year panel life once loan EMIs finish."
+          },
+          {
+            "label": "Local Solar Installers",
+            "detail": "Empanelled state vendors and trained rooftop technicians see sustained multi-year demand across tier-2 and tier-3 cities."
+          },
+          {
+            "label": "State DISCOM Finances",
+            "detail": "Daytime distribution losses drop, though utilities increasingly adopt Time-of-Day tariffs to manage evening peak ramps."
+          },
+          {
+            "label": "Domestic Cell Manufacturing",
+            "detail": "Mandatory DCR module norms anchor orders for Indian solar cell makers rather than cheap imported panels."
+          },
+          {
+            "label": "Grid Resilience",
+            "detail": "Distributed rooftop clusters reduce feeder stress during intense summer cooling demand spikes."
+          }
         ],
         "timeline": [
-          { "date": "Feb 2024", "event": "PM Surya Ghar: Muft Bijli Yojana launched with ₹75,021 crore outlay targeting 1 crore households." },
-          { "date": "Late 2024", "event": "National portal streamlines Direct Benefit Transfer (DBT) subsidy release within weeks of net-meter commissioning." },
-          { "date": "2025", "event": "Collateral-free concessional loans integrated across public-sector banks and cooperative lenders." },
-          { "date": "Dec 2026", "event": "Model Solar Village pilots and smart-meter integration expand residential clean power into smaller towns." }
+          {
+            "date": "Feb 2024",
+            "event": "PM Surya Ghar: Muft Bijli Yojana launched with ₹75,021 crore outlay targeting 1 crore households."
+          },
+          {
+            "date": "Late 2024",
+            "event": "National portal streamlines Direct Benefit Transfer (DBT) subsidy release within weeks of net-meter commissioning."
+          },
+          {
+            "date": "2025",
+            "event": "Collateral-free concessional loans integrated across public-sector banks and cooperative lenders."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Model Solar Village pilots and smart-meter integration expand residential clean power into smaller towns."
+          }
         ],
         "author": "Samvad Global National Desk",
         "location": "New Delhi / Jaipur"
@@ -714,17 +1506,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "मध्यमवर्गीय परिवार", "detail": "हर महीने लगभग 300 यूनिट तक की भरपाई से ऋण अवधि समाप्त होने के बाद दशकों तक बिजली खर्च बेहद कम रहता है।" },
-          { "label": "स्थानीय सोलर वेंडर व तकनीशियन", "detail": "टियर-2 और टियर-3 शहरों में पंजीकृत इंस्टॉलर, इलेक्ट्रीशियन और रखरखाव सेवाओं के लिए स्थायी रोजगार पैदा हो रहे हैं।" },
-          { "label": "डिस्कॉम वित्तीय संतुलन", "detail": "दिन की लाइन हानि घटती है, जबकि शाम के पीक लोड प्रबंधन के लिए उपयोगिताएं टाइम-ऑफ-डे टैरिफ अपना रही हैं।" },
-          { "label": "स्वदेशी सोलर विनिर्माण", "detail": "अनिवार्य DCR मानकों से सस्ते आयातित पैनलों के बजाय भारतीय सोलर सेल व वेफर कारखानों को सीधे ऑर्डर मिलते हैं।" },
-          { "label": "ग्रीष्मकालीन ग्रिड सुरक्षा", "detail": "वितरित छत सौर ऊर्जा दोपहर की चरम एयर-कंडीशनिंग मांग के समय स्थानीय फीडरों का दबाव कम करती है।" }
+          {
+            "label": "मध्यमवर्गीय परिवार",
+            "detail": "हर महीने लगभग 300 यूनिट तक की भरपाई से ऋण अवधि समाप्त होने के बाद दशकों तक बिजली खर्च बेहद कम रहता है।"
+          },
+          {
+            "label": "स्थानीय सोलर वेंडर व तकनीशियन",
+            "detail": "टियर-2 और टियर-3 शहरों में पंजीकृत इंस्टॉलर, इलेक्ट्रीशियन और रखरखाव सेवाओं के लिए स्थायी रोजगार पैदा हो रहे हैं।"
+          },
+          {
+            "label": "डिस्कॉम वित्तीय संतुलन",
+            "detail": "दिन की लाइन हानि घटती है, जबकि शाम के पीक लोड प्रबंधन के लिए उपयोगिताएं टाइम-ऑफ-डे टैरिफ अपना रही हैं।"
+          },
+          {
+            "label": "स्वदेशी सोलर विनिर्माण",
+            "detail": "अनिवार्य DCR मानकों से सस्ते आयातित पैनलों के बजाय भारतीय सोलर सेल व वेफर कारखानों को सीधे ऑर्डर मिलते हैं।"
+          },
+          {
+            "label": "ग्रीष्मकालीन ग्रिड सुरक्षा",
+            "detail": "वितरित छत सौर ऊर्जा दोपहर की चरम एयर-कंडीशनिंग मांग के समय स्थानीय फीडरों का दबाव कम करती है।"
+          }
         ],
         "timeline": [
-          { "date": "फरवरी 2024", "event": "1 करोड़ घरों के लक्ष्य के साथ ₹75,021 करोड़ के परिव्यय वाली पीएम सूर्य घर योजना की शुरुआत।" },
-          { "date": "अंत 2024", "event": "राष्ट्रीय पोर्टल पर नेट-मीटर चालू होने के कुछ ही सप्ताह में सीधे बैंक खाते (DBT) में सब्सिडी हस्तांतरण सुगम।" },
-          { "date": "2025", "event": "सार्वजनिक क्षेत्र के बैंकों और सहकारी बैंकों द्वारा बिना गारंटी वाले रियायती सोलर ऋण का विस्तार।" },
-          { "date": "दिसंबर 2026", "event": "मॉडल सोलर विलेज पायलट और स्मार्ट मीटर एकीकरण से छोटे कस्बों में घरेलू स्वच्छ ऊर्जा का प्रसार।" }
+          {
+            "date": "फरवरी 2024",
+            "event": "1 करोड़ घरों के लक्ष्य के साथ ₹75,021 करोड़ के परिव्यय वाली पीएम सूर्य घर योजना की शुरुआत।"
+          },
+          {
+            "date": "अंत 2024",
+            "event": "राष्ट्रीय पोर्टल पर नेट-मीटर चालू होने के कुछ ही सप्ताह में सीधे बैंक खाते (DBT) में सब्सिडी हस्तांतरण सुगम।"
+          },
+          {
+            "date": "2025",
+            "event": "सार्वजनिक क्षेत्र के बैंकों और सहकारी बैंकों द्वारा बिना गारंटी वाले रियायती सोलर ऋण का विस्तार।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "मॉडल सोलर विलेज पायलट और स्मार्ट मीटर एकीकरण से छोटे कस्बों में घरेलू स्वच्छ ऊर्जा का प्रसार।"
+          }
         ],
         "author": "संवाद ग्लोबल राष्ट्रीय डेस्क",
         "location": "नई दिल्ली / जयपुर"
@@ -740,7 +1559,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "c394d1e2b8501746fa9b8e110234dc98b1a74f02d3c6a8e5109bc2d4f78a5710",
-      "tags": ["DPDP Act", "Data Privacy", "Consent Manager", "Cybersecurity", "MeitY"],
+      "tags": [
+        "DPDP Act",
+        "Data Privacy",
+        "Consent Manager",
+        "Cybersecurity",
+        "MeitY"
+      ],
       "sources": [
         {
           "name": "Ministry of Electronics & Information Technology (MeitY) — DPDP Framework",
@@ -762,17 +1587,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Everyday Internet Users", "detail": "Right to plain bilingual privacy notices, data correction, erasure upon withdrawal of consent, and timely data-breach alerts." },
-          { "label": "Parents & Teenagers", "detail": "Age-gating and strict bans on behavioural tracking and targeted ads protect minors on gaming and social platforms." },
-          { "label": "SaaS & Consumer Startups", "detail": "Engineering teams must decouple analytics trackers from core sign-ups and implement automated retention-deletion workflows." },
-          { "label": "Consent Manager Fintechs", "detail": "Opens a new regulated B2C/B2B middleware market for interoperable privacy dashboards." },
-          { "label": "Cross-Border Tech Flows", "detail": "Clear negative-list approach allows global SaaS processing while empowering sectoral regulators on sensitive financial/health data." }
+          {
+            "label": "Everyday Internet Users",
+            "detail": "Right to plain bilingual privacy notices, data correction, erasure upon withdrawal of consent, and timely data-breach alerts."
+          },
+          {
+            "label": "Parents & Teenagers",
+            "detail": "Age-gating and strict bans on behavioural tracking and targeted ads protect minors on gaming and social platforms."
+          },
+          {
+            "label": "SaaS & Consumer Startups",
+            "detail": "Engineering teams must decouple analytics trackers from core sign-ups and implement automated retention-deletion workflows."
+          },
+          {
+            "label": "Consent Manager Fintechs",
+            "detail": "Opens a new regulated B2C/B2B middleware market for interoperable privacy dashboards."
+          },
+          {
+            "label": "Cross-Border Tech Flows",
+            "detail": "Clear negative-list approach allows global SaaS processing while empowering sectoral regulators on sensitive financial/health data."
+          }
         ],
         "timeline": [
-          { "date": "Aug 2023", "event": "Digital Personal Data Protection (DPDP) Act receives Presidential assent after multi-year consultation." },
-          { "date": "Jan 2025", "event": "Draft Digital Personal Data Protection Rules released for public consultation covering consent notices and breach formats." },
-          { "date": "Late 2025", "event": "Consent Manager technical architecture and Data Protection Board operational groundwork finalized." },
-          { "date": "Dec 2026", "event": "Enterprise compliance transitions focus on retention-purge automation, multilingual notices, and verifiable parental checks." }
+          {
+            "date": "Aug 2023",
+            "event": "Digital Personal Data Protection (DPDP) Act receives Presidential assent after multi-year consultation."
+          },
+          {
+            "date": "Jan 2025",
+            "event": "Draft Digital Personal Data Protection Rules released for public consultation covering consent notices and breach formats."
+          },
+          {
+            "date": "Late 2025",
+            "event": "Consent Manager technical architecture and Data Protection Board operational groundwork finalized."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Enterprise compliance transitions focus on retention-purge automation, multilingual notices, and verifiable parental checks."
+          }
         ],
         "author": "Samvad Global Tech Desk",
         "location": "New Delhi / Bengaluru"
@@ -791,17 +1643,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "आम इंटरनेट उपयोगकर्ता", "detail": "हिंदी व क्षेत्रीय भाषाओं में स्पष्ट निजता सूचना, गलत डेटा सुधारने और सहमति वापस लेने पर डेटा मिटाने का कानूनी अधिकार।" },
-          { "label": "माता-पिता व किशोर", "detail": "सत्यापित अभिभावक सहमति और लक्षित विज्ञापन पर रोक से गेमिंग व सोशल मीडिया पर बच्चों की सुरक्षा मजबूत होती है।" },
-          { "label": "स्टार्टअप व ऐप कंपनियां", "detail": "तकनीकी टीमों को साइन-अप से गैर-जरूरी ट्रैकर अलग करने और स्वचालित डेटा-विलोपन प्रणाली लागू करनी पड़ रही है।" },
-          { "label": "सहमति प्रबंधक सेवाएं", "detail": "इंटरऑपरेबल प्राइवेसी डैशबोर्ड उपलब्ध कराने वाले नए भारतीय सॉफ्टवेयर मंचों के लिए एक उभरता हुआ क्षेत्र खुला है।" },
-          { "label": "साइबर जवाबदेही", "detail": "डेटा चोरी छिपाने के बजाय समयबद्ध सूचना और सुरक्षा ऑडिट से कॉर्पोरेट साइबर सुरक्षा मानकों में सुधार हो रहा है।" }
+          {
+            "label": "आम इंटरनेट उपयोगकर्ता",
+            "detail": "हिंदी व क्षेत्रीय भाषाओं में स्पष्ट निजता सूचना, गलत डेटा सुधारने और सहमति वापस लेने पर डेटा मिटाने का कानूनी अधिकार।"
+          },
+          {
+            "label": "माता-पिता व किशोर",
+            "detail": "सत्यापित अभिभावक सहमति और लक्षित विज्ञापन पर रोक से गेमिंग व सोशल मीडिया पर बच्चों की सुरक्षा मजबूत होती है।"
+          },
+          {
+            "label": "स्टार्टअप व ऐप कंपनियां",
+            "detail": "तकनीकी टीमों को साइन-अप से गैर-जरूरी ट्रैकर अलग करने और स्वचालित डेटा-विलोपन प्रणाली लागू करनी पड़ रही है।"
+          },
+          {
+            "label": "सहमति प्रबंधक सेवाएं",
+            "detail": "इंटरऑपरेबल प्राइवेसी डैशबोर्ड उपलब्ध कराने वाले नए भारतीय सॉफ्टवेयर मंचों के लिए एक उभरता हुआ क्षेत्र खुला है।"
+          },
+          {
+            "label": "साइबर जवाबदेही",
+            "detail": "डेटा चोरी छिपाने के बजाय समयबद्ध सूचना और सुरक्षा ऑडिट से कॉर्पोरेट साइबर सुरक्षा मानकों में सुधार हो रहा है।"
+          }
         ],
         "timeline": [
-          { "date": "अगस्त 2023", "event": "व्यापक परामर्श के बाद डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम को राष्ट्रपति की स्वीकृति मिली।" },
-          { "date": "जनवरी 2025", "event": "सहमति सूचना, आयु सत्यापन और डेटा लीक रिपोर्टिंग प्रारूप वाले मसौदा नियम सार्वजनिक किए गए।" },
-          { "date": "अंत 2025", "event": "सहमति प्रबंधक तकनीकी मानकों और भारतीय डेटा संरक्षण बोर्ड के संचालन की रूपरेखा तैयार हुई।" },
-          { "date": "दिसंबर 2026", "event": "कंपनियों द्वारा बहुभाषी सहमति पोर्टल, स्वचालित डेटा-सफाई और अभिभावक सत्यापन प्रणालियों का क्रियान्वयन।" }
+          {
+            "date": "अगस्त 2023",
+            "event": "व्यापक परामर्श के बाद डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम को राष्ट्रपति की स्वीकृति मिली।"
+          },
+          {
+            "date": "जनवरी 2025",
+            "event": "सहमति सूचना, आयु सत्यापन और डेटा लीक रिपोर्टिंग प्रारूप वाले मसौदा नियम सार्वजनिक किए गए।"
+          },
+          {
+            "date": "अंत 2025",
+            "event": "सहमति प्रबंधक तकनीकी मानकों और भारतीय डेटा संरक्षण बोर्ड के संचालन की रूपरेखा तैयार हुई।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "कंपनियों द्वारा बहुभाषी सहमति पोर्टल, स्वचालित डेटा-सफाई और अभिभावक सत्यापन प्रणालियों का क्रियान्वयन।"
+          }
         ],
         "author": "संवाद ग्लोबल तकनीक डेस्क",
         "location": "नई दिल्ली / बेंगलुरु"
@@ -817,7 +1696,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "f82a109e6bc74018293da0c14f850be2d79c11304f8ba9c210e367a42f1c5811",
-      "tags": ["Skill Mobility", "Diaspora", "Visas", "MMPA", "Healthcare Workers"],
+      "tags": [
+        "Skill Mobility",
+        "Diaspora",
+        "Visas",
+        "MMPA",
+        "Healthcare Workers"
+      ],
       "sources": [
         {
           "name": "Ministry of External Affairs — Migration & Mobility Partnerships",
@@ -844,17 +1729,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Nurses & Paramedics", "detail": "Pre-aligned nursing credentials and language training unlock dignified, regulated placements in Europe and Japan without exploitative middlemen." },
-          { "label": "Middle-Class Students", "detail": "Post-study work guarantees and mutual academic recognition improve career predictability for Indian graduates abroad." },
-          { "label": "Protecting Rural Youth", "detail": "Public e-Migrate verification and PDOT centres counter fake visa scams and excessive recruitment commissions." },
-          { "label": "Social Security Retention", "detail": "Bilateral Social Security Agreements prevent double pension taxation and protect long-term savings on return." },
-          { "label": "Remittance Resilience", "detail": "Diversifying diaspora employment beyond cyclical Gulf construction toward healthcare and engineering stabilizes long-term remittance inflows." }
+          {
+            "label": "Nurses & Paramedics",
+            "detail": "Pre-aligned nursing credentials and language training unlock dignified, regulated placements in Europe and Japan without exploitative middlemen."
+          },
+          {
+            "label": "Middle-Class Students",
+            "detail": "Post-study work guarantees and mutual academic recognition improve career predictability for Indian graduates abroad."
+          },
+          {
+            "label": "Protecting Rural Youth",
+            "detail": "Public e-Migrate verification and PDOT centres counter fake visa scams and excessive recruitment commissions."
+          },
+          {
+            "label": "Social Security Retention",
+            "detail": "Bilateral Social Security Agreements prevent double pension taxation and protect long-term savings on return."
+          },
+          {
+            "label": "Remittance Resilience",
+            "detail": "Diversifying diaspora employment beyond cyclical Gulf construction toward healthcare and engineering stabilizes long-term remittance inflows."
+          }
         ],
         "timeline": [
-          { "date": "2021–2022", "event": "India concludes Migration and Mobility Partnerships with the UK, France, and Germany." },
-          { "date": "2023", "event": "Australia–India Mutual Recognition of Qualifications and Mobility Arrangement signed." },
-          { "date": "2024–2025", "event": "NSDC International scales dedicated foreign-language and nursing skill centres across multiple Indian states." },
-          { "date": "Dec 2026", "event": "Expanded state-level e-Migrate screening and European skilled-worker quotas deepen legal mobility tracks." }
+          {
+            "date": "2021–2022",
+            "event": "India concludes Migration and Mobility Partnerships with the UK, France, and Germany."
+          },
+          {
+            "date": "2023",
+            "event": "Australia–India Mutual Recognition of Qualifications and Mobility Arrangement signed."
+          },
+          {
+            "date": "2024–2025",
+            "event": "NSDC International scales dedicated foreign-language and nursing skill centres across multiple Indian states."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Expanded state-level e-Migrate screening and European skilled-worker quotas deepen legal mobility tracks."
+          }
         ],
         "author": "Samvad Global Diaspora & Community Desk",
         "location": "New Delhi / Berlin / Tokyo"
@@ -873,17 +1785,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "नर्स व स्वास्थ्यकर्मी", "detail": "भारत में ही मान्यता प्राप्त भाषा व नर्सिंग तैयारी से यूरोप और जापान में सम्मानजनक, सुरक्षित रोजगार उपलब्ध हो रहा है।" },
-          { "label": "मध्यमवर्गीय छात्र", "detail": "डिग्री मान्यता और पोस्ट-स्टडी वर्क नियमों से विदेश में उच्च शिक्षा के बाद रोजगार की स्पष्टता बढ़ी है।" },
-          { "label": "ग्रामीण युवाओं की सुरक्षा", "detail": "सरकारी ई-माइग्रेट जांच और प्रस्थान-पूर्व प्रशिक्षण केंद्र फर्जी वीजा घोटालों और अवैध कमीशन पर रोक लगाते हैं।" },
-          { "label": "पेंशन व सामाजिक सुरक्षा", "detail": "सामाजिक सुरक्षा समझौतों से प्रवासी पेशेवरों की सेवानिवृत्ति बचत विदेशी प्रणाली में फंसने के बजाय सुरक्षित रहती है।" },
-          { "label": "रेमिटेंस विविधता", "detail": "खाड़ी निर्माण क्षेत्र के अलावा स्वास्थ्य और इंजीनियरिंग जैसे स्थिर क्षेत्रों में रोजगार से भारत आने वाला प्रेषण अधिक मजबूत होता है।" }
+          {
+            "label": "नर्स व स्वास्थ्यकर्मी",
+            "detail": "भारत में ही मान्यता प्राप्त भाषा व नर्सिंग तैयारी से यूरोप और जापान में सम्मानजनक, सुरक्षित रोजगार उपलब्ध हो रहा है।"
+          },
+          {
+            "label": "मध्यमवर्गीय छात्र",
+            "detail": "डिग्री मान्यता और पोस्ट-स्टडी वर्क नियमों से विदेश में उच्च शिक्षा के बाद रोजगार की स्पष्टता बढ़ी है।"
+          },
+          {
+            "label": "ग्रामीण युवाओं की सुरक्षा",
+            "detail": "सरकारी ई-माइग्रेट जांच और प्रस्थान-पूर्व प्रशिक्षण केंद्र फर्जी वीजा घोटालों और अवैध कमीशन पर रोक लगाते हैं।"
+          },
+          {
+            "label": "पेंशन व सामाजिक सुरक्षा",
+            "detail": "सामाजिक सुरक्षा समझौतों से प्रवासी पेशेवरों की सेवानिवृत्ति बचत विदेशी प्रणाली में फंसने के बजाय सुरक्षित रहती है।"
+          },
+          {
+            "label": "रेमिटेंस विविधता",
+            "detail": "खाड़ी निर्माण क्षेत्र के अलावा स्वास्थ्य और इंजीनियरिंग जैसे स्थिर क्षेत्रों में रोजगार से भारत आने वाला प्रेषण अधिक मजबूत होता है।"
+          }
         ],
         "timeline": [
-          { "date": "2021–2022", "event": "भारत ने ब्रिटेन, फ्रांस और जर्मनी के साथ प्रमुख प्रवासन और गतिशीलता साझेदारी समझौतों पर हस्ताक्षर किए।" },
-          { "date": "2023", "event": "भारत और ऑस्ट्रेलिया के बीच योग्यता की पारस्परिक मान्यता तथा गतिशीलता व्यवस्था लागू।" },
-          { "date": "2024–2025", "event": "एनएसडीसी इंटरनेशनल द्वारा विभिन्न राज्यों में विदेशी भाषा व नर्सिंग कौशल केंद्रों का विस्तार।" },
-          { "date": "दिसंबर 2026", "event": "जिला-स्तरीय ई-माइग्रेट सत्यापन और यूरोपीय कुशल-कामगार कोटा से सुरक्षित प्रवासन मार्ग और सशक्त।" }
+          {
+            "date": "2021–2022",
+            "event": "भारत ने ब्रिटेन, फ्रांस और जर्मनी के साथ प्रमुख प्रवासन और गतिशीलता साझेदारी समझौतों पर हस्ताक्षर किए।"
+          },
+          {
+            "date": "2023",
+            "event": "भारत और ऑस्ट्रेलिया के बीच योग्यता की पारस्परिक मान्यता तथा गतिशीलता व्यवस्था लागू।"
+          },
+          {
+            "date": "2024–2025",
+            "event": "एनएसडीसी इंटरनेशनल द्वारा विभिन्न राज्यों में विदेशी भाषा व नर्सिंग कौशल केंद्रों का विस्तार।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "जिला-स्तरीय ई-माइग्रेट सत्यापन और यूरोपीय कुशल-कामगार कोटा से सुरक्षित प्रवासन मार्ग और सशक्त।"
+          }
         ],
         "author": "संवाद ग्लोबल प्रवासी एवं समुदाय डेस्क",
         "location": "नई दिल्ली / बर्लिन / टोक्यो"
@@ -899,7 +1838,13 @@
       "trending": false,
       "origin": "editorial-curated",
       "sourceHash": "a903bc4e12d84f019257a4c6e3b981f02a5d6c71b84e2390f51a6b73c9d05912",
-      "tags": ["Urban Governance", "Heat Action Plans", "Municipal Bonds", "Climate Adaptation", "AMRUT"],
+      "tags": [
+        "Urban Governance",
+        "Heat Action Plans",
+        "Municipal Bonds",
+        "Climate Adaptation",
+        "AMRUT"
+      ],
       "sources": [
         {
           "name": "National Disaster Management Authority (NDMA) — Heatwave Guidelines",
@@ -926,17 +1871,44 @@
         ],
         "impactTitle": "Impact on Citizens, India & Markets",
         "impactPoints": [
-          { "label": "Outdoor & Gig Workers", "detail": "Mandatory midday rest advisories, shaded street shelters, and drinking-water points lower heat-stroke risk for construction and delivery staff." },
-          { "label": "Low-Income Households", "detail": "Cool-roof reflective coatings reduce indoor night-time heat stress and lower cooling electricity costs in dense urban wards." },
-          { "label": "Municipal Bond Investors", "detail": "SEBI-regulated green municipal bonds offer retail and institutional savers transparent, escrow-backed civic infrastructure yields." },
-          { "label": "Urban Water & Power", "detail": "Urban lakes, sponge parks, and treated-water reuse stabilize summer water supply and prevent afternoon transformer burnouts." },
-          { "label": "State Fiscal Reform", "detail": "Pursuing bond ratings pushes city corporations toward transparent property-tax digitization and audited balance sheets." }
+          {
+            "label": "Outdoor & Gig Workers",
+            "detail": "Mandatory midday rest advisories, shaded street shelters, and drinking-water points lower heat-stroke risk for construction and delivery staff."
+          },
+          {
+            "label": "Low-Income Households",
+            "detail": "Cool-roof reflective coatings reduce indoor night-time heat stress and lower cooling electricity costs in dense urban wards."
+          },
+          {
+            "label": "Municipal Bond Investors",
+            "detail": "SEBI-regulated green municipal bonds offer retail and institutional savers transparent, escrow-backed civic infrastructure yields."
+          },
+          {
+            "label": "Urban Water & Power",
+            "detail": "Urban lakes, sponge parks, and treated-water reuse stabilize summer water supply and prevent afternoon transformer burnouts."
+          },
+          {
+            "label": "State Fiscal Reform",
+            "detail": "Pursuing bond ratings pushes city corporations toward transparent property-tax digitization and audited balance sheets."
+          }
         ],
         "timeline": [
-          { "date": "2013", "event": "Ahmedabad launches South Asia's first comprehensive city-level Heat Action Plan." },
-          { "date": "2017–2020", "event": "SEBI modernizes Municipal Debt Securities framework, enabling Pune, Hyderabad, and Indore bond issuances." },
-          { "date": "2023–2025", "event": "Indore and Vadodara issue dedicated green municipal bonds financing solar, water, and cooling infrastructure." },
-          { "date": "Dec 2026", "event": "NDMA and MoHUA link updated Heat Action Plans with urban cooling bye-laws and AMRUT municipal resilience grants." }
+          {
+            "date": "2013",
+            "event": "Ahmedabad launches South Asia's first comprehensive city-level Heat Action Plan."
+          },
+          {
+            "date": "2017–2020",
+            "event": "SEBI modernizes Municipal Debt Securities framework, enabling Pune, Hyderabad, and Indore bond issuances."
+          },
+          {
+            "date": "2023–2025",
+            "event": "Indore and Vadodara issue dedicated green municipal bonds financing solar, water, and cooling infrastructure."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "NDMA and MoHUA link updated Heat Action Plans with urban cooling bye-laws and AMRUT municipal resilience grants."
+          }
         ],
         "author": "Samvad Global National Desk",
         "location": "Ahmedabad / Indore / New Delhi"
@@ -955,17 +1927,44 @@
         ],
         "impactTitle": "नागरिकों, भारत और बाज़ार पर प्रभाव",
         "impactPoints": [
-          { "label": "श्रमिक व गिग कामगार", "detail": "दोपहर में अनिवार्य विश्राम सलाह, छायादार प्रतीक्षालय और शीतल पेयजल केंद्र निर्माण व डिलीवरी कर्मियों की रक्षा करते हैं।" },
-          { "label": "कम आय वाले परिवार", "detail": "कूल-रूफ कोटिंग से घनी बस्तियों में रात की उमस घटती है और पंखे-कूलर का बिजली खर्च कम होता है।" },
-          { "label": "खुदरा व संस्थागत निवेशक", "detail": "सेबी-विनियमित हरित म्यूनिसिपल बॉन्ड पारदर्शी एस्क्रो सुरक्षा के साथ स्थिर शहरी बुनियादी ढांचा प्रतिफल देते हैं।" },
-          { "label": "शहरी जल व बिजली ग्रिड", "detail": "तालाबों के पुनरुद्धार, स्पंज पार्क और जल-पुनर्चक्रण से गर्मियों का जल संकट और ट्रांसफॉर्मर जलने की घटनाएं घटती हैं।" },
-          { "label": "नगर निगम सुधार", "detail": "बॉन्ड रेटिंग प्राप्त करने की प्रक्रिया से संपत्ति कर के डिजिटलीकरण और पारदर्शी लेखा-जोखा को बढ़ावा मिलता है।" }
+          {
+            "label": "श्रमिक व गिग कामगार",
+            "detail": "दोपहर में अनिवार्य विश्राम सलाह, छायादार प्रतीक्षालय और शीतल पेयजल केंद्र निर्माण व डिलीवरी कर्मियों की रक्षा करते हैं।"
+          },
+          {
+            "label": "कम आय वाले परिवार",
+            "detail": "कूल-रूफ कोटिंग से घनी बस्तियों में रात की उमस घटती है और पंखे-कूलर का बिजली खर्च कम होता है।"
+          },
+          {
+            "label": "खुदरा व संस्थागत निवेशक",
+            "detail": "सेबी-विनियमित हरित म्यूनिसिपल बॉन्ड पारदर्शी एस्क्रो सुरक्षा के साथ स्थिर शहरी बुनियादी ढांचा प्रतिफल देते हैं।"
+          },
+          {
+            "label": "शहरी जल व बिजली ग्रिड",
+            "detail": "तालाबों के पुनरुद्धार, स्पंज पार्क और जल-पुनर्चक्रण से गर्मियों का जल संकट और ट्रांसफॉर्मर जलने की घटनाएं घटती हैं।"
+          },
+          {
+            "label": "नगर निगम सुधार",
+            "detail": "बॉन्ड रेटिंग प्राप्त करने की प्रक्रिया से संपत्ति कर के डिजिटलीकरण और पारदर्शी लेखा-जोखा को बढ़ावा मिलता है।"
+          }
         ],
         "timeline": [
-          { "date": "2013", "event": "अहमदाबाद ने दक्षिण एशिया का पहला व्यापक शहर-स्तरीय हीट एक्शन प्लान जारी किया।" },
-          { "date": "2017–2020", "event": "सेबी ने म्यूनिसिपल ऋण प्रतिभूति नियमों को आधुनिक बनाया, जिससे पुणे, हैदराबाद और इंदौर के बॉन्ड जारी हुए।" },
-          { "date": "2023–2025", "event": "इंदौर और वडोदरा ने सौर ऊर्जा, जल प्रबंधन व शहरी शीतलन हेतु समर्पित हरित म्यूनिसिपल बॉन्ड जारी किए।" },
-          { "date": "दिसंबर 2026", "event": "एनडीएमए व शहरी कार्य मंत्रालय ने अद्यतन हीट एक्शन प्लान को कूल-रूफ नियमों व अमृत अनुदानों से जोड़ा।" }
+          {
+            "date": "2013",
+            "event": "अहमदाबाद ने दक्षिण एशिया का पहला व्यापक शहर-स्तरीय हीट एक्शन प्लान जारी किया।"
+          },
+          {
+            "date": "2017–2020",
+            "event": "सेबी ने म्यूनिसिपल ऋण प्रतिभूति नियमों को आधुनिक बनाया, जिससे पुणे, हैदराबाद और इंदौर के बॉन्ड जारी हुए।"
+          },
+          {
+            "date": "2023–2025",
+            "event": "इंदौर और वडोदरा ने सौर ऊर्जा, जल प्रबंधन व शहरी शीतलन हेतु समर्पित हरित म्यूनिसिपल बॉन्ड जारी किए।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "एनडीएमए व शहरी कार्य मंत्रालय ने अद्यतन हीट एक्शन प्लान को कूल-रूफ नियमों व अमृत अनुदानों से जोड़ा।"
+          }
         ],
         "author": "संवाद ग्लोबल राष्ट्रीय डेस्क",
         "location": "अहमदाबाद / इंदौर / नई दिल्ली"

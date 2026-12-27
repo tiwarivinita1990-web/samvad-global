@@ -1,4 +1,335 @@
 {
-  "updatedAt": "2026-12-27T07:00:00+05:30",
-  "items": []
+  "updatedAt": "2026-12-28T01:25:51+05:30",
+  "items": [
+    {
+      "sourceHash": "77a5599eca77ca9d2ae45619d9f0f2f9e958725888d6b11beb0a00ab137d6b4b",
+      "feedId": "rbi-bulletins",
+      "feedName": "Reserve Bank of India (RBI) Press Releases",
+      "category": "economy",
+      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
+      "pubDate": "Fri, 25 Dec 2026 17:00:00",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "63b2ca25d5cd43c179c25cd567d6ba8c28a76e26b0dc024df555d65ef4fad89b",
+      "feedId": "rbi-bulletins",
+      "feedName": "Reserve Bank of India (RBI) Press Releases",
+      "category": "economy",
+      "title": "Auction of State Government Securities",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "pubDate": "Thu, 24 Dec 2026 18:45:00",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "1c9287fbd06806508225f5fb84a06b44d3007d526a905e714958cff3ba8a61d8",
+      "feedId": "rbi-bulletins",
+      "feedName": "Reserve Bank of India (RBI) Press Releases",
+      "category": "economy",
+      "title": "RBI Bulletin – December 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "pubDate": "Thu, 24 Dec 2026 18:20:00",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "b77f4ecfa1bb9edf5b9ae0ff49b1c52ec822d99871283b0a1968ddadd3f8ee77",
+      "feedId": "rbi-bulletins",
+      "feedName": "Reserve Bank of India (RBI) Press Releases",
+      "category": "economy",
+      "title": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "pubDate": "Thu, 24 Dec 2026 17:15:00",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "f4d268f45c2e439dd2eb38b93fd87126809509c995788a989a5de1ee1ad23e3d",
+      "feedId": "rbi-bulletins",
+      "feedName": "Reserve Bank of India (RBI) Press Releases",
+      "category": "economy",
+      "title": "Reserve Money and Money Supply for the fortnight ended on December 15, 2026",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+      "pubDate": "Thu, 24 Dec 2026 17:05:00",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "8273ce3686246b5ec4bdc53aeb193c04dedf60d08fd2015b100222973af0eb22",
+      "feedId": "rbi-bulletins",
+      "feedName": "Reserve Bank of India (RBI) Press Releases",
+      "category": "economy",
+      "title": "Scheme for writing books originally in Hindi on Economics/Banking/Financial subjects - Year 2025-26 - Declaration of Result",
+      "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+      "pubDate": "Thu, 24 Dec 2026 16:25:00",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "f876e7dc6f802882c24bfea65275ac1d12b6c705f780a5639892475bf155fd61",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "9c5b2f120cab4d41448608f8c17b81cc409877711dd429f64e62fba9c4513f3a",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 08:33:11 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "1db3ea2ae8f1175f8cc5900a310f8eb14ff4d26ebafc186569c7801977be2262",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 13:34:38 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "58ec9e97dfdaef745111500974a681685be5d748aeb762afb835005942b8c195",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 18:18:37 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "87750593d2d4acd32732262276b57e56b5d77c5d8d99dcab36f97185a16754aa",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 15:37:15 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "980b15f77ca4a0f96bd307a7e91cc46c014d29f5b3e4d58a9f5b45ec4583a780",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 09:13:58 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "867bf7d45446c2aa441c98373900ec90dc247c631503d55a18251e4366cf3715",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "India's FTA outreach begins January 5: How exporters in Tamil Nadu, UP and Punjab can benefit",
+      "link": "https://www.livemint.com/economy/indias-fta-outreach-begins-january-5-how-exporters-in-tamil-nadu-up-and-punjab-can-benefit-11798387078052.html",
+      "pubDate": "Sun, 27 Dec 2026 22:53:10 +0530",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "47023fb3e3c517ee3081bdc25eb14689f4a5f2930695dc5559b56759b4ebd765",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "Budget Expectation 2027: CII seeks faster tax dispute resolution and simpler TDS rates",
+      "link": "https://www.livemint.com/economy/budget-expectation-2027-cii-seeks-faster-tax-dispute-resolution-and-simpler-tds-rates-11798385238307.html",
+      "pubDate": "Sun, 27 Dec 2026 21:07:34 +0530",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "c53613268a3275e5d20db7803cbfb7228731bb5b20be6f0e7cbd78ca12fde6fc",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "Fiscal data, auto sales, factory output: week-ahead numbers to track",
+      "link": "https://www.livemint.com/economy/india-economic-data-gst-auto-sales-fiscal-deficit-11798355645383.html",
+      "pubDate": "Sun, 27 Dec 2026 14:01:46 +0530",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "7a5b8359f34afdab2161c83dd7c44ec0b68b3829f72c00ec07ba5bb409f1dbc7",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "How Aadhaar, UPI and digital platforms are helping Indian businesses cut costs and serve customers faster",
+      "link": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
+      "pubDate": "Sat, 26 Dec 2026 20:46:39 +0530",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "93f80fdc6904cfb82251cc7899da9e3a12f2d79a9cb3f929b84256e2d37ce571",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "Govt policy, push by India's drone makers can't break chokehold of Chinese components",
+      "link": "https://www.livemint.com/economy/govt-policy-push-by-indias-drone-makers-cant-break-chokehold-of-chinese-components-11798182272503.html",
+      "pubDate": "Sat, 26 Dec 2026 05:50:19 +0530",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "05bb21129eed9c94e486b49ddb3b1b16ea6ec86484ca9ced84b3fcd1a93b8571",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "India will become world's 3rd-largest economy by 2028, $5 trillion by 2027: NSA Ajit Doval at Jamia convocation",
+      "link": "https://www.livemint.com/economy/india-will-become-worlds-3rd-largest-economy-by-2028-5-trillion-by-2027-nsa-ajit-doval-at-jamia-convocation-11798214237600.html",
+      "pubDate": "Fri, 25 Dec 2026 21:47:32 +0530",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "d66e32d498d69e8cadee3e0fa1237b329fb7a12799973d44363ec5dd33359fdd",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaS1FZ2dCRVktYXctRTZ5VF9QNDJpMjJsdVpubDZZQ2tYUGFxdVFhTXZhS2NfUHhFcjg0OGlfUUsyY0VZR3pTT3RUNDVVWGRXYmxXeTczTEFxcWF5aEI3djJWQkdTMVc5Vk5lbm1Gb2pfLU5zRFhuNjBhb1BWeENzZHR6NTg2dThLTU5SLU5fTGpYdzNjSXh2Q25oUVF4ZU1SbkxYQzY3WTlISDlYa3d1NlRkT03SAboBQVVfeXFMT3lCUUprNWtMXzN5OThyZFUzdzBpbEhOTHVTZW1EWVlOR2tyM2VQd0QzVVBRcHVtNHNTS2VwQTVwMGR3ZmJGa3Y4OWE2Q3V4amhoNXpFem1JYWR2RE43djFhNjlXWlV5RGhvbUFSLWdNbXlLS2x4TXd4ek55eWIxOVc5Wno4ZTNMQll2X3J0aEF1NmRMcFI1TFZXMHgySUFqaWF3Y1pZSWdtXzNJNDZvYXp3V3pnMzZsNVl3",
+      "pubDate": "Sun, 27 Dec 2026 07:31:48 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "cd1d8444d4211ea48a2ad01c319f0bc2cfab0680d925d27152cb7000d5a5ee94",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Lok Sabha to take up tribal rights debate on December 28; BJP issues three-line whip - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYV9WMUlJOVJOVWllZDl4c0lxWnlLOHJMT0pFZEk3M2lRSEFReUJBY3VsOWViZVZSMzNoQlpiTm5JOEwxd3BOaE5QWUVPT3RGVG9DRGRsdjI0ajNZYzJNNnJQVXI1SXo3YzBUT1hacE0yWElMOTJCVG1ySUxzRHRTZWJKMUl0blNaN2hjVmpRT041QW1CLWJXeFJDVi1fdG9zT3pFeXM3d1YxS25aYnMyc1JtUnNCRjZjaWfSAcABQVVfeXFMTnYxRTQtcV9YQTZXQWIwbnlvZXhIOGVHMUVPbTNkWWI5SUwzVmVKUGFueEd6SVhwVGZwekJXSFJBLWwzUDlMdzE5ZjUxMDVaeUU0c0ZlMXhOVklMaGxEU3pHT1lDQkZUeHdNOWpDUjQyaTVjNkRIX1pJRVllVGFhR3RLZEpYVVZTWmhRUDJhUFFEdkZlYmJRQ3dCUWhQZ1RXQ0wzQUtnT3dCcXU5OGNGYlF2R0NzRmE5UHg4cjkwQk1a",
+      "pubDate": "Sun, 27 Dec 2026 14:28:53 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "7744ccde018ee7808285e369787b243b038276dfe1066fbedb49d32da93b088a",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Indian farmers, artisans to gain wider access to global markets through recent trade pacts: PM on Mann Ki Baat - News On AIR",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFBvaFV4eWdjQjR0d2Q1WGl6V0ZXZzl5SjZ6RVZqeTBlb2U3T2g1R0VVcnBWZDdkdHZ5b0JBQ0d3ZDB4R3RkTWdlZGt1b05nVVRqVl9uQlg1WjVEeGJWZ1RlS1ZzRl9pbmswVG96V3NrcWlYQXhvdlo1MUhQakNuQllWTDBnTXAxcjI0",
+      "pubDate": "Sun, 27 Dec 2026 06:08:26 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "2f8725ba75cbc620daba721a1ae2e7088bc7003e44d03ee5a1c9cff733904a96",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Kashmir: Srinagar sees heaviest snowfall in decades - DW.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPckJybjZsZ1Zxc0h2aTh4TnBOV01fRGk4T2VxRkdCS0tEUlAxVjE2M3hLRlZfSWQzeTc4WmNJTjU4SnFjN3FXS2hEUXZrcUswVUxvdWx2N1JTeXBUOW1ubE5JbHktWUxaUjZBYy1mdXg4X2FvR2dKeTlBejZ0aTExOEw1UUJIQklUVXMw0gGLAUFVX3lxTFBtQ1hBNEM1LUpsNkVNblFpNm5ac2NxRjl0Y0t4Z0pueWNENExOdkE1clJ5c3Jyc2ZFekdRWnd1V0RMQVVEaDZvMkFERTYza2NRODVqUUdNbXcyNlk4N29qY1ZCWE9LRUNheHE2ckhqUEFpeTdGQlVuZEdmUl9KZVk2U3dja3FseWx4Rjg",
+      "pubDate": "Sun, 27 Dec 2026 13:38:18 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "6920c91aac511e657e78fc8c5f89aa47e8723f082dddca26e05136967fd44182",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Meerut youth enters his car to charge phone in Kashmir. Dies as snow buries vehicle - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPckY2QVByMmhnQ21UOHZSV2t4QWU5WHNJMWNOQWVtaGNXT3kwYnFpcnlETVZoendxZmtKQWJfVjU2cG1MckVkeFpwQndGazNJaTM2R3ZPRFd2Z2NZTUNpSU53SnFFQjVxT1NvRldfSkZZeThtamRNdWRlZnZYSFFfSlhXalZiZVFQTVlzOWE1aWVqeTJTYWfSAZwBQVVfeXFMTWtONTJ5TW8tT2F1OEJoOWpqd1F6Ul9IWTA0bDl1TU90SVM2eThrMDBlYjg2R1h5dDJWYlNFcUQxY0V5MkZFSkRlZGd2cVVzNFpBV0UzMlhuaXJZM2xnT3JXWWZOWTRFd19ndHQxN2hnTzZ3aldON3pja3V6clo1MDVDQmctb1hfLWNLTzMzSDlmVm9Dc1loX1BzOVUt",
+      "pubDate": "Sun, 27 Dec 2026 15:00:10 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "8f1c2964c897fe33916253e75577d3e9905e892b9946ba878a2de6a76d0ba4ea",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Attacks, Arson, Blockades: Violence In Bangladesh Ahead Of Sheikh Hasina's Homecoming - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3BwOWs2LWNsRV9xbGlPclFvX1VGM3VSYnFMUExIOVk0MWZDSVgtVjFxVnFrQnBXSDRmSVNsZU10TjBFSGxKQXplTUlvV0pocUNCQTg4V2RPODhGOXpIMHd6OWJvU3JFSThBeUJ3QzU0am5waWRBYVI0dVBSNWhLdGNhckFRSi1xQWFOeEdONGJBRGF4ZnlKT1R0VlhIZ3dtMzhoSERHc2JfQ2JFOE5TdUoxblA3UnRyM0VRMlJR0gHGAUFVX3lxTFBVWWhvNGZ4dll6VUhsVnp3NVd0SDBGMFpyc0F6ME9hYTVEeHVBbW55RGZXMzNORzZHUlpYcjI5VmJrOHBxbkdxcDI1ZXdMb1VpeS1Kb2lFeDJZQkxxU3YxODkzTzNtQVdEcFJFY0lJX1JOOWJXOFgtZGpnYXA0eXdZb1pLVS1tYXFMZEU0WWpiMWVEdi1Ca2JNWlI2elA1QnFNWHZGY0hzVS1zaFVmMF92ODE5WDhzVVIwMFMyczhDTElrdXRldw",
+      "pubDate": "Sat, 26 Dec 2026 14:02:42 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "cc930107afa9933147669d0fd121b25bd3ccb7073f10cb0d5695916511e61b04",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "शेख हसीना की एंट्री रोकने के लिए 'ऑल आउट एक्शन' का आदेश, गोपालगंज में जमा हुए हजारों समर्थक - India TV Hindi",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN3NfcGQ3V3JfQXF3VnVTbkw4Rjl5OGIxYjhZc0dGdWZMYm5JSjlheThBQmxsRlJubnN1VzZTT2hlMWRIckl2dUxNcFlnS3pGdjVoVnNBenQ2V0k1QXk2SGtnNHp4dk5EdDFhV0dEOFpoQ3FpZmxRczBOcGRLLTB0Vk9RdUptOEVGMG54cENXMlUxRG5QbFdFQkV0Q1pRT1BMVkxpa0JVYzEzZHlZb2RRYkMyOGVLeGthbVVfaktEbkVQdnNybVVGRA",
+      "pubDate": "Sun, 27 Dec 2026 04:45:42 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "ddf3abbc1c230cc87816cb13ce06aec7559b931d367c20ff201c2d0d30737729",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "सोनमर्ग में हिमस्खलन से तबाही... बर्फ में दबा होटल, सुरंग बनाकर निकाले जा रहे पर्यटक - AajTak",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMnJWZUxBOUtDUzFyVU9YVnl6bUIyUldWV0wza2FpbTN1XzYxN1FsQ01LdnJVbU9xOWJSM0NVZEpPWUZlQjJ0eUNtVVFPXzIyVm5zR05lNkZSWUxkSXhQQWxaNlc0TEE1NkRjUFpCWHk2YWxEMmlWdlpma2N2ZW5SUU4wY05pU09mNWRTODY0dUNPMkhkbHpzbFZlMXR1YlpGVXVTTVVvWkVuUmhzVjdPU3h2LTFrdWlTN3QtdjhDNjRqaklzb2RBWVFjaVo5Q0VSRlFtb241a9IB3AFBVV95cUxNWkhGd3I2SXlvMWpCMmpZN0txTXRDM0tDeG5USlZaZUktekpXVW9DUGNfdFI4aGZhZFJhNHBWWXVmVzV0Tk9DSTE3UTB6NGFFSlBsbU42bmg4NTMyUVlVQTcwNmNXTWg1OHdKM2hWdXFSb1BVTGxVTFExTHlnWFlzaG11MUI5TkZKTkFraDZZOHRsV2xUT21YU2NzRmtVSE5HTDYzMjctTzJnLV9kSGN1Q1RicHdLWGdSTGcyQ2lTaVU5X0NmV0VVTmhPalpzanROOFVFVzJCVEJqQlE0",
+      "pubDate": "Sun, 27 Dec 2026 17:29:03 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "00a9e44892125da54cd18bb1f6e4811edc73563b80e6cc39017a6a0ede3445a0",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "गोवा विधानसभा चुनाव के लिए कांग्रेस ने गठबंधन का किया ऐलान, GFP और RGP के साथ मिलाया हाथ - India TV Hindi",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdFFsOWtnTjNrNGlVbDVrM2pvSDFVd3VnRl93RFBBblFoeXdBZHdtSEI3eE9naTdLcDFzdFk1bktOaUlkRXVzVkhvRFZLT0VhOXJiZFdQaFBIU2d5SHdxT3FKY0NuMzhMekl1MFRPSlM4NHAwZ2lyYnJhMXB4UlJlcGFVR3lnU1U1V2YtaDc3Vms4ZVVJNjVKUHMwUk00bzRET2VDbTFtZnQzYWM5ZEdEbGl6VGZIZ3liLWxDb3pQNTJ3bXltdkFMclUtSnZvZjRrVnQ4c3hmUy1ueHl3RHNsOVpzTTRKeDhyUjhtdlFhQnVDb0JXZUt4MEJqdlhRTS1PazRWSw",
+      "pubDate": "Sun, 27 Dec 2026 15:58:39 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "8c2cb5778a2b4fe0ed00078a3d56c4cdc70a3048f58d8464fb8b39553e6b87a7",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "यूपी चुनाव 2027: मतदाता सूची के मुद्दे पर फिर आक्रामक दिखे अखिलेश यादव, बोले- आग से न खेले चुनाव आयोग - Amar Ujala",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUnlZWlB1eVhNZ21hd3JFSV9jRUdjYjdTRXVrZVNrUHMzZ3dPU29udTlIWGtSUTZMMmNXQWtSMkF4M29jbjVnenJZZ0Yzbll5VUxETEItVTNvRFBPS09pMUZiVGpZZXR4MzJZV2hrc3RCYllsZDJ6YVc2dUFiT2R4NmduM3Z1el9yQ2p3VllFS0wyM1hnYmtqblBZU2dSQmJSXzNHYkVnZHc4aWtENGlualh3MGFSeHF3bHdISFBobkI0cGRtNXJRV2F1OTk1TlpuYktxY215UXI2TXc",
+      "pubDate": "Sun, 27 Dec 2026 08:40:00 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "02c58e6bb29f5a29d612253322959f20e7acb29bd389e1e442eced9234f5ac66",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "'सीएम कमल योजना' के पैसे को लेकर बड़ा अपडेट, जानिए किसे कल और किसे 5 दिन बाद मिलेगी किस्त - India TV Hindi",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQnZRVHNLZy12ak5fOVBNdWEzMFA1OF9vcjdSbUhKZkMzdjk5cWgyR2hYdTZjNllXQjlualhSTXlEQlNncm0zUUplVUVvYWh2QkRUcnRkeFVDbkctSnkxQ2wxcUdxcUFJakpzZVNmZzJHTWdvVmY4ZTQzMU9qRWhWX0dXdkxoM0diY1czMlRET1hoNlpzT1ljSThVOFVuTWZYSDYxNVhrQm40UktETS1CZlVqN2VxOHdWZDlWcm1Xckg2ZFBpSllKSGFraTBlN3hfNVg5MkhxWkRLQW9HQmlpT2FB",
+      "pubDate": "Sun, 27 Dec 2026 16:20:02 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "9008ba59cad1e710955a8d0e25609918504f5eb46ebb06ae2ec25236677f19bb",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "फ्री में कैसे देखें भारत बनाम श्रीलंका तीसरा टी20 मैच, किस चैनल पर होगा लाइव टेलीकास्ट - India TV Hindi",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPc2t4c2dSR3hBNmVOZ2FyZzFJRGp3dVBIdU5pWUpPRVlfVHoxUUc2SElEUGdseFlrMzc0dWFxYklOZDl1ZFFpX1Y0Q3Rjak5JWnVEOHBQVWpudWFCcExYMXI2aTNTX3hiLTBVb1YyOTdibUNJUFRFNlF4Y2NPQjhRRXdRQUtZbkVfZndnQ3RUb3pZaE9wRUl5Ynd1SThGT05RTXV4SXQwN0c4Qlp6QWdsem53SnlVOXVkU3JJOThncldRU0VHQk9abzRKOWlaMzFCTldOdGdJVlltYWZ3X1p0R2FyT251VWN2N3J2TkU3ZnBKTEZOclpWbXQ4WVZiZUJsSjBz",
+      "pubDate": "Sun, 27 Dec 2026 08:56:10 GMT",
+      "ingestedAt": "2026-12-28T01:25:51+05:30",
+      "status": "staged-for-editorial-enrichment"
+    }
+  ]
 }
