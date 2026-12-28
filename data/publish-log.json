@@ -1,7 +1,22 @@
 {
-  "lastRunAt": "2026-12-28T07:54:22+05:30",
-  "totalPublished": 20,
+  "lastRunAt": "2026-12-28T19:57:58+05:30",
+  "totalPublished": 22,
   "runs": [
+    {
+      "runId": "run-2026-12-28T14-27-58-808Z",
+      "timestamp": "2026-12-28T19:57:58+05:30",
+      "mode": "rss-and-backlog-drip",
+      "publishedCount": 2,
+      "publishedSlugs": [
+        "electric-two-wheelers-lfp-battery-fast-charging-india-2026",
+        "gnss-satellite-highway-tolling-fastag-transition-india"
+      ],
+      "rssFeedsChecked": 12,
+      "rssFeedsReachable": 11,
+      "rssCandidatesIngested": 60,
+      "skippedDuplicates": 0,
+      "notes": "Promoted 2 bilingual deep-explainer(s) under strict 2-post anti-spam drip cap."
+    },
     {
       "runId": "run-2026-12-28T02-24-22-728Z",
       "timestamp": "2026-12-28T07:54:22+05:30",

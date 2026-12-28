@@ -1,7 +1,257 @@
 {
   "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-28T04:42:02.090Z",
+  "updatedAt": "2026-12-28T19:57:58+05:30",
   "articles": [
+    {
+      "id": "sg-2026-021",
+      "slug": "electric-two-wheelers-lfp-battery-fast-charging-india-2026",
+      "category": "auto",
+      "publishedAt": "2026-12-28T19:57:58+05:30",
+      "updatedAt": "2026-12-28T19:57:58+05:30",
+      "featured": false,
+      "trending": true,
+      "origin": "backlog-auto-trending",
+      "sourceHash": "e34eecb924ffe4a82e6084c215ecb9b6ad2842750a906d16a9ac6b292afc2850",
+      "tags": [
+        "Electric Scooter",
+        "Two-Wheelers",
+        "LFP Battery",
+        "Gig Mobility",
+        "Auto"
+      ],
+      "sources": [
+        {
+          "name": "Society of Manufacturers of Electric Vehicles / Vahan Dashboard",
+          "url": "https://vahan.parivahan.gov.in/",
+          "type": "Registration Registry"
+        }
+      ],
+      "en": {
+        "title": "Electric Two-Wheelers in 2026–27: LFP Safety, Fixed vs Swappable Packs & Gig Rider Economics",
+        "subtitle": "Tier-2 family commuters and delivery fleets increasingly prefer fire-resistant LFP battery packs and 15-minute boost charging.",
+        "kicker": "Auto & Two-Wheeler Desk",
+        "summary": "Why fixed high-cycle LFP packs are replacing early NMC scooters in India and how to calculate EMI vs petrol savings.",
+        "leadParagraph": "Electric two-wheelers remain India's fastest-electrifying vehicle segment, driven equally by college commuters and urban delivery riders.",
+        "bodyParagraphs": [
+          "As early reliability concerns around software freezes and thermal incidents forced regulatory AIS-156 Phase 2 battery safety rules, manufacturers upgraded enclosures, Battery Management Systems (BMS), and thermal fuses.",
+          "For riders covering 45–60 km daily, monthly electricity + EMI outlay beats fuel expenses cleanly once warranty coverage spans at least 5 years or 60,000 km."
+        ],
+        "impactTitle": "Impact on Commuters, Riders & Auto Ecosystem",
+        "impactPoints": [
+          {
+            "label": "AIS-156 Thermal Safety",
+            "detail": "Mandatory cell-level sensors and fire-retardant casings improve summer reliability."
+          },
+          {
+            "label": "Delivering 65% Fuel Savings",
+            "detail": "High-utilization delivery riders save ₹3,500–₹4,800 monthly versus 110cc petrol scooters."
+          },
+          {
+            "label": "Unified Charging Plugs",
+            "detail": "Standardized AC/DC connector hubs ease multi-brand public scooter top-ups."
+          },
+          {
+            "label": "Service Network Readiness",
+            "detail": "Spare-part availability and BMS firmware updates separate leaders from fly-by-night importers."
+          },
+          {
+            "label": "Tier-2 Hub Expansion",
+            "detail": "Showrooms beyond metros account for rising share of cash and UPI-financed bookings."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2023",
+            "event": "AIS-156 Phase 2 stringent battery thermal and BMS standards enforced nationwide."
+          },
+          {
+            "date": "2025",
+            "event": "Electric scooter penetration accelerates across tier-2 and tier-3 district towns."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Extended 5–8 year battery warranties become key showroom trust differentiator."
+          }
+        ],
+        "author": "Samvad Global Auto & Mobility Desk",
+        "location": "Bengaluru / Jaipur"
+      },
+      "hi": {
+        "title": "इलेक्ट्रिक टू-व्हीलर 2026–27: LFP बैटरी सुरक्षा, फिक्स्ड बनाम स्वैपेबल बैटरी और डिलीवरी राइडर्स की बचत",
+        "subtitle": "टियर-2 शहरों के परिवार और गिग वर्कर्स अब 5 साल वारंटी व मजबूत AIS-156 सुरक्षा मानकों वाले ई-स्कूटर को प्राथमिकता दे रहे हैं।",
+        "kicker": "ऑटो व टू-व्हीलर डेस्क",
+        "summary": "रोज़ 45–60 किमी चलने वालों के लिए पेट्रोल स्कूटर बनाम इलेक्ट्रिक स्कूटर का मासिक खर्च और बैटरी वारंटी जांचने के नियम।",
+        "leadParagraph": "भारत में इलेक्ट्रिक वाहनों को सबसे पहले तेज़ी से अपनाने वाला वर्ग दोपहिया वाहन चालक ही हैं—चाहे वह ऑफिस जाने वाले परिवार हों या ई-कॉमर्स डिलीवरी राइडर।",
+        "bodyParagraphs": [
+          "शुरुआती वर्षों में बैटरी हीटिंग और सॉफ्टवेयर गड़बड़ियों के बाद सख्त AIS-156 फेज-2 मानकों ने सेल-लेवल सेंसर, मजबूत BMS और थर्मल सुरक्षा को अनिवार्य बनाया।",
+          "जो राइडर रोज़ 50 किमी से ज्यादा चलते हैं, वे पेट्रोल की तुलना में हर महीने ₹3,500–₹4,800 तक बचा सकते हैं बशर्ते कम से कम 5 साल की बैटरी वारंटी साथ मिले।"
+        ],
+        "impactTitle": "आम सवारों और टू-व्हीलर बाजार पर असर",
+        "impactPoints": [
+          {
+            "label": "AIS-156 बैटरी सुरक्षा मानक",
+            "detail": "गर्मी में सेल तापमान नियंत्रण और आग-रोधी केसिंग से सुरक्षा बढ़ी।"
+          },
+          {
+            "label": "हर महीने भारी ईंधन बचत",
+            "detail": "डिलीवरी व रोज़ाना सफर में 65% तक रनिंग खर्च कम होता है।"
+          },
+          {
+            "label": "कॉमन चार्जर प्लग की ओर कदम",
+            "detail": "सार्वजनिक चार्जरों पर अलग-अलग ब्रांड के स्कूटर चार्ज करना आसान हो रहा है।"
+          },
+          {
+            "label": "सर्विस सेंटर नेटवर्क अहम",
+            "detail": "बैटरी वारंटी के साथ समय पर स्पेयर पार्ट मिलना खरीद का मुख्य पैमाना बना।"
+          },
+          {
+            "label": "छोटे शहरों में बढ़ती मांग",
+            "detail": "तहसील और जिला स्तर पर नए डीलर नेटवर्क तेजी से खुल रहे हैं।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2023",
+            "event": "सख्त AIS-156 फेज-2 बैटरी सुरक्षा मानक पूरे देश में लागू।"
+          },
+          {
+            "date": "2025",
+            "event": "मेट्रो के बाहर टियर-2 व टियर-3 शहरों में ई-स्कूटर हिस्सेदारी बढ़ी।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "5–8 साल बैटरी वारंटी और तेज़ सर्विस नेटवर्क प्रमुख निर्णय आधार बने।"
+          }
+        ],
+        "author": "संवाद ग्लोबल ऑटो व मोबिलिटी डेस्क",
+        "location": "बेंगलुरु / जयपुर"
+      }
+    },
+    {
+      "id": "sg-2026-022",
+      "slug": "gnss-satellite-highway-tolling-fastag-transition-india",
+      "category": "auto",
+      "publishedAt": "2026-12-28T19:45:58+05:30",
+      "updatedAt": "2026-12-28T19:45:58+05:30",
+      "featured": false,
+      "trending": true,
+      "origin": "backlog-auto-trending",
+      "sourceHash": "b58d0b234e53d8a22ae40a530d1fd2d94f52e63092654bd84caaf584084e3601",
+      "tags": [
+        "GNSS Tolling",
+        "FASTag",
+        "NHAI",
+        "Highways",
+        "Auto Policy"
+      ],
+      "sources": [
+        {
+          "name": "NHAI / Ministry of Road Transport & Highways",
+          "url": "https://nhai.gov.in/",
+          "type": "Highway Policy"
+        }
+      ],
+      "en": {
+        "title": "GNSS Satellite Highway Tolling vs FASTag: How Pay-Per-Kilometre Expressway Travel Works",
+        "subtitle": "Replacing physical toll plazas with satellite-tracked On-Board Units (OBUs) targets zero queue delays across major national expressways.",
+        "kicker": "Auto & Highway Tech",
+        "summary": "How GNSS distance-based tolling compares with flat FASTag plazas, OBU privacy guardrails, and what intercity drivers save on short stretches.",
+        "leadParagraph": "Every Indian highway driver knows the irony of flat plaza tolls: pay full slab charges even when exiting after 12 kilometres, while enduring holiday queues at bottleneck barriers.",
+        "bodyParagraphs": [
+          "Global Navigation Satellite System (GNSS) based barrier-free tolling deducts fees strictly for exact kilometres travelled on notified expressways via an encrypted OBU coupled with GAGAN/NavIC positioning.",
+          "Coexisting initially with FASTag lanes during phased transition, automatic ANPR enforcement handles violators without stopping paying drivers."
+        ],
+        "impactTitle": "Impact on Drivers, Freight & Auto Mobility",
+        "impactPoints": [
+          {
+            "label": "Fair Per-Km Pricing",
+            "detail": "Commuters pay only for actual highway distance used instead of fixed plaza slabs."
+          },
+          {
+            "label": "Zero Plaza Fuel Waste",
+            "detail": "Eliminating 10–15 minute barrier idling trims diesel/petrol and brake wear."
+          },
+          {
+            "label": "NavIC + GPS Accuracy",
+            "detail": "Domestic Indian satellite positioning strengthens lane-level precision."
+          },
+          {
+            "label": "Commercial Fleet Speed",
+            "detail": "Logistics trucks save hours on multi-state expressway corridors."
+          },
+          {
+            "label": "Dispute & Wallet Parity",
+            "detail": "Unified linked wallets prevent duplicate barrier deductions."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2021–2023",
+            "event": "FASTag achieves >97% electronic toll collection share."
+          },
+          {
+            "date": "2024–2025",
+            "event": "Selected national highway GNSS pilot lanes tested on commercial fleets."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Barrier-free expressway rollout integrates OBU wallets with ANPR enforcement."
+          }
+        ],
+        "author": "Samvad Global Auto & Mobility Desk",
+        "location": "New Delhi / Mumbai"
+      },
+      "hi": {
+        "title": "सैटेलाइट आधारित GNSS हाईवे टोल बनाम FASTag: एक्सप्रेसवे पर प्रति-किलोमीटर सफर का नया सिस्टम कैसे काम करेगा?",
+        "subtitle": "बिना बैरियर और बिना कतार के जितनी सड़क चली उतना टोल—नए GNSS व On-Board Unit (OBU) सिस्टम की पूरी कार्यप्रणाली समझिए।",
+        "kicker": "ऑटो व हाईवे टेक",
+        "summary": "जानिए सफर की दूरी के हिसाब से टोल कटने से रोज़ाना हाईवे चलाने वालों और ट्रांसपोर्ट ट्रकों के खर्च व समय पर क्या असर पड़ेगा।",
+        "leadParagraph": "भारतीय हाईवे पर अक्सर ऐसा होता है कि आप एक्सप्रेसवे से सिर्फ 12–15 किलोमीटर चलकर उतर जाएं, फिर भी पूरे टोल प्लाजा का शुल्क देना पड़ता है—और त्योहारों पर लंबी कतार अलग से समय खाती है।",
+        "bodyParagraphs": [
+          "GNSS सैटेलाइट आधारित टोल सिस्टम (NavIC/GPS संगत) कार में लगे सुरक्षित On-Board Unit (OBU) से यह मापता है कि वाहन ठीक कितने किलोमीटर हाईवे पर चला, और सिर्फ उतनी दूरी का शुल्क काटता है।",
+          "शुरुआती चरण में यह FASTag लेन के साथ मिलकर काम करेगा, जबकि नियम तोड़ने वालों की पहचान ANPR कैमरों से होगी ताकि ईमानदार ड्राइवरों को कहीं रुकना न पड़े।"
+        ],
+        "impactTitle": "ड्राइवरों, ट्रांसपोर्ट और यात्रियों पर असर",
+        "impactPoints": [
+          {
+            "label": "जितना सफर उतना टोल",
+            "detail": "छोटी दूरी के यात्रियों को पूरे प्लाजा स्लैब का अतिरिक्त शुल्क नहीं देना होगा।"
+          },
+          {
+            "label": "जाम व ईंधन बर्बादी खत्म",
+            "detail": "टोल बूथ पर 10–15 मिनट इंजन चालू रखकर इंतजार करने से राहत।"
+          },
+          {
+            "label": "स्वदेशी NavIC सटीकता",
+            "detail": "भारतीय सैटेलाइट नेटवर्क हाईवे व सर्विस रोड के बीच अंतर पहचानने में मदद करता है।"
+          },
+          {
+            "label": "माल ढुलाई की गति बढ़ेगी",
+            "detail": "कंटेनर ट्रकों का समय घटने से सप्लाई चेन लागत में कमी।"
+          },
+          {
+            "label": "पारदर्शी डिजिटल वॉलेट",
+            "detail": "यात्रा के किमी व कटौती की सीधी रसीद मोबाइल ऐप पर उपलब्ध।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2021–2023",
+            "event": "FASTag ने देश में 97% से अधिक इलेक्ट्रॉनिक टोल हिस्सेदारी हासिल की।"
+          },
+          {
+            "date": "2024–2025",
+            "event": "प्रमुख एक्सप्रेसवे व वाणिज्यिक वाहनों पर GNSS लेन ट्रायल पूरे।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "बैरियर-फ्री टोलिंग व डिजिटल OBU इंटीग्रेशन का चरणबद्ध विस्तार।"
+          }
+        ],
+        "author": "संवाद ग्लोबल ऑटो व मोबिलिटी डेस्क",
+        "location": "नई दिल्ली / मुंबई"
+      }
+    },
     {
       "id": "sg-2026-tech-01",
       "slug": "on-device-ai-smartphones-npu-hindi-voice-privacy-2026",
