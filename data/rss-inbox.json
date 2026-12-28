@@ -1,6 +1,105 @@
 {
-  "updatedAt": "2026-12-28T01:25:51+05:30",
+  "updatedAt": "2026-12-28T07:54:22+05:30",
   "items": [
+    {
+      "sourceHash": "a0a0777dfdec9b595aa700eef753401b6c0605e92062fa2a821045ab50e7783c",
+      "feedId": "bbc-world",
+      "feedName": "BBC News — World Edition",
+      "category": "world",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 21:08:48 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "52d6902460ba88b57d892ec18b39fb90b53bfb32a8c4f37535c93168258251ef",
+      "feedId": "mint-economy",
+      "feedName": "Mint — Economy & Macro",
+      "category": "economy",
+      "title": "Budget may boost funds for ministries key to poverty reduction",
+      "link": "https://www.livemint.com/economy/union-budget-fy28-poverty-reduction-ministries-welfare-schemes-india-11798353519347.html",
+      "pubDate": "Mon, 28 Dec 2026 06:05:03 +0530",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "570a92f0ccf13de8df3fb3503246b41c65e9d8216dd9c214b254e82547dcf72d",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbjJYbzFKaHhORUg2Mks0cW9zQzN1TFJPWHlia19VR1djMmVpVXJ2bUJYTHRrS3daVVdyVTJ4QnF1eWNucVEwNHJRRTYyMk5EVHQxVjJlaktLNDVHZkxGUDUxeHR2UVd6OUd0WG1TaWx4UDZ4amJuYmlTX1F2VzFrSS10QnpmTGI1RDNoUG5icEdtV21CbFRlM3JOdkx4RFM2dDQ0dVdRV19EX3VBX1M2LTJLS0pPVld0UU8xbmNEVEZ5WWItaUY1bEpTVmlQemtTOXNXSmFNbVI1WXZxTHk5ODVwUGxxNzBqYzNfUlptV2bSAfcBQVVfeXFMTmpvM0xSNDFJVzJEVjdOaHRKdGdnZlE0TUhPSjVCRC00T3IwUFE0SlJUbkxHaWczSFV0czF1SWVlQXkydjloa2lTaGFvbFIwbWtVYUtmWUFVTEtnT1ZQMTBwQW85LU83N3JCYkVuM1Izai1IeHdFWXV2TWNLemZMQUhtQTJQRDZ0RGlaZUlZcGtBV3daT2IwcWxuVlJNX2Q3dGtuRVQwVGtXNnB3Z1hpSk5ELVJQZ1lSbU5hT1hNakpJN0xwWENVVzgwbGozaGRPZzZoVWl4Y3lMNHVjbW5sYmdTcVZKY0lGMGlBWjhNZktvSDFoblNPaw",
+      "pubDate": "Sun, 27 Dec 2026 08:52:09 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "dd496cc312a27ff9accd46de945649687d0ebae8e089438995415a55609c70c1",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Police officer shot dead in Bangladesh ahead of Sheikh Hasina’s planned homecoming - The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa0VrM0ZBNWY2UXlLai10UzBMZG1YOVFjS3NYdkVsd2NTWEEtUV9NcnRQTXpCOFZ5eXZtVG5vWGJXZkxKdXZoaU1MS0FteGVPNWU0UGVCUVFNVGNWV1RxXzVzd2VUaXBhVW5mNmd4MUM2TlFPRnVqc0thdkFRc2lfajhFSmh2YUxaQVk1Y2JycDFLMHdVZXplOXhic3ZBcjY0azItYnJvQUZrWWRLQnRab05jRnQtblVnT3J6Yjk5NnZBWTA3RVI3U2pLaV8",
+      "pubDate": "Sun, 27 Dec 2026 15:22:33 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "3a8fcde9a5dcadae858f1f431d5c4042aadcf60e181cb14be4aabf656acd5a4a",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE",
+      "pubDate": "Mon, 28 Dec 2026 00:49:54 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "5eb9022259f3d38f7a925bd9f95b78194caf6ebbf542c0350aea83b1493e8a00",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "Air-Raid Drills, Rocket Launchers: How Cuba Is Preparing For Invasion By US - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGd3R3l6Y3I5UkNBeWczWlVwQ2FsakdOVnplQkdXVFhZdTZHVmQzaHFLNVJSM0t2T2VZTjViSE1DX2hqMEk2cVBEeXhuY2tveVNGYWg1ZmhPUW5zY3hvZXh4bjZyUFd2dTFIMVJmVEdiWEZXYnRXRnpoTHp3UTNvM1NhVlZYV1RhVFQzaDBrMDdxUHdXQk1JQTU4aUJWV3lGN0xBT1prMExwU2s2aVRsWNIBuAFBVV95cUxPZVRSZUl1bUd0WFRfUXpLMG1kdFJZYWRnWXBGOTNYQk84YmphTFRiU2tOWWxraFZQX082UVRXbjdqREl2bTJjYWNpazBPSnB5LVJIZEl0em84ZUhqOU9xa0lvcHppTjZBNTVfb0J1VDdMVm9lUER5cGVnX3oyZHdTMU9QY21JOHpZYUNLb2hXZjNucVFzOEpWci1zLWZMUHRLem45eTdSXzMtTFQwM3RQOWZJX2Q3YmFO",
+      "pubDate": "Sun, 27 Dec 2026 18:50:13 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "9f33ece0b747a12e0165744a83a24800c791cbc3c7eb37b5a7d9e61637c4eabf",
+      "feedId": "gnews-india-en",
+      "feedName": "Google News — India Edition (EN)",
+      "category": "national",
+      "title": "100 arrested, 31 police injured in Israel’s anti-government riots - The Hindu",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOWRDbEpycS1pajY1M3VNdmcxYl9vd21ZY1JROXdKOTdMUEhhbUE4Q21ZWlkzUWcxb1hiWk5ndlcyNjhSempTa09hOTF4VlFtTXo2X0J0Q2wzOXBlOXJraV9HbzJoZ3dRWlRfdGdHNjhXWFlCbmRuVjJPOTZqbEFFd3NFem5MbjEwTUI5LTE0VEMyNjMwM19mT0JlTTk2ME1pT2J5QUcweFhSMEU3WGVvc2ExSGp1a05mcTQ1cVdfVV91TjBvdXJkcXh4bjFGQWlVUGdKcS1QRmUydk5TZEo3THlRZWZMaE9veGh30gHyAUFVX3lxTE9ydXAzLWwtZXZYUjYwYkJ4MVh4SVY2dGQ1SWxONkhtZlo5M1F0ZllrcnRoVUJpRGVDTGpRRUFPZERoRVVnWlNCZjNlbHlKbEtUY2NiZWZPSnlRaVdVRGZVSEdYdVJaRVpQcUdfYmhIMTRGNGdzbmNTM1ZPT2s0WWNrdF9hOWducE1hTm1PeXk0V3JBQ21RLUl2YVd5V2NMcFZOS1ZRODlQOW9Nc1Bfc0loS1Atenh2cTRqbEdTZ0lhWlJDc0xONjVEOWd3QzZmN2lKZVlsdHVEOG9mY0hhQXV4VWlFRWtGMHRZeVo5cm5nMVVB",
+      "pubDate": "Sun, 27 Dec 2026 16:12:57 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "31775dea10ba0e4f3ccc6197e30948d0984dd283c0e0e440d2a0390321ad4ac2",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "RLD ज्वॉइन करते ही मोहम्मद शमी को मिली बड़ी जिम्मेदारी, बनाए गए राष्ट्रीय महासचिव - India TV Hindi",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjdNRHl3YzJvTGhPazAxaklFYm9xcTl0MDlfYmszcU13ZmFqZXZBTTQwNGUzaVVCbG1ZRFoxbnhxZ25mQVlPcE5ybjFQNUI5VkxRa0gtVW9DRnZ3QmFvZ2htYUJuLUU4SklHVExJWVZoZW1SOWozMVViV19FeXZLbFJTSEI5MXQwY2RkXy1tTmswWmdlWFJmZjROU0VfY0JXT3RMMlJNZnc4blYtMUVFbVVFWXpmdVFTRjhvZlY2aW9ScGpfZ21xbUpJVFQyRU5RWWF3",
+      "pubDate": "Sun, 27 Dec 2026 12:04:20 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
+    {
+      "sourceHash": "4eae3e8aa4cfa060bbb62285dcee146895c3d99ee563c1b9622ab25a916ddef7",
+      "feedId": "gnews-india-hi",
+      "feedName": "Google News — India Edition (हिंदी)",
+      "category": "community",
+      "title": "बिहार में IPL टीम से आर्मी डे परेड तक, राज्यपाल के 3 प्रस्ताव; सम्राट बोले- जमीन पर उतर रहा 5 लाख करोड़ का निवेश - Jagran",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNnFwUWhhazg3MzdnSElUeTdNdldHcmJrYlhvXzJuOHN4ZGVNZ2FwODdJZXlFLVB3Z2JrQ1lUMTlBbFpqTVhhNk5mM1A3OGVpZERLVXhaZHRLV1FFMF81Ml83b3l1dDY0Zk43U3NRalRBU3pHSGpqYzl5Vm5ybVgwdzJKWnBJbm1kQm9Sc2RUdnBMbVFCOGR0UDF0ejk2WU1aTGQwZ0ItbEpjS1J5eFBfT3JR",
+      "pubDate": "Sun, 27 Dec 2026 13:05:00 GMT",
+      "ingestedAt": "2026-12-28T07:54:22+05:30",
+      "status": "staged-for-editorial-enrichment"
+    },
     {
       "sourceHash": "77a5599eca77ca9d2ae45619d9f0f2f9e958725888d6b11beb0a00ab137d6b4b",
       "feedId": "rbi-bulletins",
