@@ -97,23 +97,25 @@ function formatIstIso(date = new Date()) {
 }
 
 function sanitizeCategory(raw) {
-  const allowed = new Set(['national', 'world', 'economy', 'tech', 'community']);
-  return allowed.has(raw) ? raw : 'national';
+  const allowed = new Set(['tech', 'auto', 'national', 'world', 'economy', 'community']);
+  return allowed.has(raw) ? raw : 'tech';
 }
 
 const CATEGORY_HI = {
+  tech: 'टेक व एआई',
+  auto: 'ऑटो व ईवी',
   national: 'राष्ट्रीय विश्लेषण',
   world: 'विश्व व कूटनीति',
   economy: 'अर्थव्यवस्था व बाज़ार',
-  tech: 'तकनीक व एआई',
   community: 'प्रवासी व समाज'
 };
 
 const CATEGORY_EN = {
+  tech: 'Tech & AI Brief',
+  auto: 'Auto & EV Brief',
   national: 'National Policy Brief',
   world: 'World Dispatch Brief',
   economy: 'Economy & Markets Brief',
-  tech: 'Tech & AI Brief',
   community: 'Community & Diaspora Brief'
 };
 
@@ -276,11 +278,11 @@ async function main() {
   const existingHashes = new Set(
     articles.map((a) => a.sourceHash).filter(Boolean)
   );
-  for (const q of queue) {
-    if (q.sourceHash) existingHashes.add(q.sourceHash);
-  }
-  for (const r of rssInboxDoc.items || []) {
-    if (r.sourceHash) existingHashes.add(r.sourceHash);
+  const existingInboxHashes = new Set(
+    (rssInboxDoc.items || []).map((r) => r.sourceHash).filter(Boolean)
+  );
+  for (const h of existingInboxHashes) {
+    existingHashes.add(h);
   }
 
   console.log('=== Samvad Global Auto-Publish Pipeline ===');
@@ -306,10 +308,17 @@ async function main() {
   }
 
   console.log('\n[2/3] Selecting up to', args.max, 'stories with SHA-256 & slug deduplication...');
+  const categoryBoost = (cat) => (cat === 'tech' || cat === 'auto' ? 0 : 1);
   const sortedQueue = [...queue].sort((a, b) => {
     const pa = Number.isFinite(a.priority) ? a.priority : 99;
     const pb = Number.isFinite(b.priority) ? b.priority : 99;
     if (pa !== pb) return pa - pb;
+    const ca = categoryBoost(a.category);
+    const cb = categoryBoost(b.category);
+    if (ca !== cb) return ca - cb;
+    const ta = a.trending ? 0 : 1;
+    const tb = b.trending ? 0 : 1;
+    if (ta !== tb) return ta - tb;
     return String(a.queuedAt || '').localeCompare(String(b.queuedAt || ''));
   });
 

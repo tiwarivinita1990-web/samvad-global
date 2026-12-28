@@ -27,18 +27,25 @@ const SITE_URL = (process.env.SITE_URL || 'https://tiwarivinita1990-web.github.i
 
 const CATEGORIES = [
   {
+    id: 'tech',
+    en: 'Tech & AI',
+    hi: 'टेक व एआई',
+    descEn: 'On-device AI smartphones, India semiconductor fabs, cloud GPUs, data privacy law, and high-velocity consumer tech.',
+    descHi: 'ऑन-डिवाइस एआई स्मार्टफोन, सेमीकंडक्टर चिप्स, क्लाउड GPU, डेटा निजता और डिजिटल पब्लिक इन्फ्रास्ट्रक्चर।'
+  },
+  {
+    id: 'auto',
+    en: 'Auto & EV',
+    hi: 'ऑटो व ईवी',
+    descEn: 'EV vs strong-hybrid economics, Bharat NCAP safety ratings, two-wheeler LFP batteries, charging grids, and highway GNSS tolls.',
+    descHi: 'इलेक्ट्रिक बनाम स्ट्रॉन्ग हाइब्रिड कारें, भारत NCAP सेफ्टी, टू-व्हीलर बैटरी तकनीक और हाईवे चार्जिंग नेटवर्क।'
+  },
+  {
     id: 'national',
     en: 'National',
     hi: 'राष्ट्रीय',
     descEn: 'Parliamentary policy, public infrastructure, civic governance, courts, and urban transitions across India.',
     descHi: 'संसदीय नीति, सार्वजनिक अवसंरचना, शहरी शासन और राष्ट्रीय जन-नीति का गहन विश्लेषण।'
-  },
-  {
-    id: 'world',
-    en: 'World',
-    hi: 'विश्व',
-    descEn: 'Global trade rules, supply corridors, resource diplomacy, and climate geopolitics shaping India and the world.',
-    descHi: 'वैश्विक व्यापार, आर्थिक गलियारे, संसाधन कूटनीति और अंतरराष्ट्रीय भू-राजनीति की रिपोर्टिंग।'
   },
   {
     id: 'economy',
@@ -48,11 +55,11 @@ const CATEGORIES = [
     descHi: 'आरबीआई नीति, यूपीआई, पूंजी बाज़ार, एमएसएमई अर्थव्यवस्था और आम परिवारों के वित्त का विश्लेषण।'
   },
   {
-    id: 'tech',
-    en: 'Tech & AI',
-    hi: 'तकनीक व एआई',
-    descEn: 'Sovereign AI compute, semiconductor fabrication, data privacy regulation, and India Digital Public Infrastructure.',
-    descHi: 'संप्रभु एआई कंप्यूट, सेमीकंडक्टर निर्माण, डेटा निजता कानून और डिजिटल पब्लिक इन्फ्रास्ट्रक्चर।'
+    id: 'world',
+    en: 'World',
+    hi: 'विश्व',
+    descEn: 'Global trade rules, supply corridors, resource diplomacy, and climate geopolitics shaping India and the world.',
+    descHi: 'वैश्विक व्यापार, आर्थिक गलियारे, संसाधन कूटनीति और अंतरराष्ट्रीय भू-राजनीति की रिपोर्टिंग।'
   },
   {
     id: 'community',
@@ -439,8 +446,9 @@ function buildFrontpage({ articles, mode = 'bilingual', outputRelPath }) {
   const root = getRelRoot(outputRelPath);
   const isHi = mode === 'hi';
   const sorted = [...articles].sort((a, b) => new Date(b.publishedAt) - new Date(a.publishedAt));
-  const lead = sorted.find((a) => a.featured) || sorted[0];
+  const lead = sorted.find((a) => a.featured && (a.category === 'tech' || a.category === 'auto')) || sorted.find((a) => a.featured) || sorted[0];
   const secondary = sorted.filter((a) => a.slug !== lead.slug).slice(0, 3);
+  const techAutoSpotlights = sorted.filter((a) => a.category === 'tech' || a.category === 'auto').slice(0, 3);
   const trending = sorted.filter((a) => a.trending).slice(0, 5);
   const leadContent = isHi ? lead.hi : lead.en;
   const leadAlt = isHi ? lead.en : lead.hi;
@@ -565,6 +573,24 @@ function buildFrontpage({ articles, mode = 'bilingual', outputRelPath }) {
           })
           .join('\n        ')}
       </aside>
+    </section>
+
+    <section class="catalog-section" aria-label="${isHi ? 'टेक व ऑटो विशेष डेस्क' : 'Tech &amp; Auto Priority Spotlight'}">
+      <div class="filter-toolbar" style="margin-bottom:1.1rem;">
+        <div>
+          <span class="kicker">${isHi ? 'प्रमुख प्राथमिकता डेस्क • टेक व ऑटो' : 'High-Velocity Priority Desks • टेक व ऑटो'}</span>
+          <h2 style="margin:0.15rem 0 0;font-family:var(--font-display);font-size:1.45rem;">
+            ${isHi ? 'टेक, एआई व ऑटोमोबाइल विशेष विश्लेषण' : 'Tech, AI &amp; Auto / EV Spotlight'}
+          </h2>
+        </div>
+        <div class="lang-links-inline">
+          <a class="btn btn--navy btn--sm" href="${root}${isHi ? 'hi/' : ''}category/tech/">${isHi ? 'टेक व एआई सभी →' : 'Tech &amp; AI Desk →'}</a>
+          <a class="btn btn--primary btn--sm" href="${root}${isHi ? 'hi/' : ''}category/auto/">${isHi ? 'ऑटो व ईवी सभी →' : 'Auto &amp; EV Desk →'}</a>
+        </div>
+      </div>
+      <div class="story-grid">
+        ${techAutoSpotlights.map((art) => renderStoryCard(art, { root, mode })).join('\n        ')}
+      </div>
     </section>
 
     <section class="catalog-section" aria-label="${isHi ? 'सभी विश्लेषण सूची' : 'All Bilingual Explainers'}">

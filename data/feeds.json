@@ -1,13 +1,80 @@
 {
-  "updatedAt": "2026-12-27T07:00:00+05:30",
+  "updatedAt": "2026-12-28T09:30:00+05:30",
   "dripPolicy": {
     "maxPostsPerRun": 2,
     "hardSafetyCapPerRun": 3,
     "scheduleUtc": "30 1,13 * * *",
     "scheduleIst": "07:00 IST & 19:00 IST daily",
+    "editorialFocus": "Tech & AI + Auto & EV prioritized alongside Trending National, World & Economy topics.",
     "rationale": "Strict 2-3 post cadence per run guarantees original multi-perspective bilingual synthesis, source attribution, and prevents Google Scaled Content Abuse flags."
   },
   "feeds": [
+    {
+      "id": "gnews-tech-en",
+      "name": "Google News — India Technology & AI (EN)",
+      "url": "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "tech",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "High-engagement AI models, consumer tech launches, semiconductors, and Indian startup signals."
+    },
+    {
+      "id": "gnews-tech-hi",
+      "name": "Google News — टेक व एआई ट्रेंड्स (हिंदी)",
+      "url": "https://news.google.com/rss/search?q=AI+Smartphone+Tech+India&hl=hi&gl=IN&ceid=IN:hi",
+      "category": "tech",
+      "language": "hi",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Hindi-audience smartphone, telecom, AI tool, and cyber-safety trend monitoring."
+    },
+    {
+      "id": "gnews-auto-en",
+      "name": "Google News — Auto, EV & Mobility India (EN)",
+      "url": "https://news.google.com/rss/search?q=Electric+Vehicle+OR+SUV+OR+Car+Launch+India&hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "auto",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "EV cars, two-wheelers, Bharat NCAP crash ratings, hybrids, and charging infrastructure updates."
+    },
+    {
+      "id": "gnews-auto-hi",
+      "name": "Google News — ऑटोमोबाइल व ईवी इंडिया (हिंदी)",
+      "url": "https://news.google.com/rss/search?q=Electric+Scooter+Car+Auto+India&hl=hi&gl=IN&ceid=IN:hi",
+      "category": "auto",
+      "language": "hi",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Hindi consumer auto demand: EV scooters, CNG/hybrid mileage, highway tolls, and bike launches."
+    },
+    {
+      "id": "mint-tech",
+      "name": "Mint — Technology & Gadgets",
+      "url": "https://www.livemint.com/rss/technology",
+      "category": "tech",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Indian SaaS, telecom 5G/6G, gadgets, and enterprise cloud infrastructure dispatches."
+    },
+    {
+      "id": "bbc-tech",
+      "name": "BBC News — Technology",
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "category": "tech",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Global AI regulation, cybersecurity incidents, hardware architecture, and big-tech shifts."
+    },
     {
       "id": "pib-india",
       "name": "PIB Press Releases (Govt of India)",
@@ -15,9 +82,9 @@
       "category": "national",
       "language": "en",
       "format": "RSS 2.0",
-      "priority": 1,
+      "priority": 2,
       "enabled": true,
-      "notes": "Primary official Government of India cabinet decisions, ministry policies, and public infrastructure notices."
+      "notes": "Primary official Government of India cabinet decisions, EV/PLI schemes, and public infrastructure notices."
     },
     {
       "id": "rbi-bulletins",
@@ -26,9 +93,9 @@
       "category": "economy",
       "language": "en",
       "format": "RSS 2.0",
-      "priority": 1,
+      "priority": 2,
       "enabled": true,
-      "notes": "Monetary policy committee statements, UPI/payments regulations, banking and FX directives."
+      "notes": "Monetary policy statements, UPI/fintech directives, and banking compliance updates."
     },
     {
       "id": "bbc-world",
@@ -48,42 +115,31 @@
       "category": "economy",
       "language": "en",
       "format": "RSS 2.0",
-      "priority": 2,
+      "priority": 3,
       "enabled": true,
       "notes": "Indian macro indicators, fiscal deficit, manufacturing PMI, and capital flows."
     },
     {
-      "id": "bs-top",
-      "name": "Business Standard — Top Policy & Markets",
-      "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
-      "category": "economy",
-      "language": "en",
-      "format": "RSS 2.0",
-      "priority": 3,
-      "enabled": true,
-      "notes": "Corporate governance, SEBI market reforms, and domestic enterprise briefings."
-    },
-    {
       "id": "gnews-india-en",
-      "name": "Google News — India Edition (EN)",
+      "name": "Google News — India Trending Top Stories (EN)",
       "url": "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
       "category": "national",
       "language": "en",
       "format": "RSS 2.0",
-      "priority": 3,
+      "priority": 2,
       "enabled": true,
-      "notes": "Broad national & tech signal aggregation across verified publishers."
+      "notes": "Broad national trending topics across verified publishers."
     },
     {
       "id": "gnews-india-hi",
-      "name": "Google News — India Edition (हिंदी)",
+      "name": "Google News — इंडिया ट्रेंडिंग समाचार (हिंदी)",
       "url": "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
       "category": "community",
       "language": "hi",
       "format": "RSS 2.0",
       "priority": 2,
       "enabled": true,
-      "notes": "Hindi-first civic, community, and regional state reporting signals."
+      "notes": "Hindi-first trending civic, community, and diaspora signals."
     }
   ]
 }
