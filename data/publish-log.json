@@ -1,7 +1,22 @@
 {
-  "lastRunAt": "2026-12-28T19:57:58+05:30",
-  "totalPublished": 22,
+  "lastRunAt": "2026-12-29T08:55:25+05:30",
+  "totalPublished": 24,
   "runs": [
+    {
+      "runId": "run-2026-12-29T03-25-25-231Z",
+      "timestamp": "2026-12-29T08:55:25+05:30",
+      "mode": "rss-and-backlog-drip",
+      "publishedCount": 2,
+      "publishedSlugs": [
+        "satellite-internet-india-leo-broadband-spectrum-impact",
+        "upi-ai-fraud-shield-biometric-payments-architecture"
+      ],
+      "rssFeedsChecked": 12,
+      "rssFeedsReachable": 11,
+      "rssCandidatesIngested": 40,
+      "skippedDuplicates": 0,
+      "notes": "Promoted 2 bilingual deep-explainer(s) under strict 2-post anti-spam drip cap."
+    },
     {
       "runId": "run-2026-12-28T14-27-58-808Z",
       "timestamp": "2026-12-28T19:57:58+05:30",
