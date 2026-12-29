@@ -350,6 +350,194 @@
     });
   }
 
+  function setupTcoAndSpecComparator() {
+    const box = document.getElementById('sg-tco-widget');
+    if (!box) return;
+
+    const presets = {
+      suv15: {
+        dailyKm: 45,
+        petrolPrice: 105,
+        elecRate: 8,
+        evOnRoad: 1750000,
+        iceOnRoad: 1580000,
+        hybridOnRoad: 1890000,
+        petrolKmpl: 15,
+        hybridKmpl: 23.5,
+        evKmPerKwh: 6.8
+      },
+      hatch10: {
+        dailyKm: 35,
+        petrolPrice: 105,
+        elecRate: 8,
+        evOnRoad: 1090000,
+        iceOnRoad: 890000,
+        hybridOnRoad: 1180000,
+        petrolKmpl: 18.5,
+        hybridKmpl: 26,
+        evKmPerKwh: 7.5
+      },
+      commuter: {
+        dailyKm: 70,
+        petrolPrice: 105,
+        elecRate: 7.5,
+        evOnRoad: 1950000,
+        iceOnRoad: 1650000,
+        hybridOnRoad: 2050000,
+        petrolKmpl: 14.5,
+        hybridKmpl: 24,
+        evKmPerKwh: 6.6
+      }
+    };
+
+    const elDaily = document.getElementById('tco-daily-km');
+    const elFuel = document.getElementById('tco-fuel-price');
+    const elEvPrice = document.getElementById('tco-ev-price');
+    const elIcePrice = document.getElementById('tco-ice-price');
+    const elHybPrice = document.getElementById('tco-hyb-price');
+    const elPreset = document.getElementById('tco-segment');
+    const specSelect = document.getElementById('sg-spec-matchup');
+    const specBody = document.getElementById('sg-spec-tbody');
+
+    const formatInrShort = (val) => `₹${Math.round(val).toLocaleString('en-IN')}`;
+
+    function computeTco() {
+      const dailyKm = Math.max(5, parseFloat(elDaily?.value) || 45);
+      const petrolPrice = Math.max(50, parseFloat(elFuel?.value) || 105);
+      const elecRate = 8.0;
+      const seg = presets[elPreset?.value] || presets.suv15;
+      const evOnRoad = Math.max(300000, parseFloat(elEvPrice?.value) || seg.evOnRoad);
+      const iceOnRoad = Math.max(300000, parseFloat(elIcePrice?.value) || seg.iceOnRoad);
+      const hybOnRoad = Math.max(300000, parseFloat(elHybPrice?.value) || seg.hybridOnRoad);
+
+      const km5y = dailyKm * 365 * 5;
+      const evEnergy5y = (km5y / seg.evKmPerKwh) * elecRate;
+      const evMaint5y = 26000;
+      const evTotal = evOnRoad + evEnergy5y + evMaint5y;
+
+      const iceFuel5y = (km5y / seg.petrolKmpl) * petrolPrice;
+      const iceMaint5y = 68000;
+      const iceTotal = iceOnRoad + iceFuel5y + iceMaint5y;
+
+      const hybFuel5y = (km5y / seg.hybridKmpl) * petrolPrice;
+      const hybMaint5y = 56000;
+      const hybTotal = hybOnRoad + hybFuel5y + hybMaint5y;
+
+      const evRunCostPerKm = (elecRate / seg.evKmPerKwh).toFixed(2);
+      const iceRunCostPerKm = (petrolPrice / seg.petrolKmpl).toFixed(2);
+      const hybRunCostPerKm = (petrolPrice / seg.hybridKmpl).toFixed(2);
+
+      const outEvVal = document.getElementById('tco-ev-val');
+      const outIceVal = document.getElementById('tco-ice-val');
+      const outHybVal = document.getElementById('tco-hyb-val');
+      const outEvSub = document.getElementById('tco-ev-sub');
+      const outIceSub = document.getElementById('tco-ice-sub');
+      const outHybSub = document.getElementById('tco-hyb-sub');
+      const outVerdict = document.getElementById('tco-verdict-box');
+
+      if (outEvVal) outEvVal.textContent = formatInrShort(evTotal);
+      if (outIceVal) outIceVal.textContent = formatInrShort(iceTotal);
+      if (outHybVal) outHybVal.textContent = formatInrShort(hybTotal);
+
+      if (outEvSub) {
+        outEvSub.textContent =
+          pageLang === 'hi'
+            ? `₹${evRunCostPerKm}/किमी बिजली + ₹26k रखरखाव`
+            : `₹${evRunCostPerKm}/km power + ₹26k service`;
+      }
+      if (outIceSub) {
+        outIceSub.textContent =
+          pageLang === 'hi'
+            ? `₹${iceRunCostPerKm}/किमी पेट्रोल + ₹68k सर्विस`
+            : `₹${iceRunCostPerKm}/km fuel + ₹68k service`;
+      }
+      if (outHybSub) {
+        outHybSub.textContent =
+          pageLang === 'hi'
+            ? `₹${hybRunCostPerKm}/किमी हाइब्रिड + ₹56k सर्विस`
+            : `₹${hybRunCostPerKm}/km hybrid + ₹56k service`;
+      }
+
+      const evVsIceDiff = iceTotal - evTotal;
+      const monthlyFuelSaving = ((dailyKm * 30) * (parseFloat(iceRunCostPerKm) - parseFloat(evRunCostPerKm)));
+      const pricePremium = Math.max(0, evOnRoad - iceOnRoad);
+      const breakEvenMonths = monthlyFuelSaving > 0 ? Math.ceil(pricePremium / monthlyFuelSaving) : 0;
+
+      if (outVerdict) {
+        if (evVsIceDiff > 0) {
+          outVerdict.innerHTML =
+            pageLang === 'hi'
+              ? `<strong>निर्णय (${Math.round(km5y).toLocaleString('en-IN')} किमी / 5 वर्ष):</strong> EV कुल खर्च में पेट्रोल SUV से <strong>${formatInrShort(evVsIceDiff)} सस्ती</strong> पड़ेगी। अतिरिक्त खरीद कीमत मात्र <strong>${breakEvenMonths} महीने</strong> में वसूल होगी।`
+              : `<strong>5-Year Verdict (${Math.round(km5y).toLocaleString('en-IN')} km):</strong> EV saves <strong>${formatInrShort(evVsIceDiff)}</strong> vs Petrol over 5 years; upfront EV premium recovers in <strong>${breakEvenMonths} months</strong>.`;
+        } else {
+          outVerdict.innerHTML =
+            pageLang === 'hi'
+              ? `<strong>निर्णय:</strong> आपकी कम दैनिक दूरी (${dailyKm} किमी/दिन) पर पेट्रोल या हाइब्रिड <strong>${formatInrShort(Math.abs(evVsIceDiff))} अधिक किफायती</strong> है।`
+              : `<strong>5-Year Verdict:</strong> At ${dailyKm} km/day, Petrol/Hybrid remains cheaper by <strong>${formatInrShort(Math.abs(evVsIceDiff))}</strong> over 5 years.`;
+        }
+      }
+    }
+
+    const specMatchups = {
+      'auto-suv': {
+        colsEn: ['Spec', 'Tata Curvv.ev / Nexon 45', 'Hyundai Creta Petrol', 'Grand Vitara Strong Hybrid'],
+        colsHi: ['विशेषता', 'Tata Nexon.ev / Curvv 45', 'Hyundai Creta पेट्रोल', 'Grand Vitara स्ट्रॉन्ग हाइब्रिड'],
+        rows: [
+          ['Real Range / Mileage', '365–420 km / charge', '14.5 km/l city-highway', '23.8 km/l mixed'],
+          ['Running Cost (₹/km)', '₹1.18 / km', '₹7.24 / km', '₹4.41 / km'],
+          ['Fast Charge / Refuel', '40 min (10–80% DC)', '4 min Pump', '4 min Pump'],
+          ['Safety & ADAS', '5-Star BNCAP + Level 2 ADAS', 'Level 2 ADAS + 6 Airbags', '4-Star + 6 Airbags'],
+          ['Best Buyer Profile', '40+ km/day Home Charging', 'Long Highway / Single Car', 'High City Run, Zero Range Anxiety']
+        ]
+      },
+      'tech-phone': {
+        colsEn: ['Spec', 'OnePlus 13R / 13 India', 'Google Pixel 9a / 9', 'Apple iPhone 16e / 16'],
+        colsHi: ['विशेषता', 'OnePlus 13 / 13R', 'Google Pixel 9a / 9', 'Apple iPhone 16 / 16e'],
+        rows: [
+          ['India Launch Band', '₹42,999 – ₹69,999', '₹49,999 – ₹74,999', '₹59,900 – ₹79,900'],
+          ['On-Device AI Engine', 'Snapdragon 8 Gen 3/Elite NPU', 'Tensor G4 Gemini Nano', 'A18 16-Core Neural Engine'],
+          ['Battery & Charging', '6000mAh • 100W (Charger Incl.)', '5100mAh • 23W Wired', '4005mAh • 20W USB-C'],
+          ['OS Update Promise', '4 Yrs OS + 6 Yrs Security', '7 Yrs OS & Feature Drops', '5–6 Yrs iOS Support'],
+          ['India Service Verdict', 'Fastest Service + Best Charging', 'Cleanest AI Camera & Software', 'Highest Resale Value After 3 Yrs']
+        ]
+      }
+    };
+
+    function renderSpecTable() {
+      if (!specSelect || !specBody) return;
+      const m = specMatchups[specSelect.value] || specMatchups['auto-suv'];
+      const thead = document.getElementById('sg-spec-thead');
+      const cols = pageLang === 'hi' ? m.colsHi : m.colsEn;
+      if (thead) {
+        thead.innerHTML = `<tr>${cols.map((c) => `<th>${escapeHtml(c)}</th>`).join('')}</tr>`;
+      }
+      specBody.innerHTML = m.rows
+        .map((r) => `<tr>${r.map((cell, idx) => (idx === 0 ? `<td><strong>${escapeHtml(cell)}</strong></td>` : `<td>${escapeHtml(cell)}</td>`)).join('')}</tr>`)
+        .join('');
+    }
+
+    if (elPreset) {
+      elPreset.addEventListener('change', () => {
+        const p = presets[elPreset.value];
+        if (!p) return;
+        elDaily.value = p.dailyKm;
+        elFuel.value = p.petrolPrice;
+        elEvPrice.value = p.evOnRoad;
+        elIcePrice.value = p.iceOnRoad;
+        elHybPrice.value = p.hybridOnRoad;
+        computeTco();
+      });
+    }
+
+    [elDaily, elFuel, elEvPrice, elIcePrice, elHybPrice].forEach((el) => {
+      if (el) el.addEventListener('input', computeTco);
+    });
+    if (specSelect) specSelect.addEventListener('change', renderSpecTable);
+
+    computeTco();
+    renderSpecTable();
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     setupBookmarks();
     setupSearch();
@@ -357,5 +545,6 @@
     setupReadingProgress();
     setupCopyLink();
     setupContactForm();
+    setupTcoAndSpecComparator();
   });
 })();

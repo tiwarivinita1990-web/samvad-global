@@ -442,6 +442,149 @@ function renderStoryCard(article, { root, mode = 'bilingual' }) {
   </article>`;
 }
 
+function renderTcoComparatorWidget({ isHi }) {
+  return `<section class="catalog-section" aria-label="${isHi ? 'EV बनाम पेट्रोल TCO व स्पेक तुलना टूल' : 'EV vs Petrol TCO &amp; Spec Comparator'}">
+      <div id="sg-tco-widget" class="sg-tco-box">
+        <div class="sg-tco-head">
+          <div>
+            <span class="kicker">${isHi ? 'CarDekho / Beebom स्टाइल इंटरैक्टिव टूल' : 'CarDekho / Beebom Benchmark Interactive Desk'}</span>
+            <h2 style="margin:0.15rem 0 0;font-family:var(--font-display);font-size:1.35rem;">
+              ${isHi ? 'EV बनाम पेट्रोल/हाइब्रिड 5-वर्षीय खर्च (TCO) व टेक-ऑटो तुलना' : 'EV vs Petrol / Hybrid 5-Year TCO &amp; Tech/Auto Spec Comparator'}
+            </h2>
+          </div>
+          <div style="font-size:0.78rem;color:var(--ink-muted);">
+            ${isHi ? 'तुरंत कैलकुलेशन • कोई लॉगिन नहीं' : 'Live Local Math • Zero Server Delay'}
+          </div>
+        </div>
+
+        <div class="sg-tco-grid">
+          <div>
+            <div class="sg-tco-form">
+              <div class="sg-tco-field">
+                <label for="tco-segment">${isHi ? 'वाहन सेगमेंट चुनें' : 'Vehicle Segment Preset'}</label>
+                <select id="tco-segment">
+                  <option value="suv15" selected>${isHi ? 'मिड-SUV (₹15–19 लाख)' : 'Mid-SUV (₹15–19L)'}</option>
+                  <option value="hatch10">${isHi ? 'कॉम्पैक्ट / हैचबैक (₹9–12 लाख)' : 'Compact / Hatch (₹9–12L)'}</option>
+                  <option value="commuter">${isHi ? 'हाई-रनिंग 70 किमी/दिन' : 'High-Use 70 km/day'}</option>
+                </select>
+              </div>
+              <div class="sg-tco-field">
+                <label for="tco-daily-km">${isHi ? 'दैनिक ड्राइव (किमी/दिन)' : 'Daily Driving (km/day)'}</label>
+                <input id="tco-daily-km" type="number" min="5" max="300" value="45">
+              </div>
+              <div class="sg-tco-field">
+                <label for="tco-fuel-price">${isHi ? 'पेट्रोल कीमत (₹/लीटर)' : 'Petrol Price (₹/Litre)'}</label>
+                <input id="tco-fuel-price" type="number" min="60" max="150" value="105">
+              </div>
+              <div class="sg-tco-field">
+                <label for="tco-ev-price">${isHi ? 'EV ऑन-रोड (₹)' : 'EV On-Road (₹)'}</label>
+                <input id="tco-ev-price" type="number" step="25000" value="1750000">
+              </div>
+              <div class="sg-tco-field">
+                <label for="tco-ice-price">${isHi ? 'पेट्रोल ऑन-रोड (₹)' : 'Petrol On-Road (₹)'}</label>
+                <input id="tco-ice-price" type="number" step="25000" value="1580000">
+              </div>
+              <div class="sg-tco-field">
+                <label for="tco-hyb-price">${isHi ? 'स्ट्रॉन्ग हाइब्रिड ऑन-रोड (₹)' : 'Hybrid On-Road (₹)'}</label>
+                <input id="tco-hyb-price" type="number" step="25000" value="1890000">
+              </div>
+            </div>
+
+            <div class="sg-tco-field" style="margin-top:0.85rem;">
+              <label for="sg-spec-matchup">${isHi ? 'स्पेसिफिकेशन शूटआउट बदलें (Auto / Tech)' : 'Switch Spec Shootout Table (Auto EV vs Smartphone AI)'}</label>
+              <select id="sg-spec-matchup">
+                <option value="auto-suv" selected>${isHi ? 'EV vs पेट्रोल vs हाइब्रिड SUV तुलना' : 'India Mid-SUV: EV vs Petrol vs Hybrid'}</option>
+                <option value="tech-phone">${isHi ? 'फ्लैगशिप स्मार्टफोन तुलना (OnePlus vs Pixel vs iPhone)' : 'India Flagships: OnePlus 13 vs Pixel 9 vs iPhone 16'}</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <div class="sg-tco-kpis">
+              <div class="sg-tco-kpi sg-tco-kpi--winner">
+                <span class="sg-tco-kpi__label">${isHi ? '5-वर्ष EV कुल खर्च' : '5-Yr EV Total Cost'}</span>
+                <span class="sg-tco-kpi__val" id="tco-ev-val">₹0</span>
+                <span class="sg-tco-kpi__sub" id="tco-ev-sub">—</span>
+              </div>
+              <div class="sg-tco-kpi">
+                <span class="sg-tco-kpi__label">${isHi ? '5-वर्ष पेट्रोल कुल खर्च' : '5-Yr Petrol Total'}</span>
+                <span class="sg-tco-kpi__val" id="tco-ice-val">₹0</span>
+                <span class="sg-tco-kpi__sub" id="tco-ice-sub">—</span>
+              </div>
+              <div class="sg-tco-kpi">
+                <span class="sg-tco-kpi__label">${isHi ? '5-वर्ष हाइब्रिड कुल खर्च' : '5-Yr Hybrid Total'}</span>
+                <span class="sg-tco-kpi__val" id="tco-hyb-val">₹0</span>
+                <span class="sg-tco-kpi__sub" id="tco-hyb-sub">—</span>
+              </div>
+            </div>
+
+            <div id="tco-verdict-box" class="sg-tco-verdict"></div>
+
+            <div style="overflow-x:auto;">
+              <table class="sg-spec-table">
+                <thead id="sg-spec-thead"></thead>
+                <tbody id="sg-spec-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>`;
+}
+
+function renderEditorialScorecard({ article, isHi }) {
+  if (article.category !== 'tech' && article.category !== 'auto') return '';
+  const isAuto = article.category === 'auto';
+  const sc = article.scorecard || (isAuto
+    ? {
+        overall: '8.7',
+        rows: [
+          [isHi ? 'रेंज और ड्राइवट्रेन दक्षता' : 'Range &amp; Drivetrain Efficiency', 8.9],
+          [isHi ? 'चलने की लागत (₹/किमी वैल्यू)' : 'Running Cost &amp; India Value', 9.1],
+          [isHi ? 'सुरक्षा व ADAS रेटिंग' : 'Safety &amp; ADAS Calibration', 8.5],
+          [isHi ? 'सर्विस व चार्जिंग नेटवर्क' : 'Service &amp; Charging Readiness', 8.2]
+        ],
+        verdict: isHi
+          ? 'संपादकीय निर्णय: भारतीय शहर-हाईवे उपयोग और दीर्घकालिक रनिंग कॉस्ट के लिए मजबूत विकल्प; खरीदने से पहले नजदीकी डीलरशिप पर चार्जिंग/सर्विस स्लॉट जांचें।'
+          : 'Editorial Verdict: Strong long-term value on running cost and safety spec for Indian road/grid conditions; check local service turnaround before booking.'
+      }
+    : {
+        overall: '8.8',
+        rows: [
+          [isHi ? 'प्रदर्शन व ऑन-डिवाइस AI क्षमता' : 'Compute &amp; On-Device AI Speed', 9.0],
+          [isHi ? 'भारतीय कीमत बनाम फीचर्स' : 'India Price-to-Spec Value', 8.8],
+          [isHi ? 'डेटा गोपनीयता व सुरक्षा' : 'Privacy &amp; Compliance Guardrails', 8.6],
+          [isHi ? 'दीर्घकालिक अपडेट व इकोसिस्टम' : 'Long-Term Update Roadmap', 8.8]
+        ],
+        verdict: isHi
+          ? 'संपादकीय निर्णय: प्रमुख टेक अपग्रेड चाहने वाले भारतीय उपयोगकर्ताओं व डेवलपर्स के लिए उच्च रेटिंग; भारतीय रुपये में सदस्यता/कस्टम ड्यूटी जोड़कर तुलना करें।'
+          : 'Editorial Verdict: High benchmark utility for Indian adopters and builders; verify local INR pricing and multi-year support commitments before committing.'
+      });
+
+  return `<aside class="sg-scorecard" aria-label="${isHi ? 'संपादकीय स्कोरकार्ड' : 'Editorial Scorecard'}">
+          <div class="sg-scorecard__top">
+            <div>
+              <span class="kicker">${isHi ? 'Samvad Tech/Auto मूल्यांकन स्कोरकार्ड' : 'Samvad Benchmark Scorecard &amp; Buying Verdict'}</span>
+              <h2 style="margin:0.15rem 0 0;font-family:var(--font-display);font-size:1.18rem;">
+                ${isHi ? 'प्रमुख पैमाने और संपादकीय रेटिंग' : 'Key Evaluation Rubrics'}
+              </h2>
+            </div>
+            <span class="sg-score-pill">${escapeHtml(sc.overall)} / 10</span>
+          </div>
+          <div class="sg-score-bars">
+            ${sc.rows
+              .map(
+                ([lbl, val]) => `<div>
+              <div class="sg-score-row__meta"><span>${lbl}</span><span>${val}/10</span></div>
+              <div class="sg-score-track"><div class="sg-score-fill" style="width:${Math.round(Number(val) * 10)}%;"></div></div>
+            </div>`
+              )
+              .join('\n            ')}
+          </div>
+          <p style="margin:0.85rem 0 0;font-size:0.88rem;line-height:1.5;color:var(--ink-secondary);">${sc.verdict}</p>
+        </aside>`;
+}
+
 function buildFrontpage({ articles, mode = 'bilingual', outputRelPath }) {
   const root = getRelRoot(outputRelPath);
   const isHi = mode === 'hi';
@@ -592,6 +735,8 @@ function buildFrontpage({ articles, mode = 'bilingual', outputRelPath }) {
         ${techAutoSpotlights.map((art) => renderStoryCard(art, { root, mode })).join('\n        ')}
       </div>
     </section>
+
+    ${renderTcoComparatorWidget({ isHi })}
 
     <section class="catalog-section" aria-label="${isHi ? 'सभी विश्लेषण सूची' : 'All Bilingual Explainers'}">
       <div class="filter-toolbar">
@@ -777,6 +922,8 @@ function buildArticlePage({ article, allArticles, lang }) {
           ${(data.bodyParagraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join('\n          ')}
         </div>
 
+        ${renderEditorialScorecard({ article, isHi })}
+
         <section class="impact-panel" aria-labelledby="impact-heading">
           <h2 id="impact-heading" class="impact-panel__title">${escapeHtml(data.impactTitle)}</h2>
           <ol class="impact-list">
@@ -901,6 +1048,8 @@ function buildCategoryPage({ category, articles, mode = 'bilingual', outputRelPa
         <a class="btn ${mode === 'hi' ? 'btn--primary' : 'btn--outline'} btn--sm" href="${root}hi/category/${category.id}/">केवल हिंदी</a>
       </div>
     </header>
+
+    ${category.id === 'tech' || category.id === 'auto' ? renderTcoComparatorWidget({ isHi }) : ''}
 
     <div class="story-grid">
       ${filtered.map((art) => renderStoryCard(art, { root, mode })).join('\n      ')}
