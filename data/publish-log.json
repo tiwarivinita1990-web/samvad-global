@@ -1,7 +1,22 @@
 {
-  "lastRunAt": "2026-12-29T15:32:09+05:30",
-  "totalPublished": 27,
+  "lastRunAt": "2026-12-29T19:50:16+05:30",
+  "totalPublished": 29,
   "runs": [
+    {
+      "runId": "run-2026-12-29T14-20-16-409Z",
+      "timestamp": "2026-12-29T19:50:16+05:30",
+      "mode": "rss-and-backlog-drip",
+      "publishedCount": 2,
+      "publishedSlugs": [
+        "diaspora-gulf-digital-consular-grievance-madad-emigrate",
+        "sebi-t-plus-zero-instant-settlement-retail-investors"
+      ],
+      "rssFeedsChecked": 26,
+      "rssFeedsReachable": 25,
+      "rssCandidatesIngested": 132,
+      "skippedDuplicates": 0,
+      "notes": "Promoted 2 bilingual deep-explainer(s) under strict 2-post anti-spam drip cap."
+    },
     {
       "runId": "run-2026-12-29T10-02-09-757Z",
       "timestamp": "2026-12-29T15:32:09+05:30",
