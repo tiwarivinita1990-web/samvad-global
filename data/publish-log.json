@@ -1,7 +1,23 @@
 {
-  "lastRunAt": "2026-12-29T08:55:25+05:30",
-  "totalPublished": 24,
+  "lastRunAt": "2026-12-29T15:32:09+05:30",
+  "totalPublished": 27,
   "runs": [
+    {
+      "runId": "run-2026-12-29T10-02-09-757Z",
+      "timestamp": "2026-12-29T15:32:09+05:30",
+      "mode": "rss-and-backlog-drip",
+      "publishedCount": 3,
+      "publishedSlugs": [
+        "nifty-sensex-fii-dii-flows-t0-settlement-india-stocks-2026",
+        "india-cricket-ipl-2027-data-analytics-global-sports-brief",
+        "global-trending-hot-topics-verified-source-guide-2026"
+      ],
+      "rssFeedsChecked": 26,
+      "rssFeedsReachable": 25,
+      "rssCandidatesIngested": 136,
+      "skippedDuplicates": 0,
+      "notes": "Promoted 3 bilingual deep-explainer(s) under strict 3-post anti-spam drip cap."
+    },
     {
       "runId": "run-2026-12-29T03-25-25-231Z",
       "timestamp": "2026-12-29T08:55:25+05:30",

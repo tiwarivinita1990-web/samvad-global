@@ -5,7 +5,7 @@
     "hardSafetyCapPerRun": 3,
     "scheduleUtc": "30 1,13 * * *",
     "scheduleIst": "07:00 IST & 19:00 IST daily",
-    "editorialFocus": "Tech & AI + Auto & EV prioritized alongside Trending National, World & Economy topics.",
+    "editorialFocus": "Tech & AI, Auto & EV, Stock Markets (NIFTY/SENSEX), Sports/Cricket, and verified Hot Global Trending news.",
     "rationale": "Strict 2-3 post cadence per run guarantees original multi-perspective bilingual synthesis, source attribution, and prevents Google Scaled Content Abuse flags."
   },
   "feeds": [
@@ -52,6 +52,160 @@
       "priority": 1,
       "enabled": true,
       "notes": "Hindi consumer auto demand: EV scooters, CNG/hybrid mileage, highway tolls, and bike launches."
+    },
+    {
+      "id": "et-stocks",
+      "name": "The Economic Times — Stocks & Dalal Street",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms",
+      "category": "markets",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Verified NSE/BSE stock moves, FII/DII flows, IPOs, Q3/Q4 earnings, and Nifty/Sensex triggers."
+    },
+    {
+      "id": "et-markets",
+      "name": "The Economic Times — Markets Top News",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+      "category": "markets",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Equities, derivatives, commodities, bonds, rupee USD/INR, and SEBI market circulars."
+    },
+    {
+      "id": "mint-markets",
+      "name": "Mint — Stock Markets & Equities",
+      "url": "https://www.livemint.com/rss/markets",
+      "category": "markets",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Institutional market analysis, mutual funds, Nifty Bank/IT momentum, and global Fed cues."
+    },
+    {
+      "id": "hindu-markets",
+      "name": "The Hindu — Business & Markets",
+      "url": "https://www.thehindu.com/business/markets/feeder/default.rss",
+      "category": "markets",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Verified equity market wrap, SENSEX/NIFTY daily moves, and corporate announcements."
+    },
+    {
+      "id": "ndtv-profit",
+      "name": "NDTV Profit — Latest Markets & Business",
+      "url": "https://feeds.feedburner.com/ndtvprofit-latest",
+      "category": "markets",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Live stock market news, personal finance, IPO tracker, and market outlook."
+    },
+    {
+      "id": "gnews-stock-hi",
+      "name": "Google News — शेयर बाज़ार निफ्टी/सेंसेक्स (हिंदी)",
+      "url": "https://news.google.com/rss/search?q=Share+Market+NIFTY+SENSEX+Stock+India&hl=hi&gl=IN&ceid=IN:hi",
+      "category": "markets",
+      "language": "hi",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Hindi retail investor market updates: Nifty 50, Sensex, BankNifty, IPO GMP, and RBI cues."
+    },
+    {
+      "id": "espncricinfo",
+      "name": "ESPNcricinfo — Verified Cricket & Match News",
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/6.xml",
+      "category": "sports",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Verified international cricket, IPL, ICC tournaments, player stats, and match previews."
+    },
+    {
+      "id": "bbc-sport",
+      "name": "BBC Sport — Global Sports Feed",
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "category": "sports",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Cricket, football, tennis, Formula 1, Olympics, and verified major global sporting headlines."
+    },
+    {
+      "id": "hindu-sport",
+      "name": "The Hindu — Sports & Indian Athletics",
+      "url": "https://www.thehindu.com/sport/feeder/default.rss",
+      "category": "sports",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Indian cricket, hockey, badminton, chess, wrestling, and national tournament coverage."
+    },
+    {
+      "id": "ndtv-sports",
+      "name": "NDTV Sports — Latest Breaking Sports",
+      "url": "https://feeds.feedburner.com/ndtvsports-latest",
+      "category": "sports",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Fast-breaking India cricket, IPL auctions, squads, and international sports developments."
+    },
+    {
+      "id": "gnews-sports-en",
+      "name": "Google News — India Top Sports Headlines (EN)",
+      "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "sports",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Aggregated trending sports news across verified Indian and global sports desks."
+    },
+    {
+      "id": "bbc-hindi",
+      "name": "BBC News हिंदी — प्रमुख ट्रेंडिंग समाचार",
+      "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+      "category": "trending",
+      "language": "hi",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Verified pure-Hindi national & global trending current topics from BBC Hindi."
+    },
+    {
+      "id": "gnews-hot-en",
+      "name": "Google News — Global Hot & World Trending (EN)",
+      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
+      "category": "trending",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 1,
+      "enabled": true,
+      "notes": "Fast-rising global hot topics and verified breaking international stories."
+    },
+    {
+      "id": "hindu-national",
+      "name": "The Hindu — National Current Topics",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "category": "trending",
+      "language": "en",
+      "format": "RSS 2.0",
+      "priority": 2,
+      "enabled": true,
+      "notes": "Verified current-affairs developments in India: courts, parliament, science, and policy."
     },
     {
       "id": "mint-tech",

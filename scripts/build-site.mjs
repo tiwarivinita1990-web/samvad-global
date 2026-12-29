@@ -41,6 +41,27 @@ const CATEGORIES = [
     descHi: 'इलेक्ट्रिक बनाम स्ट्रॉन्ग हाइब्रिड कारें, भारत NCAP सेफ्टी, टू-व्हीलर बैटरी तकनीक और हाईवे चार्जिंग नेटवर्क।'
   },
   {
+    id: 'markets',
+    en: 'Markets & Stocks',
+    hi: 'स्टॉक मार्केट',
+    descEn: 'NSE/BSE equities, NIFTY 50 & SENSEX moves, FII/DII flows, IPOs, earnings, commodities, and global central-bank triggers.',
+    descHi: 'NSE/BSE शेयर बाज़ार, निफ्टी 50, सेंसेक्स, FII/DII प्रवाह, IPO, तिमाही नतीजे और वैश्विक बाज़ार संकेत।'
+  },
+  {
+    id: 'sports',
+    en: 'Sports & Cricket',
+    hi: 'स्पोर्ट्स व क्रिकेट',
+    descEn: 'Live series analysis, IPL updates, ICC tournaments, football, tennis, chess, Formula 1, and Indian athletics.',
+    descHi: 'क्रिकेट, IPL, ICC टूर्नामेंट, फ़ुटबॉल, टेनिस, शतरंज, F1 और भारतीय खेल जगत की बड़ी ख़बरें।'
+  },
+  {
+    id: 'trending',
+    en: 'Hot & Trending',
+    hi: 'करंट व हॉट न्यूज़',
+    descEn: 'Fast-rising verified national and global current topics curated from BBC, The Hindu, Google News, and official bulletins.',
+    descHi: 'देश और दुनिया के सबसे ताज़ा व ट्रेंडिंग करंट टॉपिक — सत्यापित स्रोतों (BBC, The Hindu, Google News) से।'
+  },
+  {
     id: 'national',
     en: 'National',
     hi: 'राष्ट्रीय',
@@ -306,6 +327,10 @@ function renderLayout({
     ${bodyHtml}
   </main>
 
+  <div class="container">
+    <section id="customer-feedback-section" class="cpfb-section" data-repo="samvad-global" data-project="Samvad Global" data-lang="${isHi ? 'hi' : 'en'}" data-theme="light"></section>
+  </div>
+
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -392,6 +417,7 @@ function renderLayout({
 
   <div id="sg-toast" class="toast" role="status" aria-live="polite"></div>
   <script src="${root}assets/app.js" defer></script>
+  <script src="${root}assets/feedback-widget.js" defer></script>
 </body>
 </html>`;
 }

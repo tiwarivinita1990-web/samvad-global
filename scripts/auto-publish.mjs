@@ -97,13 +97,16 @@ function formatIstIso(date = new Date()) {
 }
 
 function sanitizeCategory(raw) {
-  const allowed = new Set(['tech', 'auto', 'national', 'world', 'economy', 'community']);
-  return allowed.has(raw) ? raw : 'tech';
+  const allowed = new Set(['tech', 'auto', 'markets', 'sports', 'trending', 'national', 'world', 'economy', 'community']);
+  return allowed.has(raw) ? raw : 'trending';
 }
 
 const CATEGORY_HI = {
   tech: 'टेक व एआई',
   auto: 'ऑटो व ईवी',
+  markets: 'स्टॉक मार्केट',
+  sports: 'स्पोर्ट्स व क्रिकेट',
+  trending: 'करंट व हॉट न्यूज़',
   national: 'राष्ट्रीय विश्लेषण',
   world: 'विश्व व कूटनीति',
   economy: 'अर्थव्यवस्था व बाज़ार',
@@ -113,6 +116,9 @@ const CATEGORY_HI = {
 const CATEGORY_EN = {
   tech: 'Tech & AI Brief',
   auto: 'Auto & EV Brief',
+  markets: 'Stock Market Brief',
+  sports: 'Sports & Cricket Brief',
+  trending: 'Hot Trending Brief',
   national: 'National Policy Brief',
   world: 'World Dispatch Brief',
   economy: 'Economy & Markets Brief',
@@ -308,7 +314,8 @@ async function main() {
   }
 
   console.log('\n[2/3] Selecting up to', args.max, 'stories with SHA-256 & slug deduplication...');
-  const categoryBoost = (cat) => (cat === 'tech' || cat === 'auto' ? 0 : 1);
+  const PRIORITY_DESKS = new Set(['tech', 'auto', 'markets', 'sports', 'trending']);
+  const categoryBoost = (cat) => (PRIORITY_DESKS.has(cat) ? 0 : 1);
   const sortedQueue = [...queue].sort((a, b) => {
     const pa = Number.isFinite(a.priority) ? a.priority : 99;
     const pb = Number.isFinite(b.priority) ? b.priority : 99;

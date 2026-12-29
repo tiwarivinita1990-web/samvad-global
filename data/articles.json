@@ -1,7 +1,299 @@
 {
   "catalogVersion": "1.0.0",
-  "updatedAt": "2026-12-29T08:55:25+05:30",
+  "updatedAt": "2026-12-29T15:32:09+05:30",
   "articles": [
+    {
+      "id": "sg-2026-025",
+      "slug": "nifty-sensex-fii-dii-flows-t0-settlement-india-stocks-2026",
+      "category": "markets",
+      "publishedAt": "2026-12-29T15:32:09+05:30",
+      "updatedAt": "2026-12-29T15:32:09+05:30",
+      "featured": true,
+      "trending": true,
+      "origin": "verified-markets-desk",
+      "sourceHash": "008df2f2c6d866fe025eb060b9cecbcfb8ba14abb76173aba574b44dfa36ebb1",
+      "tags": [
+        "Stock Market",
+        "NIFTY 50",
+        "SENSEX",
+        "FII DII",
+        "SEBI"
+      ],
+      "sources": [
+        {
+          "name": "The Economic Times — Markets",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms",
+          "type": "Verified Financial Press"
+        },
+        {
+          "name": "NSE India",
+          "url": "https://www.nseindia.com/",
+          "type": "Official Exchange"
+        }
+      ],
+      "en": {
+        "title": "Indian Stock Market Outlook: How FII-DII Flows, Earnings Visibility, and SEBI Rules Shape NIFTY 50 & SENSEX Volatility",
+        "subtitle": "Domestic SIP inflows remain a structural cushion against foreign outflows while retail traders adjust to revised F&O contract specs and STT rates.",
+        "kicker": "Stock Markets & Equities",
+        "summary": "A verified explainer on the three macro levers driving Dalal Street: domestic institutional liquidity (DII/SIPs), global US Fed yield cues, and India corporate earnings momentum.",
+        "leadParagraph": "Dalal Street continues to draw global capital attention as Indian equities balance robust domestic mutual fund inflows against intermittent Foreign Institutional Investor (FII) repositioning. Understanding these capital flows is essential before interpreting daily NIFTY 50 or SENSEX swings.",
+        "bodyParagraphs": [
+          "Monthly systematic investment plan (SIP) inflows into equity mutual funds give Domestic Institutional Investors (DIIs) a predictable liquidity buffer whenever foreign funds trim emerging-market exposure on US Treasury yield spikes.",
+          "At the same time, post-Budget 2026 Securities Transaction Tax (STT) adjustments and revised NSE/BSE index lot sizes have reshaped short-term derivatives positioning, pushing many participants toward hedged spreads and longer-horizon cash equities.",
+          "Tracking quarterly earnings breadth across Banking, IT services, Capital Goods, and Auto sectors provides cleaner signal than single-day index headlines."
+        ],
+        "impactTitle": "What Investors & Traders Should Track",
+        "impactPoints": [
+          {
+            "label": "FII vs DII Net Flows",
+            "detail": "Sustained divergence reveals whether rallies are driven by global risk-on capital or domestic retail SIP depth."
+          },
+          {
+            "label": "India VIX & Earnings Season",
+            "detail": "Rising implied volatility around quarterly results widens intraday swings in NIFTY and BANKNIFTY."
+          },
+          {
+            "label": "Rupee (USD/INR) & Crude",
+            "detail": "Currency pressure and Brent crude levels directly impact IT exporters, oil marketing companies, and inflation expectations."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "Budget 2026",
+            "event": "Revised STT rates take effect across equity futures and options."
+          },
+          {
+            "date": "Dec 2026",
+            "event": "Updated index lot sizes and heightened earnings focus anchor institutional positioning."
+          }
+        ],
+        "author": "Samvad Global Markets Desk",
+        "location": "Mumbai"
+      },
+      "hi": {
+        "title": "भारतीय शेयर बाज़ार का रुख़: FII-DII प्रवाह, तिमाही नतीजे और SEBI नियम निफ्टी 50 व सेंसेक्स को कैसे प्रभावित कर रहे हैं",
+        "subtitle": "घरेलू SIP निवेश विदेशी बिकवाली के सामने मजबूत सहारा बन रहा है, जबकि ट्रेडर नए F&O लॉट साइज और STT दरों के अनुसार रणनीति बदल रहे हैं।",
+        "kicker": "स्टॉक मार्केट विश्लेषण",
+        "summary": "दलाल स्ट्रीट के उतार-चढ़ाव को समझने के लिए तीन बड़े संकेतक: घरेलू म्यूचुअल फंड SIP प्रवाह (DII), अमेरिकी बॉन्ड यील्ड (FII संकेत) और कंपनियों के तिमाही नतीजे।",
+        "leadParagraph": "भारतीय शेयर बाज़ार में दैनिक निफ्टी 50 और सेंसेक्स की चाल को केवल एक दिन की ख़बर से समझना कठिन होता है। विदेशी संस्थागत निवेशकों (FII) की खरीदारी-बिकवाली और घरेलू संस्थागत निवेशकों (DII) के बीच का संतुलन ही बाज़ार की दिशा तय करता है।",
+        "bodyParagraphs": [
+          "मासिक म्यूचुअल फंड SIP के माध्यम से आने वाली लगातार पूंजी घरेलू संस्थागत निवेशकों (DII) को बड़ी ताकत देती है, जिससे वैश्विक दबाव के दौरान बाज़ार में गहरी गिरावट थामने में मदद मिलती है।",
+          "साथ ही, बजट 2026 के बाद संशोधित STT दरों और NSE/BSE के नए लॉट साइज ने डेरिवेटिव्स (F&O) ट्रेडिंग की लागत और हेजिंग रणनीतियों को बदल दिया है।",
+          "बैंकिंग, आईटी, कैपिटल गुड्स और ऑटो सेक्टर के तिमाही नतीजों पर नज़र रखना निवेशकों के लिए सबसे सटीक आधार माना जाता है।"
+        ],
+        "impactTitle": "निवेशकों व ट्रेडर्स के लिए मुख्य बिंदु",
+        "impactPoints": [
+          {
+            "label": "FII बनाम DII डेटा",
+            "detail": "दैनिक नेट बाइंग/सेलिंग से स्पष्ट होता है कि बाज़ार में विदेशी पूंजी आ रही है या घरेलू SIP सहारा दे रही है।"
+          },
+          {
+            "label": "इंडिया VIX व तिमाही नतीजे",
+            "detail": "रिज़ल्ट सीज़न में VIX बढ़ने पर निफ्टी और बैंकनिफ्टी में उतार-चढ़ाव तेज़ होता है।"
+          },
+          {
+            "label": "रुपया और कच्चा तेल",
+            "detail": "USD/INR और ब्रेंट क्रूड के भाव आईटी निर्यातकों और तेल कंपनियों के मार्जिन को सीधे प्रभावित करते हैं।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "बजट 2026",
+            "event": "फ्यूचर्स और ऑप्शंस पर संशोधित STT दरों का प्रभाव शुरू।"
+          },
+          {
+            "date": "दिसंबर 2026",
+            "event": "नए लॉट साइज और तिमाही नतीजों के आधार पर संस्थागत रणनीति।"
+          }
+        ],
+        "author": "संवाद ग्लोबल मार्केट डेस्क",
+        "location": "मुंबई"
+      }
+    },
+    {
+      "id": "sg-2026-026",
+      "slug": "india-cricket-ipl-2027-data-analytics-global-sports-brief",
+      "category": "sports",
+      "publishedAt": "2026-12-29T15:20:09+05:30",
+      "updatedAt": "2026-12-29T15:20:09+05:30",
+      "featured": false,
+      "trending": true,
+      "origin": "verified-sports-desk",
+      "sourceHash": "5dcc01c9b637155781351093434221cb1c6ad1a325e7a72449c07de903241da1",
+      "tags": [
+        "Cricket",
+        "Sports",
+        "IPL 2027",
+        "Team India",
+        "Analytics"
+      ],
+      "sources": [
+        {
+          "name": "ESPNcricinfo",
+          "url": "https://www.espncricinfo.com/rss/content/story/feeds/6.xml",
+          "type": "Verified Sports Press"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+          "type": "Verified Global Sports"
+        }
+      ],
+      "en": {
+        "title": "Modern Cricket & Global Sports Analytics: How Real-Time Matchups and Win-Probability Models Are Changing Fan Viewership",
+        "subtitle": "From batter-vs-bowler phase splits in T20Is and IPL 2027 to xG in football, fans now follow live tactical data alongside the scoreline.",
+        "kicker": "Sports & Cricket",
+        "summary": "Verified look at how broadcast-grade live win-probability curves, phase-wise strike rates, and low-latency score feeds are redefining cricket and global sports engagement.",
+        "leadParagraph": "Fans watching high-stakes international cricket, IPL fixtures, or global football no longer stop at the raw scoreline. Real-time win probability models, pitch heatmaps, and batter-versus-bowler matchup splits have become core companions to live sport.",
+        "bodyParagraphs": [
+          "In T20 cricket, powerplay acceleration and death-over bowling matchups routinely swing win odds by over 20 percent inside a single six-ball over—making low-latency delivery updates essential for fans on mobile.",
+          "Teams across cricket, chess, badminton, and football increasingly share open tracking insights that deepen fan understanding without cluttering screens with intrusive ads."
+        ],
+        "impactTitle": "Why This Matters for Sports Fans",
+        "impactPoints": [
+          {
+            "label": "Zero-Lag Live Scores",
+            "detail": "WebSocket-first feeds trim score delay compared to slow polling web pages."
+          },
+          {
+            "label": "Matchup Intelligence",
+            "detail": "Strike-rate and dismissal history reveal why captains hold back specific bowlers."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026–2027",
+            "event": "Low-latency mobile score apps and Hindi/English tactical commentary expand rapidly in India."
+          }
+        ],
+        "author": "Samvad Global Sports Desk",
+        "location": "New Delhi / Mumbai"
+      },
+      "hi": {
+        "title": "आधुनिक क्रिकेट व ग्लोबल स्पोर्ट्स एनालिटिक्स: लाइव विन-प्रोबेबिलिटी और मैचअप डेटा कैसे बदल रहे हैं देखने का अनुभव",
+        "subtitle": "T20I और IPL 2027 में बैटर बनाम बॉलर के आँकड़ों से लेकर फ़ुटबॉल के xG मॉडल तक, दर्शक अब स्कोर के साथ लाइव रणनीति भी समझ रहे हैं।",
+        "kicker": "स्पोर्ट्स व क्रिकेट",
+        "summary": "कम डिले वाले लाइव स्कोर फीड, विन-प्रोबेबिलिटी चार्ट और ओवर-दर-ओवर विश्लेषण ने क्रिकेट और खेल जगत से दर्शकों का जुड़ाव दोगुना कर दिया है।",
+        "leadParagraph": "आज का खेल दर्शक केवल रन या विकेट की संख्या देखकर संतुष्ट नहीं होता। मैच के किस ओवर में किस टीम का पलड़ा भारी है, किस बल्लेबाज़ को किस गेंदबाज़ से चुनौती मिलती है—यह डेटा अब लाइव देखने का हिस्सा बन चुका है।",
+        "bodyParagraphs": [
+          "T20 क्रिकेट में पावरप्ले और डेथ ओवरों का एक भी बड़ा ओवर मैच की जीत की संभावना को 20% से अधिक बदल सकता है।",
+          "ऐसे में बिना विज्ञापनों वाले तेज़ WebSocket लाइव स्कोर और हिंदी-अंग्रेज़ी कमेंट्री प्लेटफॉर्म दर्शकों की पहली पसंद बन रहे हैं।"
+        ],
+        "impactTitle": "खेल प्रेमियों के लिए मुख्य बातें",
+        "impactPoints": [
+          {
+            "label": "तेज़ लाइव अपडेट्स",
+            "detail": "WebSocket आधारित स्कोरिंग सामान्य पेज रीफ्रेश की तुलना में तेज़ अपडेट देती है।"
+          },
+          {
+            "label": "टैक्टिकल मैचअप डेटा",
+            "detail": "हेड-टू-हेड रिकॉर्ड से कप्तान की गेंदबाज़ी रणनीति तुरंत समझ आती है।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "2026–2027",
+            "event": "भारत में हिंदी व अंग्रेज़ी में डेटा-आधारित लाइव क्रिकेट विश्लेषण का तेज़ विस्तार।"
+          }
+        ],
+        "author": "संवाद ग्लोबल स्पोर्ट्स डेस्क",
+        "location": "नई दिल्ली / मुंबई"
+      }
+    },
+    {
+      "id": "sg-2026-027",
+      "slug": "global-trending-hot-topics-verified-source-guide-2026",
+      "category": "trending",
+      "publishedAt": "2026-12-29T15:08:09+05:30",
+      "updatedAt": "2026-12-29T15:08:09+05:30",
+      "featured": false,
+      "trending": true,
+      "origin": "verified-trending-desk",
+      "sourceHash": "426b5d9457b91303835d9909c0b82f1a7d3d980bbc2adc8e8c613dfb62938323",
+      "tags": [
+        "Trending",
+        "Hot News",
+        "Global Affairs",
+        "Fact Check"
+      ],
+      "sources": [
+        {
+          "name": "BBC News Hindi",
+          "url": "https://feeds.bbci.co.uk/hindi/rss.xml",
+          "type": "Verified Global Broadcaster"
+        },
+        {
+          "name": "The Hindu National",
+          "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+          "type": "Verified National Daily"
+        },
+        {
+          "name": "Google News World",
+          "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en",
+          "type": "Aggregated Verified News"
+        }
+      ],
+      "en": {
+        "title": "Global Hot Topics Watchlist: How Verified Bilingual News Synthesis Separates Signal from Social-Media Rumors",
+        "subtitle": "Tracking fast-breaking developments across geopolitics, energy markets, AI safety, and Indian policy directly from primary and tier-1 feeds.",
+        "kicker": "Hot & Trending",
+        "summary": "A guide to Samvad Global expanded verified-feed radar covering BBC Hindi, The Hindu, Economic Times Markets, ESPNcricinfo, and official government bulletins.",
+        "leadParagraph": "During fast-moving global events, unverified social clips routinely outpace factual reporting. Samvad Global pairs automated multi-feed monitoring with strict primary-source attribution so readers get clear context in both English and pure Hindi.",
+        "bodyParagraphs": [
+          "Every automated briefing checks against verified news desks—including BBC, The Hindu, Mint, Economic Times, ESPNcricinfo, PIB, and RBI—before surfacing trending stories.",
+          "By keeping a calm, source-linked drip schedule, breaking headlines turn into durable explainers that remain trustworthy long after the initial noise fades."
+        ],
+        "impactTitle": "What Readers Gain",
+        "impactPoints": [
+          {
+            "label": "Verified Sources Only",
+            "detail": "Zero anonymous rumor amplification; every brief cites direct source links."
+          },
+          {
+            "label": "Bilingual Clarity",
+            "detail": "Complex global developments explained side-by-side in crisp English and pure Hindi."
+          }
+        ],
+        "timeline": [
+          {
+            "date": "Dec 2026",
+            "event": "Expanded verified RSS automation across Markets, Sports, and Global Trending desks."
+          }
+        ],
+        "author": "Samvad Global Verification Desk",
+        "location": "Global / New Delhi"
+      },
+      "hi": {
+        "title": "विश्व की हॉट व ट्रेंडिंग ख़बरों पर नज़र: सत्यापित स्रोतों से अफ़वाहों को अलग करने की पत्रकारिता",
+        "subtitle": "भू-राजनीति, ऊर्जा बाज़ार, एआई और राष्ट्रीय नीति की बड़ी ख़बरें अब सीधे BBC, The Hindu, ET और सरकारी बुलेटिनों के आधार पर।",
+        "kicker": "करंट व हॉट न्यूज़",
+        "summary": "संवाद ग्लोबल का विस्तारित वेरीफाइड फ़ीड रडार अब स्टॉक मार्केट, स्पोर्ट्स और दुनिया के ट्रेंडिंग करंट टॉपिक को दोनों भाषाओं में एक साथ कवर करता है।",
+        "leadParagraph": "तेज़ी से बदलते वैश्विक घटनाक्रम के दौरान सोशल मीडिया पर अफ़वाहें अक्सर तथ्यात्मक ख़बरों से पहले फैल जाती हैं। इसीलिए संवाद ग्लोबल हर ट्रेंडिंग विषय को केवल सत्यापित और प्राथमिक स्रोतों के आधार पर संकलित करता है।",
+        "bodyParagraphs": [
+          "हमारा ऑटोमेशन इंजन BBC Hindi, The Hindu, Economic Times, Mint, ESPNcricinfo, PIB और RBI जैसे विश्वसनीय स्रोतों से ताज़ा अपडेट ट्रैक करता है।",
+          "प्रत्येक ख़बर को सरल हिंदी और सटीक अंग्रेज़ी में संदर्भ, प्रभाव और स्रोत लिंक के साथ प्रकाशित किया जाता है।"
+        ],
+        "impactTitle": "पाठकों को क्या लाभ मिलता है",
+        "impactPoints": [
+          {
+            "label": "केवल सत्यापित स्रोत",
+            "detail": "अफ़वाहों से दूरी; हर लेख में प्राथमिक स्रोत का स्पष्ट लिंक शामिल।"
+          },
+          {
+            "label": "द्विभाषी स्पष्टता",
+            "detail": "अंतरराष्ट्रीय और आर्थिक विषय एक ही जगह हिंदी और अंग्रेज़ी दोनों में उपलब्ध।"
+          }
+        ],
+        "timeline": [
+          {
+            "date": "दिसंबर 2026",
+            "event": "स्टॉक मार्केट, स्पोर्ट्स और ग्लोबल ट्रेंडिंग डेस्क के लिए नए सत्यापित RSS फ़ीड जोड़े गए।"
+          }
+        ],
+        "author": "संवाद ग्लोबल वेरिफिकेशन डेस्क",
+        "location": "ग्लोबल / नई दिल्ली"
+      }
+    },
     {
       "id": "sg-2026-023",
       "slug": "satellite-internet-india-leo-broadband-spectrum-impact",
