@@ -1,7 +1,22 @@
 {
-  "lastRunAt": "2026-12-30T07:51:48+05:30",
-  "totalPublished": 31,
+  "lastRunAt": "2026-12-30T19:53:24+05:30",
+  "totalPublished": 33,
   "runs": [
+    {
+      "runId": "run-2026-12-30T14-23-24-335Z",
+      "timestamp": "2026-12-30T19:53:24+05:30",
+      "mode": "rss-and-backlog-drip",
+      "publishedCount": 2,
+      "publishedSlugs": [
+        "bharat-net-last-mile-rural-fibre-panchayat-enterprise",
+        "green-hydrogen-electrolyser-manufacturing-india-export-shift"
+      ],
+      "rssFeedsChecked": 26,
+      "rssFeedsReachable": 25,
+      "rssCandidatesIngested": 140,
+      "skippedDuplicates": 0,
+      "notes": "Promoted 2 bilingual deep-explainer(s) under strict 2-post anti-spam drip cap."
+    },
     {
       "runId": "run-2026-12-30T02-21-48-711Z",
       "timestamp": "2026-12-30T07:51:48+05:30",
